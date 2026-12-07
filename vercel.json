@@ -1,3 +1,49 @@
 {
-  "redirects": []
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/personal-injury.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mcallen-personal-injury-lawyer",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mcallen-personal-injury-lawyer/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lesiones-personales.html",
+      "destination": "/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wireframe-en.html",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ]
 }
