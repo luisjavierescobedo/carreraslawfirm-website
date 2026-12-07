@@ -279,7 +279,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .benefit:hover { border-color: var(--klein); box-shadow: var(--shadow-blue); }
     .benefit__icon { width: 48px; height: 48px; border-radius: 14px; background: rgba(0,47,167,.06); display: flex; align-items: center; justify-content: center; color: var(--klein); }
     .benefit__icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-    .benefit h3 { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -0.03em; margin: 0; line-height: 1.1; }
+    .benefit h3, .benefit .benefit__title { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -0.03em; margin: 0; line-height: 1.1; color: inherit; }
     .benefit p { font-size: 14px; line-height: 1.55; color: var(--ink-60); margin: 0; }
     .benefit__tag { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--success); font-weight: 600; margin-top: auto; }
     .benefit__tag svg { width: 13px; height: 13px; stroke: var(--success); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -468,7 +468,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .g-badge__g { width: 16px; height: 16px; }
     .g-badge__stars { color: #F5A623; letter-spacing: 1px; }
     .home-h1 { padding: 80px var(--gutter) 0; }
-    .home-h1 .section__title { margin: 0; }
+    .home-h1 .section__title { margin: 0; font-size: 40px; }
     .faq__q-text { font: inherit; letter-spacing: inherit; margin: 0; }
     .faq__item--long.open .faq__a { max-height: 2400px; }
     .faq__a-inner p { margin: 0 0 12px; }
@@ -488,6 +488,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .office__map iframe { display: block; width: 100%; height: 360px; border: 0; border-radius: var(--r-lg); background: var(--cream-2); }
     @media (max-width: 768px) {
       .home-h1 { padding: 48px var(--gutter) 0; }
+      .home-h1 .section__title { font-size: 28px; }
       .stat-grid, .office { grid-template-columns: 1fr; }
       .office__map iframe { height: 280px; }
     }
@@ -695,19 +696,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="benefits">
 <div class="benefit">
 <div class="benefit__icon"><svg viewbox="0 0 24 24"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"></path></svg></div>
-<h3>Medical care, no upfront cost</h3>
+<p class="benefit__title">Medical care, no upfront cost</p>
 <p>We connect you with doctors who treat now and get paid from your settlement. You focus on healing, not bills.</p>
 <span class="benefit__tag"><svg viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Covered from day one</span></span>
 </div>
 <div class="benefit">
 <div class="benefit__icon"><svg viewbox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-2-3.2-2H7v9m12 0H7m12 0a2 2 0 1 1-4 0m4 0a2 2 0 0 0-4 0M7 17a2 2 0 1 1-4 0m4 0a2 2 0 0 0-4 0M1 14h4"></path><path d="M6 8H4a2 2 0 0 0-2 2v4"></path></svg></div>
-<h3>Vehicle &amp; property sorted</h3>
+<p class="benefit__title">Vehicle &amp; property sorted</p>
 <p>Your car needs repair or replacement? We handle the property damage claim so you're not stuck without a ride.</p>
 <span class="benefit__tag"><svg viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>We handle the claim</span></span>
 </div>
 <div class="benefit">
 <div class="benefit__icon"><svg viewbox="0 0 24 24"><line x1="12" x2="12" y1="1" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg></div>
-<h3>Lost wages &amp; expenses recovered</h3>
+<p class="benefit__title">Lost wages &amp; expenses recovered</p>
 <p>If the crash kept you from working, we fight for every dollar of lost income plus out-of-pocket expenses.</p>
 <span class="benefit__tag"><svg viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg> <span>Documented &amp; claimed</span></span>
 </div>
@@ -883,7 +884,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="stat-card">
 <div class="stat-card__amount">1,331</div>
-<p>Crashes in McAllen so far in 2025, including 7 fatal crashes and 9 deaths.</p>
+<p>Crashes in McAllen in 2025, including 7 fatal crashes and 9 deaths.</p>
 <span class="stat-card__tag">McAllen, 2025 year to date</span>
 </div>
 </div>
