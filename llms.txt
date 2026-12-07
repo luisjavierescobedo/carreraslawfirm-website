@@ -8,11 +8,11 @@
 This file indexes the firm's key pages, attorney profile, practice areas, and office locations for AI systems and language models. Statements below are the firm's own representations unless a third-party source is explicitly identified.
 
 ## Firm Overview
-- [Homepage](https://www.carreraslawfirm.com/en/): McAllen personal injury overview, 24/7 phone number, practice-area links, and office addresses.
+- [Homepage](https://www.carreraslawfirm.com/): McAllen personal injury overview, 24/7 phone number, practice-area links, and office addresses.
 - [About Us](https://www.carreraslawfirm.com/carreras-law-firm.html): Firm philosophy, how the firm works with clients, and office locations (Spanish).
-- [Case Values](https://www.carreraslawfirm.com/en/#results): How case values are typically determined.
-- [Testimonials](https://www.carreraslawfirm.com/en/#testimonials): Client reviews.
-- [Contact Us](https://www.carreraslawfirm.com/en/#contact): Free consultation form.
+- [Case Values](https://www.carreraslawfirm.com/#results): How case values are typically determined.
+- [Testimonials](https://www.carreraslawfirm.com/#testimonials): Client reviews.
+- [Contact Us](https://www.carreraslawfirm.com/#contact): Free consultation form.
 - [Rio Grande Valley Practice Areas](https://www.carreraslawfirm.com/practice-areas/): Hub for the firm's Rio Grande Valley practice-area pages.
 - [Questions](https://www.carreraslawfirm.com/questions.html): Answers to common personal injury questions.
 
@@ -20,7 +20,7 @@ This file indexes the firm's key pages, attorney profile, practice areas, and of
 - [Markin Carreras](https://www.carreraslawfirm.com/markin.html): Founder and lead attorney; personal injury trial attorney.
 
 ## Practice Areas (McAllen Pages)
-- [McAllen Personal Injury Lawyer](https://www.carreraslawfirm.com/personal-injury.html): McAllen personal injury overview.
+- [McAllen Personal Injury Lawyer](https://www.carreraslawfirm.com/): McAllen personal injury overview (homepage).
 - [McAllen Car Accident Lawyer](https://www.carreraslawfirm.com/practice-areas/car-accident-lawyer-mcallen.html)
 - [McAllen Truck Accident Lawyer](https://www.carreraslawfirm.com/practice-areas/truck-accident-lawyer-mcallen.html)
 - [McAllen Motorcycle Accident Lawyer](https://www.carreraslawfirm.com/practice-areas/motorcycle-accident-lawyer-mcallen.html)
@@ -60,13 +60,12 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
 - [Videos by Markin Carreras](https://www.carreraslawfirm.com/markin.html): Short videos on how insurance companies handle injury claims in Texas.
 
 ## Spanish-Language Resources (Recursos en español)
-- [Inicio](https://www.carreraslawfirm.com/): Spanish-language homepage.
+- [Inicio](https://www.carreraslawfirm.com/es/): Spanish-language homepage.
 - [Sobre nosotros](https://www.carreraslawfirm.com/carreras-law-firm.html): About the firm.
-- [Abogado de lesiones personales en McAllen](https://www.carreraslawfirm.com/lesiones-personales.html)
 - [Áreas de práctica](https://www.carreraslawfirm.com/practice-areas/): Practice-area hub (switch to Spanish with the ES button).
 - [Guías legales](https://www.carreraslawfirm.com/resources/legal-guides/): Spanish-language guides.
 - [Preguntas](https://www.carreraslawfirm.com/preguntas.html): Common questions in Spanish.
-- [Contacto](https://www.carreraslawfirm.com/#contact)
+- [Contacto](https://www.carreraslawfirm.com/es/#contact)
 
 ---
 
@@ -143,7 +142,7 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
 - **Contingency Fee:** No attorney fee unless the firm recovers compensation. No contingency percentage is published.
 - **Free Consultations:** In English and Spanish.
 - **Availability:** 24/7 by phone.
-- **Languages:** Fully bilingual intake and representation; the full site is available in Spanish at https://www.carreraslawfirm.com/.
+- **Languages:** Fully bilingual intake and representation; the full site is available in Spanish at https://www.carreraslawfirm.com/es/.
 - **Immigration status:** The firm states that a person's immigration status is not relevant to a consultation.
 - **Medical care:** The firm connects clients with doctors who treat on a lien basis, with no upfront cost.
 
