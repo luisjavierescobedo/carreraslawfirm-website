@@ -1,0 +1,264 @@
+{
+ "css": "<style>\n  :root{\n    --klein:#002FA7; --klein-hover:#003ED1; --cream:#FEF9F6; --black:#0F0F0F;\n    --cream-2:#F4EFEB; --cream-3:#E8E2DC; --ink:#0F0F0F;\n    --ink-60:rgba(15,15,15,.60); --ink-40:rgba(15,15,15,.40); --ink-10:rgba(15,15,15,.08);\n    --on-blue:#FEF9F6; --on-blue-muted:rgba(254,249,246,.55); --on-blue-line:rgba(254,249,246,.18);\n    --display:\"General Sans\",system-ui,sans-serif; --body:\"Manrope\",system-ui,sans-serif;\n    --r-md:14px; --r-lg:22px; --r-xl:32px;\n    --ease:cubic-bezier(.32,.72,.24,1); --dur:240ms;\n    --gutter:clamp(20px,4vw,64px); --max-w:1240px;\n    --shadow-blue:0 12px 32px rgba(0,47,167,.18); --success:#1A7F37;\n  }\n  *{box-sizing:border-box}\n  html{scroll-behavior:smooth}\n  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);letter-spacing:-0.02em;-webkit-font-smoothing:antialiased}\n  a{color:inherit;text-decoration:none}\n  h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.05;margin:0}\n\n  /* BASE */\n/* ─── Buttons ─── */\n    .btn{font-family: var(--display); font-weight: 500; font-size: 15px; letter-spacing: -0.02em; border: none; border-radius: 999px; padding: 14px 28px; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; transition: background var(--dur) var(--ease), color var(--dur) var(--ease), transform 140ms var(--ease);}\n.btn:active{transform: translateY(1px);}\n.btn--primary{background: var(--klein); color: var(--cream);}\n.btn--primary:hover{background: var(--klein-hover);}\n.btn--primary-lg{background: var(--klein); color: var(--cream); font-size: 17px; padding: 18px 32px;}\n.btn--primary-lg:hover{background: var(--klein-hover);}\n.btn--secondary{background: transparent; color: var(--ink); border: 1.5px solid var(--ink);}\n.btn--secondary:hover{background: var(--ink); color: var(--cream);}\n.btn--secondary-light{background: transparent; color: var(--cream); border: 1.5px solid var(--cream);}\n.btn--secondary-light:hover{background: var(--cream); color: var(--ink);}\n.btn--ghost{background: transparent; color: var(--klein); padding: 14px 4px;}\n.btn--sm{font-size: 13px; padding: 10px 16px;}\n.btn--full{width: 100%; justify-content: center;}\n/* ─── Header ─── */\n    .header{position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 16px var(--gutter); background: rgba(254,249,246,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--ink-10);}\n.header__logo img{height: 22px;}\n.header__nav{display: flex; gap: 28px; font-size: 14px;}\n.header__nav a{transition: color var(--dur) var(--ease);}\n.header__nav a:hover{color: var(--klein);}\n/* ─── Dropdown Resources ─── */\n    .header__nav .dropdown{position: relative;}\n.header__nav .dropdown > a{display: inline-flex; align-items: center; gap: 5px; cursor: pointer;}\n.header__nav .dropdown > a::after{content: \"▾\"; font-size: 10px; opacity: .6;}\n.header__nav .dropdown__menu{position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%) translateY(6px); background: var(--cream); border: 1px solid var(--cream-3); border-radius: 14px; padding: 8px; min-width: 220px; box-shadow: 0 12px 32px rgba(15,15,15,.12); opacity: 0; visibility: hidden; transition: opacity .2s var(--ease), transform .2s var(--ease);}\n.header__nav .dropdown.open .dropdown__menu{opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0);}\n.header__nav .dropdown__menu a{display: block; padding: 11px 14px; border-radius: 9px; font-size: 14px; color: var(--ink);}\n.header__nav .dropdown__menu a:hover{background: var(--cream-2); color: var(--klein);}\n.header__nav .dropdown__menu .dd-desc{display: block; font-size: 12px; color: var(--ink-40); margin-top: 2px;}\n.header__right{display: flex; gap: 14px; align-items: center;}\n.header__lang{font-size: 12px; letter-spacing: .06em; color: var(--ink-60); text-transform: uppercase; cursor: pointer;}\n.header__lang b{color: var(--ink);}\n.header__phone{font-size: 14px; font-weight: 600; color: var(--ink); display: flex; align-items: center; gap: 6px;}\n.header__hamburger{display: none; background: none; border: none; padding: 4px; cursor: pointer; color: var(--ink);}\n.header__hamburger svg{width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;}\n/* ─── Mobile nav overlay ─── */\n    .mobile-nav{display: none; position: fixed; inset: 0; z-index: 100; background: var(--black); color: var(--cream); flex-direction: column; padding: 0; opacity: 0; transition: opacity .28s var(--ease);}\n.mobile-nav.open{display: flex; opacity: 1;}\n.mobile-nav__top{display: flex; justify-content: space-between; align-items: center; padding: 16px var(--gutter);}\n.mobile-nav__close{background: none; border: none; padding: 8px; cursor: pointer; color: var(--cream);}\n.mobile-nav__close svg{width: 28px; height: 28px; stroke: currentColor; fill: none; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round;}\n.mobile-nav__links{flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--gutter); gap: 0;}\n.mobile-nav__links a{font-family: var(--display); font-weight: 500; font-size: 36px; letter-spacing: -0.03em; padding: 18px 0; border-bottom: 1px solid rgba(254,249,246,.1); display: block; color: var(--cream); transition: color .2s var(--ease);}\n.mobile-nav__links a:first-child{border-top: 1px solid rgba(254,249,246,.1);}\n.mobile-nav__links a:hover{color: rgba(254,249,246,.6);}\n.mobile-nav__actions{padding: 0 var(--gutter) 40px; display: flex; flex-direction: column; gap: 12px;}\n.mobile-nav__actions .btn--primary{background: var(--klein); color: var(--cream);}\n.mobile-nav__actions .btn--secondary{border-color: rgba(254,249,246,.3); color: var(--cream);}\n.mobile-nav__actions .btn--secondary:hover{background: var(--cream); color: var(--ink);}\n/* ─── Footer ─── */\n    .footer{background: var(--cream-2); padding: 64px var(--gutter) 96px; margin-top: 96px; border-top: 1px solid var(--ink-10);}\n.footer__row{display: grid; grid-template-columns: 240px 1fr; gap: 64px;}\n.footer__mark{height: 32px;}\n.footer__cols{display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;}\n.footer__cols .lbl{display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-40); margin-bottom: 14px;}\n.footer__cols a{display: block; font-size: 14px; line-height: 1.5; color: var(--ink); margin-bottom: 6px; transition: color var(--dur) var(--ease);}\n.footer__cols a:hover{color: var(--klein);}\n.footer__bot{display: flex; justify-content: space-between; margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--ink-10); font-size: 12px; color: var(--ink-40);}\n\n/* RESPONSIVE */\n@media (max-width: 768px) {\n  .header__nav{display: none;}\n  .header__phone{display: none;}\n  .header__hamburger{display: block;}\n  .footer__row{grid-template-columns: 1fr; gap: 32px;}\n  .footer__cols{grid-template-columns: 1fr 1fr; gap: 24px;}\n  .footer__bot{flex-direction: column; gap: 6px;}\n}\n\n@media (max-width: 480px) {\n  .footer__cols{grid-template-columns: 1fr;}\n}\n\n  .article{max-width:var(--max-w);margin:0 auto;padding:0 var(--gutter)}\n  .breadcrumb{padding:24px 0 0;font-size:13px;color:var(--ink-40)}\n  .breadcrumb a{color:var(--ink-40)} .breadcrumb a:hover{color:var(--klein)}\n  .breadcrumb span.sep{margin:0 8px}\n  .ghero{padding:40px 0 30px;border-bottom:1px solid var(--ink-10)}\n  .ghero .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--klein);margin-bottom:16px}\n  .ghero h1{font-size:clamp(36px,5vw,60px);max-width:18ch}\n  .ghero p{font-size:19px;color:var(--ink-60);max-width:58ch;margin:18px 0 0;line-height:1.5}\n  .pa-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:44px 0}\n  @media(max-width:720px){.pa-grid{grid-template-columns:1fr}}\n  .pa-card{display:block;background:#fff;border:1px solid var(--cream-3);border-radius:18px;padding:28px;transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}\n  .pa-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,47,167,.12)}\n  .pa-card h3{font-size:23px;line-height:1.14;margin-bottom:10px;color:var(--klein)}\n  .pa-card p{font-size:15px;color:var(--ink-60);line-height:1.5;margin:0 0 18px}\n  .pa-card .more{font-family:var(--display);font-weight:600;font-size:15px;color:var(--klein)}\n  .pa-card__meta{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-40);margin:0 0 12px;font-family:var(--display);font-weight:500}\n  .cta-band{background:var(--klein);color:var(--cream);border-radius:24px;padding:44px;text-align:center;margin:0 0 60px}\n  .cta-band h2{color:var(--cream);font-size:clamp(26px,3.6vw,38px);margin-bottom:12px}\n  .cta-band p{color:rgba(254,249,246,.6);font-size:16px;max-width:46ch;margin:0 auto 24px}\n  .cta-band .btn--primary{background:var(--cream);color:var(--klein)}\n  .cta-band .btn--primary:hover{background:#fff}\n</style>",
+ "cards": [
+  {
+   "href": {
+    "en": "/practice-areas/car-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-de-auto.html"
+   },
+   "title": {
+    "en": "Car accidents",
+    "es": "Accidentes de auto"
+   },
+   "text": {
+    "en": "The most common case we handle. Recovering what the insurance company won't pay.",
+    "es": "El caso más común que llevamos. Recuperando lo que la aseguradora no paga."
+   },
+   "meta": {
+    "en": "5 cities",
+    "es": "5 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/truck-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-de-camion.html"
+   },
+   "title": {
+    "en": "Truck accidents",
+    "es": "Accidentes de camión"
+   },
+   "text": {
+    "en": "18-wheelers, delivery vehicles, commercial trucks. More parties, more coverage.",
+    "es": "Tráileres, vehículos de reparto, camiones comerciales. Más partes, más cobertura."
+   },
+   "meta": {
+    "en": "5 cities",
+    "es": "5 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/wrongful-death-lawyer.html",
+    "es": "/practice-areas/muerte-por-negligencia.html"
+   },
+   "title": {
+    "en": "Wrongful death",
+    "es": "Muerte por negligencia"
+   },
+   "text": {
+    "en": "When negligence takes a loved one's life. Your right to claim.",
+    "es": "Cuando la negligencia se lleva a un ser querido. Tu derecho a reclamar."
+   },
+   "meta": {
+    "en": "4 cities",
+    "es": "4 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/catastrophic-injury-lawyer.html",
+    "es": "/practice-areas/lesiones-catastroficas.html"
+   },
+   "title": {
+    "en": "Catastrophic injuries",
+    "es": "Lesiones catastróficas"
+   },
+   "text": {
+    "en": "Spinal, amputations, burns, serious brain injury. Life-changing cases.",
+    "es": "Médula, amputaciones, quemaduras, lesión cerebral seria. Casos que cambian la vida."
+   },
+   "meta": {
+    "en": "2 cities",
+    "es": "2 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/premises-liability-lawyer.html",
+    "es": "/practice-areas/responsabilidad-de-predios.html"
+   },
+   "title": {
+    "en": "Premises liability",
+    "es": "Responsabilidad de predios"
+   },
+   "text": {
+    "en": "Owner's duty toward those who enter. Slips, negligent security.",
+    "es": "Deber del dueño hacia quienes entran. Resbalones, seguridad negligente."
+   },
+   "meta": {
+    "en": "1 city",
+    "es": "1 ciudad"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/motorcycle-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-de-motocicleta.html"
+   },
+   "title": {
+    "en": "Motorcycle accidents",
+    "es": "Accidentes de motocicleta"
+   },
+   "text": {
+    "en": "Serious injuries and a fault presumption we work to reverse.",
+    "es": "Lesiones graves y una presunción de culpa que trabajamos para revertir."
+   },
+   "meta": {
+    "en": "4 cities",
+    "es": "4 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/pedestrian-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-de-peaton.html"
+   },
+   "title": {
+    "en": "Pedestrian accidents",
+    "es": "Accidentes de peatón"
+   },
+   "text": {
+    "en": "Hit while walking. High medical costs, income stopped for months.",
+    "es": "Atropellamientos caminando. Costos médicos altos, ingreso parado por meses."
+   },
+   "meta": {
+    "en": "4 cities",
+    "es": "4 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/brain-injury-lawyer.html",
+    "es": "/practice-areas/lesion-cerebral.html"
+   },
+   "title": {
+    "en": "Brain injuries",
+    "es": "Lesión cerebral"
+   },
+   "text": {
+    "en": "Head impacts and TBI. Symptoms often appear days or weeks later.",
+    "es": "Golpes en la cabeza y TBI. Los síntomas suelen aparecer días o semanas después."
+   },
+   "meta": {
+    "en": "2 cities",
+    "es": "2 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/slip-and-fall-lawyer.html",
+    "es": "/practice-areas/resbalon-y-caida.html"
+   },
+   "title": {
+    "en": "Slip and fall",
+    "es": "Resbalón y caída"
+   },
+   "text": {
+    "en": "Wet floors, broken stairs, poor lighting. Texas has specific rules.",
+    "es": "Pisos mojados, escaleras rotas, mala iluminación. Texas tiene reglas específicas."
+   },
+   "meta": {
+    "en": "2 cities",
+    "es": "2 ciudades"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/workers-compensation-lawyer.html",
+    "es": "/practice-areas/compensacion-laboral.html"
+   },
+   "title": {
+    "en": "Workers' compensation",
+    "es": "Compensación laboral"
+   },
+   "text": {
+    "en": "Injured at work. Medical care and part of your wages while you recover.",
+    "es": "Lesionado en el trabajo. Atención médica y parte de tu salario mientras te recuperas."
+   },
+   "meta": {
+    "en": "1 city",
+    "es": "1 ciudad"
+   }
+  },
+  {
+   "href": {
+    "en": "/practice-areas/medical-malpractice-lawyer.html",
+    "es": "/practice-areas/negligencia-medica.html"
+   },
+   "title": {
+    "en": "Medical Malpractice",
+    "es": "Negligencia médica"
+   },
+   "text": {
+    "en": "When a doctor or hospital error causes harm.",
+    "es": "Cuando un error médico u hospitalario causa daño."
+   },
+   "meta": null
+  },
+  {
+   "href": {
+    "en": "/practice-areas/dog-bite-lawyer.html",
+    "es": "/practice-areas/mordida-de-perro.html"
+   },
+   "title": {
+    "en": "Dog Bites",
+    "es": "Mordida de perro"
+   },
+   "text": {
+    "en": "Texas one-bite rule, explained and pursued.",
+    "es": "La regla del primer mordisco de Texas, explicada."
+   },
+   "meta": null
+  },
+  {
+   "href": {
+    "en": "/practice-areas/construction-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-de-construccion.html"
+   },
+   "title": {
+    "en": "Construction Accidents",
+    "es": "Accidentes de construcción"
+   },
+   "text": {
+    "en": "Job-site injuries and non-subscriber employers.",
+    "es": "Lesiones en obra y empleadores sin seguro laboral."
+   },
+   "meta": null
+  },
+  {
+   "href": {
+    "en": "/practice-areas/uber-lyft-accident-lawyer.html",
+    "es": "/practice-areas/accidentes-uber-lyft.html"
+   },
+   "title": {
+    "en": "Uber & Lyft Accidents",
+    "es": "Accidentes de Uber y Lyft"
+   },
+   "text": {
+    "en": "Rideshare crashes and which insurance responds.",
+    "es": "Choques en viajes y qué seguro responde."
+   },
+   "meta": null
+  },
+  {
+   "href": {
+    "en": "/practice-areas/dram-shop-lawyer.html",
+    "es": "/practice-areas/ley-de-bares-dram-shop.html"
+   },
+   "title": {
+    "en": "Dram Shop (Bar Liability)",
+    "es": "Ley de bares (Dram Shop)"
+   },
+   "text": {
+    "en": "When a bar over-serves and someone gets hurt.",
+    "es": "Cuando un bar sirve de más y alguien sale lesionado."
+   },
+   "meta": null
+  }
+ ],
+ "intro": {
+  "en": "Personal injury across McAllen, Brownsville and the Rio Grande Valley. If you got hurt because of someone else, this is our territory. Free consultation in Spanish.",
+  "es": "Lesiones personales en McAllen, Brownsville y el Valle del Río Grande. Si te lastimaste por culpa de alguien más, ese es nuestro territorio. Consulta gratis en español."
+ }
+}
