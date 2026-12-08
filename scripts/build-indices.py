@@ -216,7 +216,14 @@ def idx_list(items):
 
 
 VALLEY = VDATA['cards']
-V = {c['href']['en'].rsplit('/', 1)[1]: c for c in VALLEY}  # keyed by EN file name
+
+
+def vkey(href):  # 'car-accident-lawyer.html' for both the old and the block 4 URL of a Valley page
+    name = href.strip('/').rsplit('/', 1)[-1]
+    return name[len('rio-grande-valley-'):] + '.html' if name.startswith('rio-grande-valley-') else name
+
+
+V = {vkey(c['href']['en']): c for c in VALLEY}  # keyed by the old EN file name
 
 
 def vtext(key, lang):
