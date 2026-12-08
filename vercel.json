@@ -234,6 +234,156 @@
       "source": "/practice-areas/wrongful-death-lawyer",
       "destination": "/rio-grande-valley-wrongful-death-lawyer/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesion-cerebral.html",
+      "destination": "/es/abogado-de-lesion-cerebral-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesion-cerebral",
+      "destination": "/es/abogado-de-lesion-cerebral-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-auto.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-auto",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas.html",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-construccion.html",
+      "destination": "/es/abogado-de-accidentes-de-construccion-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-construccion",
+      "destination": "/es/abogado-de-accidentes-de-construccion-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/mordida-de-perro.html",
+      "destination": "/es/abogado-de-mordida-de-perro-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/mordida-de-perro",
+      "destination": "/es/abogado-de-mordida-de-perro-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/ley-de-bares-dram-shop.html",
+      "destination": "/es/abogado-de-ley-de-bares-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/ley-de-bares-dram-shop",
+      "destination": "/es/abogado-de-ley-de-bares-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/negligencia-medica.html",
+      "destination": "/es/abogado-de-negligencia-medica-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/negligencia-medica",
+      "destination": "/es/abogado-de-negligencia-medica-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-motocicleta.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-motocicleta",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-peaton.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-peaton",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/responsabilidad-de-predios.html",
+      "destination": "/es/abogado-de-responsabilidad-de-predios-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/responsabilidad-de-predios",
+      "destination": "/es/abogado-de-responsabilidad-de-predios-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/resbalon-y-caida.html",
+      "destination": "/es/abogado-de-resbalon-y-caida-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/resbalon-y-caida",
+      "destination": "/es/abogado-de-resbalon-y-caida-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-camion.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-de-camion",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-uber-lyft.html",
+      "destination": "/es/abogado-de-accidentes-de-uber-y-lyft-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-uber-lyft",
+      "destination": "/es/abogado-de-accidentes-de-uber-y-lyft-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/compensacion-laboral.html",
+      "destination": "/es/abogado-de-compensacion-laboral-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/compensacion-laboral",
+      "destination": "/es/abogado-de-compensacion-laboral-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-por-negligencia.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-por-negligencia",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
+      "statusCode": 301
     }
   ]
 }
