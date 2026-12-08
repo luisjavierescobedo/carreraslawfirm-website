@@ -322,13 +322,13 @@ CITIES = ['Brownsville', 'Edinburg', 'Harlingen', 'Mission', 'Pharr', 'Weslaco',
 def page_areas(lang):
     en = lang == 'en'
     t = (('Areas We Serve in Texas - Carreras Law Firm',
-          'Carreras Law Firm represents injury victims throughout the Rio Grande Valley from our McAllen office, plus an office in Houston. (346) 680-2695.')
+          'Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston. (346) 680-2695.')
          if en else
          ('Ubicaciones en Texas - Carreras Law Firm',
-          'Carreras Law Firm representa a víctimas de accidentes en todo el Valle del Río Grande desde nuestra oficina en McAllen, y tenemos oficina en Houston. (346) 680-2695.'))
-    intro = ('Carreras Law Firm represents injury victims throughout the Rio Grande Valley, with our office in McAllen and a second office in Houston.'
+          'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston. (346) 680-2695.'))
+    intro = ('Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston.'
              if en else
-             'Carreras Law Firm representa a víctimas de accidentes en todo el Valle del Río Grande, con nuestra oficina en McAllen y una segunda oficina en Houston.')
+             'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston.')
     dirs = 'Get Directions' if en else 'Cómo llegar'
     mca = 'McAllen Injury Lawyers' if en else 'Abogados de lesiones personales en McAllen'
     hou = 'Houston Injury Lawyers' if en else 'Abogados de lesiones personales en Houston'
@@ -338,16 +338,16 @@ def page_areas(lang):
         '<div class="article">'
         + crumbs(lang, 'Areas We Serve' if en else 'Ubicaciones')
         + hero('Areas We Serve' if en else 'Ubicaciones',
-               'Serving McAllen and the Rio Grande Valley' if en else 'Al servicio de McAllen y el Valle', e(intro))
+               'Serving McAllen, Houston and the Rio Grande Valley' if en else 'Al servicio de McAllen, Houston y el Valle del Río Grande', e(intro))
         + '<div class="loc-grid">'
         + f'<div class="loc-card loc-card--main"><p class="loc-card__name">{mca}</p>'
-          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_MCALLEN}" '
+          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_MCALLEN}&amp;hl={lang}" '
           f'title="{"Map of the Carreras Law Firm office in McAllen, Texas" if en else "Mapa de la oficina de Carreras Law Firm en McAllen, Texas"}"></iframe>'
           '<p class="loc-card__addr">1200 Auburn Ave Ste. 490<br/>McAllen, TX 78504</p>'
           f'<a class="loc-card__tel" href="{TEL}">{PHONE}</a>'
           f'<a class="btn btn--primary" href="{MAPS_MCALLEN}" rel="noopener" target="_blank">{dirs}</a></div>'
         + f'<div class="loc-card"><p class="loc-card__name">{hou}</p>'
-          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_HOUSTON}" '
+          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_HOUSTON}&amp;hl={lang}" '
           f'title="{"Map of the Carreras Law Firm office in Houston, Texas" if en else "Mapa de la oficina de Carreras Law Firm en Houston, Texas"}"></iframe>'
           '<p class="loc-card__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p>'
           f'<a class="loc-card__tel" href="{TEL}">{PHONE}</a>'
