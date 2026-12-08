@@ -44,6 +44,36 @@
       "source": "/wireframe-en.html",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/carreras-law-firm.html",
+      "destination": "/es/sobre-nosotros/",
+      "statusCode": 301
+    },
+    {
+      "source": "/questions.html",
+      "destination": "/questions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/preguntas.html",
+      "destination": "/es/preguntas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacy-policy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacidad.html",
+      "destination": "/es/politica-de-privacidad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms/",
+      "statusCode": 301
     }
   ]
 }

@@ -9,12 +9,12 @@ This file indexes the firm's key pages, attorney profile, practice areas, and of
 
 ## Firm Overview
 - [Homepage](https://www.carreraslawfirm.com/): McAllen personal injury overview, 24/7 phone number, practice-area links, and office addresses.
-- [About Us](https://www.carreraslawfirm.com/carreras-law-firm.html): Firm philosophy, how the firm works with clients, and office locations (Spanish).
+- [About Us](https://www.carreraslawfirm.com/about/): Firm philosophy, how the firm works with clients, and office locations.
 - [Case Values](https://www.carreraslawfirm.com/#results): How case values are typically determined.
-- [Testimonials](https://www.carreraslawfirm.com/#testimonials): Client reviews.
+- [Testimonials](https://www.carreraslawfirm.com/testimonials/): Client reviews.
 - [Contact Us](https://www.carreraslawfirm.com/#contact): Free consultation form.
 - [Rio Grande Valley Practice Areas](https://www.carreraslawfirm.com/practice-areas/): Hub for the firm's Rio Grande Valley practice-area pages.
-- [Questions](https://www.carreraslawfirm.com/questions.html): Answers to common personal injury questions.
+- [Questions](https://www.carreraslawfirm.com/questions/): Answers to common personal injury questions.
 
 ## Attorneys
 - [Markin Carreras](https://www.carreraslawfirm.com/markin.html): Founder and lead attorney; personal injury trial attorney.
@@ -61,10 +61,11 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
 
 ## Spanish-Language Resources (Recursos en español)
 - [Inicio](https://www.carreraslawfirm.com/es/): Spanish-language homepage.
-- [Sobre nosotros](https://www.carreraslawfirm.com/carreras-law-firm.html): About the firm.
+- [Sobre nosotros](https://www.carreraslawfirm.com/es/sobre-nosotros/): About the firm.
 - [Áreas de práctica](https://www.carreraslawfirm.com/practice-areas/): Practice-area hub (switch to Spanish with the ES button).
 - [Guías legales](https://www.carreraslawfirm.com/resources/legal-guides/): Spanish-language guides.
-- [Preguntas](https://www.carreraslawfirm.com/preguntas.html): Common questions in Spanish.
+- [Preguntas](https://www.carreraslawfirm.com/es/preguntas/): Common questions in Spanish.
+- [Opiniones de clientes](https://www.carreraslawfirm.com/es/testimonios/): Client reviews in Spanish.
 - [Contacto](https://www.carreraslawfirm.com/es/#contact)
 
 ---

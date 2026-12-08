@@ -1,0 +1,46 @@
+{
+  "_how_to_add": "Copy one entry, paste it at the end of the list, change name (first name + last initial) and text (exactly as on Google, no star emojis), then run: python3 scripts/build-reviews.py",
+  "googleReviewsUrl": "https://maps.app.goo.gl/1croEisFrPySvE6G6",
+  "reviews": [
+    {
+      "name": "Grayson W.",
+      "stars": 5,
+      "text": "markin and his team did an amazing job helping me on my case. he was very knowledgeable and if i had any problems understanding something he never hesitated to explain it to me to make sure i was up to speed. he was diligent, timely and honest during the whole process.\nworking with him truly changed my life and i cant in good faith recommend a better attorney. i would give 6 stars if i could."
+    },
+    {
+      "name": "Laura C.",
+      "stars": 5,
+      "text": "I want to sincerely thank the entire team at Carreras Law Firm for everything they did for me. From the beginning, they treated me with kindness, respect, and professionalism, and I always felt that my case was in good hands.\n\nA very special thank you to Attorney Markin Carreras for his dedication, guidance, and for always being there throughout the process. I truly appreciate the way he handled my case and made me feel supported every step of the way.\n\nI also want to give a special thank you to Luis from administration. He was always so helpful, attentive, and professional, and he made sure everything was taken care of. His support made a big difference.\n\nI’m truly grateful to the whole Carreras Law Firm team for their hard work and for treating me with such care. I highly recommend them to anyone who needs a legal team they can trust. Thank you, Carreras Law Firm, for everything!"
+    },
+    {
+      "name": "Celeste C.",
+      "stars": 5,
+      "text": "Markin and his team are really great, honest attorneys. He helped us with a car accident case and I have referred him to several friends for other personal injury cases. They are knowledgable and ultimately, they care about their clients and don't make you feel like you are just another case for them. Highly suggest Markin Carreras!"
+    },
+    {
+      "name": "Zoe N.",
+      "stars": 5,
+      "text": "I recently referred a matter to Markin Carreras and the Carreras Law Firm, and I couldn’t have been happier with how everything was handled. Communication was great, they were responsive throughout the process, and they did an excellent job following through from the initial intake all the way through resolution. As an attorney, it’s important to me to know that when I refer someone, they’re going to be in good hands. I would absolutely recommend Markin and his firm to anyone looking for a professional, communicative, and trustworthy firm."
+    },
+    {
+      "name": "Rafael Q.",
+      "stars": 5,
+      "text": "Great attorney! I highly recommend him."
+    },
+    {
+      "name": "Geovanna C.",
+      "stars": 5,
+      "text": "I had an absolutely wonderful experience with Carreras Law Firm ! From the very beginning, he was incredibly kind, professional, and attentive. He took the time to explain every step of the process clearly, patiently answered all of our questions, and made sure we felt comfortable and supported throughout the entire case.\n\nI truly appreciate his hard work, dedication, and the way he handled everything. We couldn’t be happier with the service we received. I highly recommend him to anyone looking for an accident attorney. Thank you for everything and for making this experience so much easier for us!"
+    },
+    {
+      "name": "Jose M.",
+      "stars": 5,
+      "text": "Fue Genial"
+    },
+    {
+      "name": "Marco M.",
+      "stars": 5,
+      "text": "Muy agradecido con Carreras Law Firm. Después de mi accidente no sabía ni por dónde empezar, y aquí me explicaron todo paso a paso. Siempre me contestaron cuando tuve dudas. Si buscas un abogado de accidentes en McAllen, te los recomiendo."
+    }
+  ]
+}
