@@ -332,55 +332,88 @@
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/carreras-law-firm.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/sobre-nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/about/"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/questions.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/es/sobre-nosotros/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/sobre-nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/about/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.carreraslawfirm.com/testimonials/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/testimonials/"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.carreraslawfirm.com/questions.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.carreraslawfirm.com/preguntas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/questions.html"/>
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/preguntas.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/es/testimonios/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/testimonials/"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.carreraslawfirm.com/questions.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.carreraslawfirm.com/preguntas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/questions.html"/>
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/privacy.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/questions/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/questions/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.carreraslawfirm.com/es/preguntas/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/questions/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.carreraslawfirm.com/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/privacy-policy/"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.carreraslawfirm.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.carreraslawfirm.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/privacy.html"/>
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/privacidad.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/es/politica-de-privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/privacy-policy/"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.carreraslawfirm.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.carreraslawfirm.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/privacy.html"/>
   </url>
 
   <url>
-    <loc>https://www.carreraslawfirm.com/terms.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <loc>https://www.carreraslawfirm.com/terms/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
