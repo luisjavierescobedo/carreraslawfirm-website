@@ -123,6 +123,12 @@ EXTRA_CSS = '''<style>
   .city-grid a{color:var(--klein)}
   @media(max-width:720px){.city-grid{grid-template-columns:repeat(2,1fr)}}
   .article .cta-band{margin-top:56px}
+  .tx-office{margin:18px 0 0;background:#fff;border:1px solid var(--cream-3);border-left:6px solid var(--klein);border-radius:18px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .tx-office__eyebrow{font-family:var(--display);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--klein);margin:0}
+  .tx-office__city{font-family:var(--display);font-weight:600;font-size:clamp(30px,4vw,44px);letter-spacing:-0.03em;line-height:1;color:var(--ink);margin:8px 0 12px}
+  .tx-office__addr{font-size:17px;line-height:1.45;color:var(--ink);margin:0}
+  .tx-office__act{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+  .tx-office__tel{font-family:var(--display);font-weight:600;font-size:22px;color:var(--ink)}
   .cta-band .cta-band__title{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.05;color:var(--cream);font-size:clamp(26px,3.6vw,38px);margin:0 0 12px}
 </style>'''
 
@@ -182,16 +188,18 @@ def hero(h1, title, intro):
 
 
 def cta(lang):
+    # Same blue band as the end of the home page (and Testimonials), in each language.
+    # The title is a <p>, not an <h2>, so the page keeps only the H2s from the sitemap map.
     if lang == 'en':
-        t, p, b, h = ('Not sure which area fits your case?',
-                      'Tell us what happened. A lawyer reviews your case, in Spanish, free and with no obligation.',
-                      'Free consultation', '/contact-us/')
+        t, p, b, h = ('Talk to a McAllen Personal Injury Lawyer Today',
+                      'One call. No commitment. Free consultation. Same-day response guaranteed.',
+                      'Get My Free Consultation →', '/contact-us/')
     else:
-        t, p, b, h = ('¿No sabes cuál área aplica a tu caso?',
-                      'Cuéntanos qué pasó. Un abogado revisa tu caso, en español, sin costo y sin compromiso.',
-                      'Consulta gratis', '/es/contacto/')
+        t, p, b, h = ('Habla hoy con un abogado de lesiones personales en McAllen',
+                      'Una llamada. Sin compromiso. Consulta gratuita. Respuesta el mismo día garantizada.',
+                      'Consulta Gratuita →', '/es/contacto/')
     return (f'<div class="cta-band"><p class="cta-band__title">{t}</p><p>{p}</p>'
-            f'<a class="btn btn--primary" href="{h}">{b}</a></div>')
+            f'<a class="btn btn--secondary-light" href="{h}" style="font-size:17px;padding:18px 32px;"><span>{b}</span></a></div>')
 
 
 def card(title, text, href=None, meta=None, more='Read more'):
@@ -264,9 +272,9 @@ def page_mcallen(lang):
         text = src[lang] if isinstance(src, dict) else vtext(src, lang)
         cards.append(card(en_t if en else es_t, text, href, more='Read more' if en else 'Ver más'))
     items = [((r[0] if en else r[1]), r[2 if en else 3]) for r in MCALLEN]
-    intro = ('Personal injury across McAllen, Brownsville and the Rio Grande Valley. If you got hurt because of someone else, this is our territory. Free consultation in Spanish.'
+    intro = ('Personal injury across McAllen, Brownsville and the Rio Grande Valley. If you got hurt because of someone else, this is our territory. Free consultation in English or Spanish.'
              if en else
-             'Lesiones personales en McAllen, Brownsville y el Valle del Río Grande. Si te lastimaste por culpa de alguien más, este es nuestro territorio. Consulta gratis en español.')
+             'Lesiones personales en McAllen, Brownsville y el Valle del Río Grande. Si te lastimaste por culpa de alguien más, este es nuestro territorio. Consulta gratis en español o inglés.')
     body = (
         '<div class="article">'
         + crumbs(lang, 'McAllen Practice Areas' if en else 'Áreas de práctica en McAllen')
@@ -286,10 +294,10 @@ def page_valley(lang):
     en = lang == 'en'
     intro = VDATA['intro'][lang]
     t = (('Rio Grande Valley Practice Areas - Carreras Law Firm',
-          '15 practice areas we handle across the Rio Grande Valley: car and truck accidents, wrongful death, catastrophic injuries, premises liability and more. Free consultation in Spanish.')
+          '15 practice areas we handle across the Rio Grande Valley: car and truck accidents, wrongful death, catastrophic injuries, premises liability and more. Free consultation in English or Spanish.')
          if en else
          ('Áreas de práctica en el Valle de Texas - Carreras Law Firm',
-          '15 áreas de práctica en el Valle del Río Grande: choques de auto y camión, muerte por negligencia, lesiones catastróficas, responsabilidad de predios y más. Consulta gratis en español.'))
+          '15 áreas de práctica en el Valle del Río Grande: choques de auto y camión, muerte por negligencia, lesiones catastróficas, responsabilidad de predios y más. Consulta gratis en español o inglés.'))
     cards = ''.join(card(c['title'][lang], c['text'][lang], c['href'][lang], c['meta'][lang] if c['meta'] else None,
                          'Read more' if en else 'Ver más') for c in VALLEY)
     items = [(c['title'][lang], c['href'][lang]) for c in sorted(VALLEY, key=lambda c: c['title'][lang].lower())]
@@ -308,19 +316,19 @@ def page_valley(lang):
 
 
 # ── 3 · Areas We Serve / Ubicaciones ──────────────────────────────────────────
-CITIES = ['Brownsville', 'Edinburg', 'Harlingen', 'Mission', 'Pharr', 'Weslaco', 'San Juan', 'Starbase', 'Houston']
+CITIES = ['Brownsville', 'Edinburg', 'Harlingen', 'Mission', 'Pharr', 'Weslaco', 'San Juan', 'Starbase']
 
 
 def page_areas(lang):
     en = lang == 'en'
     t = (('Areas We Serve in Texas - Carreras Law Firm',
-          'Carreras Law Firm represents injury victims throughout the Rio Grande Valley from our McAllen office, plus an office in Houston. (346) 680-2695.')
+          'Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston. (346) 680-2695.')
          if en else
          ('Ubicaciones en Texas - Carreras Law Firm',
-          'Carreras Law Firm representa a víctimas de accidentes en todo el Valle del Río Grande desde nuestra oficina en McAllen, y tenemos oficina en Houston. (346) 680-2695.'))
-    intro = ('Carreras Law Firm represents injury victims throughout the Rio Grande Valley, with our office in McAllen and a second office in Houston.'
+          'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston. (346) 680-2695.'))
+    intro = ('Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston.'
              if en else
-             'Carreras Law Firm representa a víctimas de accidentes en todo el Valle del Río Grande, con nuestra oficina en McAllen y una segunda oficina en Houston.')
+             'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston.')
     dirs = 'Get Directions' if en else 'Cómo llegar'
     mca = 'McAllen Injury Lawyers' if en else 'Abogados de lesiones personales en McAllen'
     hou = 'Houston Injury Lawyers' if en else 'Abogados de lesiones personales en Houston'
@@ -330,16 +338,16 @@ def page_areas(lang):
         '<div class="article">'
         + crumbs(lang, 'Areas We Serve' if en else 'Ubicaciones')
         + hero('Areas We Serve' if en else 'Ubicaciones',
-               'Serving McAllen and the Rio Grande Valley' if en else 'Al servicio de McAllen y el Valle', e(intro))
+               'Serving McAllen, Houston and the Rio Grande Valley' if en else 'Al servicio de McAllen, Houston y el Valle del Río Grande', e(intro))
         + '<div class="loc-grid">'
         + f'<div class="loc-card loc-card--main"><p class="loc-card__name">{mca}</p>'
-          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_MCALLEN}" '
+          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_MCALLEN}&amp;hl={lang}" '
           f'title="{"Map of the Carreras Law Firm office in McAllen, Texas" if en else "Mapa de la oficina de Carreras Law Firm en McAllen, Texas"}"></iframe>'
           '<p class="loc-card__addr">1200 Auburn Ave Ste. 490<br/>McAllen, TX 78504</p>'
           f'<a class="loc-card__tel" href="{TEL}">{PHONE}</a>'
           f'<a class="btn btn--primary" href="{MAPS_MCALLEN}" rel="noopener" target="_blank">{dirs}</a></div>'
         + f'<div class="loc-card"><p class="loc-card__name">{hou}</p>'
-          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_HOUSTON}" '
+          f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_HOUSTON}&amp;hl={lang}" '
           f'title="{"Map of the Carreras Law Firm office in Houston, Texas" if en else "Mapa de la oficina de Carreras Law Firm en Houston, Texas"}"></iframe>'
           '<p class="loc-card__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p>'
           f'<a class="loc-card__tel" href="{TEL}">{PHONE}</a>'
@@ -348,7 +356,13 @@ def page_areas(lang):
         + '<p class="city-lbl">' + ('We Serve All Communities Across the Rio Grande Valley' if en else
                                     'Atendemos a todas las comunidades del Valle del Río Grande') + '</p>'
         + f'<ul class="city-grid">{li}</ul>'
-                + cta(lang) + '</div>\n')
+        + '<p class="city-lbl">' + ('We Serve All of Texas' if en else 'Atendemos todo Texas') + '</p>'
+        + '<div class="tx-office"><div><p class="tx-office__eyebrow">' + ('Houston Office' if en else 'Oficina en Houston') + '</p>'
+          '<p class="tx-office__city">Houston, Texas</p>'
+          '<p class="tx-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p></div>'
+          f'<div class="tx-office__act"><a class="tx-office__tel" href="{TEL}">{PHONE}</a>'
+          f'<a class="btn btn--primary" href="{MAPS_HOUSTON}" rel="noopener" target="_blank">{dirs}</a></div></div>'
+        + cta(lang) + '</div>\n')
     return head(lang, *t, '/areas-we-serve/', '/es/ubicaciones/') + body + FOOT
 
 
@@ -436,7 +450,7 @@ def page_resources(lang):
         '<div class="article">'
         + crumbs(lang, 'Resources' if en else 'Recursos')
         + hero('Texas Personal Injury Resources' if en else 'Recursos de lesiones personales en Texas',
-               'Legal guides, in plain language' if en else 'Guías legales, en español y sin letra chiquita', e(intro))
+               'Legal guides, in plain language' if en else 'Guías legales, en español o inglés y sin letra chiquita', e(intro))
         + f'<p style="font-size:17px;color:var(--ink-60);max-width:62ch;line-height:1.5;margin:18px 0 0">{intro2}</p>'
         + toc
         + h2(0) + gl(GUIDES_PI).replace('</ul>', all_guides + '</ul>') + '</section>'
