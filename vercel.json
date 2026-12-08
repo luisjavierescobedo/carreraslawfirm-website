@@ -74,6 +74,16 @@
       "source": "/terms.html",
       "destination": "/terms/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/",
+      "destination": "/rio-grande-valley-practice-areas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/index.html",
+      "destination": "/rio-grande-valley-practice-areas/",
+      "statusCode": 301
     }
   ]
 }

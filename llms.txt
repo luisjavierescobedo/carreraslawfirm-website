@@ -12,8 +12,10 @@ This file indexes the firm's key pages, attorney profile, practice areas, and of
 - [About Us](https://www.carreraslawfirm.com/about/): Firm philosophy, how the firm works with clients, and office locations.
 - [Case Values](https://www.carreraslawfirm.com/#results): How case values are typically determined.
 - [Testimonials](https://www.carreraslawfirm.com/testimonials/): Client reviews.
-- [Contact Us](https://www.carreraslawfirm.com/#contact): Free consultation form.
-- [Rio Grande Valley Practice Areas](https://www.carreraslawfirm.com/practice-areas/): Hub for the firm's Rio Grande Valley practice-area pages.
+- [Contact Us](https://www.carreraslawfirm.com/contact-us/): Free consultation form, phone, text, WhatsApp and both office addresses.
+- [McAllen Practice Areas](https://www.carreraslawfirm.com/mcallen-practice-areas/): Hub for every personal injury practice area the firm handles in McAllen.
+- [Rio Grande Valley Practice Areas](https://www.carreraslawfirm.com/rio-grande-valley-practice-areas/): Hub for the firm's Rio Grande Valley practice-area pages.
+- [Areas We Serve](https://www.carreraslawfirm.com/areas-we-serve/): Offices in McAllen and Houston and the Rio Grande Valley communities the firm serves.
 - [Questions](https://www.carreraslawfirm.com/questions/): Answers to common personal injury questions.
 
 ## Attorneys
@@ -56,17 +58,21 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
 - Starbase: [Starbase Car Accident Lawyer](https://www.carreraslawfirm.com/practice-areas/car-accident-lawyer-starbase.html) · [Starbase Truck Accident Lawyer](https://www.carreraslawfirm.com/practice-areas/truck-accident-lawyer-starbase.html)
 
 ## Resources
+- [Texas Personal Injury Resources](https://www.carreraslawfirm.com/resources/): Index of the firm's legal guides plus government, court and library resources in McAllen.
 - [Legal Guides](https://www.carreraslawfirm.com/resources/legal-guides/): Texas personal injury guides in English and Spanish.
 - [Videos by Markin Carreras](https://www.carreraslawfirm.com/markin.html): Short videos on how insurance companies handle injury claims in Texas.
 
 ## Spanish-Language Resources (Recursos en español)
 - [Inicio](https://www.carreraslawfirm.com/es/): Spanish-language homepage.
 - [Sobre nosotros](https://www.carreraslawfirm.com/es/sobre-nosotros/): About the firm.
-- [Áreas de práctica](https://www.carreraslawfirm.com/practice-areas/): Practice-area hub (switch to Spanish with the ES button).
+- [Áreas de práctica en McAllen](https://www.carreraslawfirm.com/es/areas-de-practica-en-mcallen/): Practice areas in McAllen, in Spanish.
+- [Áreas de práctica en el Valle](https://www.carreraslawfirm.com/es/areas-de-practica-en-el-valle/): Rio Grande Valley practice areas, in Spanish.
+- [Ubicaciones](https://www.carreraslawfirm.com/es/ubicaciones/): Offices and communities served, in Spanish.
+- [Recursos](https://www.carreraslawfirm.com/es/recursos/): Spanish-language resources index.
 - [Guías legales](https://www.carreraslawfirm.com/resources/legal-guides/): Spanish-language guides.
 - [Preguntas](https://www.carreraslawfirm.com/es/preguntas/): Common questions in Spanish.
 - [Opiniones de clientes](https://www.carreraslawfirm.com/es/testimonios/): Client reviews in Spanish.
-- [Contacto](https://www.carreraslawfirm.com/es/#contact)
+- [Contacto](https://www.carreraslawfirm.com/es/contacto/): Contact page in Spanish.
 
 ---
 
