@@ -415,8 +415,13 @@ LIBRARIES = [
 ]
 
 
+def guide_url(f):
+    # English guides live at /resources/[topic]/ since block 6; Spanish ones are still in legal-guides/
+    return f'/resources/{f[:-5]}/' if os.path.exists(os.path.join(ROOT, 'resources', f[:-5], 'index.html')) else G + f
+
+
 def guide_title(f):
-    m = re.search(r'<h1[^>]*>(.*?)</h1>', read(G.strip('/') + '/' + f), re.S)
+    m = re.search(r'<h1[^>]*>(.*?)</h1>', read(guide_url(f).strip('/') + ('/index.html' if guide_url(f).endswith('/') else '')), re.S)
     return html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
 
 
@@ -438,7 +443,7 @@ def page_resources(lang):
           'Guías legales para víctimas de accidentes en Texas, más agencias de gobierno, cortes y bibliotecas en McAllen y el Valle. Consulta gratis: (346) 680-2695.'))
     k = 0 if en else 1
     gl = lambda rows: '<ul class="res-list">' + ''.join(
-        f'<li><a href="{G}{r[k]}">{e(guide_title(r[k]))}</a></li>' for r in rows) + '</ul>'
+        f'<li><a href="{guide_url(r[k])}">{e(guide_title(r[k]))}</a></li>' for r in rows) + '</ul>'
     s = (('personal-injury-resources', 'Personal Injury Resources', 'Recursos de lesiones personales'),
          ('additional-accident-information', 'Additional Accident Information', 'Información adicional sobre accidentes'),
          ('government-resources', 'Government Resources', 'Recursos del gobierno'),
@@ -452,7 +457,6 @@ def page_resources(lang):
     intro2 = (f'If you were hurt in a car crash, a truck accident, a fall or another accident caused by someone else, call Carreras Law Firm at <a href="{TEL}" style="color:var(--klein)">{PHONE}</a> for a free consultation.'
               if en else
               f'Si te lastimaste en un choque, un accidente de camión, una caída u otro accidente por culpa de alguien más, llama a Carreras Law Firm al <a href="{TEL}" style="color:var(--klein)">{PHONE}</a> para una consulta gratis.')
-    all_guides = ('<li><a href="/resources/legal-guides/">' + ('All legal guides' if en else 'Todas las guías legales (en inglés y español)') + '</a></li>')
     body = (
         '<div class="article">'
         + crumbs(lang, 'Resources' if en else 'Recursos')
@@ -460,7 +464,7 @@ def page_resources(lang):
                'Legal guides, in plain language' if en else 'Guías legales, en español o inglés y sin letra chiquita', e(intro))
         + f'<p style="font-size:17px;color:var(--ink-60);max-width:62ch;line-height:1.5;margin:18px 0 0">{intro2}</p>'
         + toc
-        + h2(0) + gl(GUIDES_PI).replace('</ul>', all_guides + '</ul>') + '</section>'
+        + h2(0) + gl(GUIDES_PI) + '</section>'
         + h2(1) + gl(GUIDES_ACC) + '</section>'
         + h2(2) + ext_list(GOV, lang) + '</section>'
         + h2(3) + ext_list(CITY, lang) + '</section>'
