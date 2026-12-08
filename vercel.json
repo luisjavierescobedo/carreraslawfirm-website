@@ -384,6 +384,111 @@
       "source": "/practice-areas/muerte-por-negligencia",
       "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
       "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas.html",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas.html",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/injury-claim-texas-without-papers.html",
+      "destination": "/resources/injury-claim-texas-without-papers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/injury-claim-texas-without-papers",
+      "destination": "/resources/injury-claim-texas-without-papers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/texas-51-percent-rule.html",
+      "destination": "/resources/texas-51-percent-rule/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/texas-51-percent-rule",
+      "destination": "/resources/texas-51-percent-rule/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/uninsured-motorist-accident-lawyer-texas.html",
+      "destination": "/resources/uninsured-motorist-accident-lawyer-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/uninsured-motorist-accident-lawyer-texas",
+      "destination": "/resources/uninsured-motorist-accident-lawyer-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-not-to-say-insurance-adjuster-texas.html",
+      "destination": "/resources/what-not-to-say-insurance-adjuster-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-not-to-say-insurance-adjuster-texas",
+      "destination": "/resources/what-not-to-say-insurance-adjuster-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas.html",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-truck-accident-texas.html",
+      "destination": "/resources/what-to-do-after-truck-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-truck-accident-texas",
+      "destination": "/resources/what-to-do-after-truck-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/who-pays-medical-bills-after-car-accident-texas.html",
+      "destination": "/resources/who-pays-medical-bills-after-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/who-pays-medical-bills-after-car-accident-texas",
+      "destination": "/resources/who-pays-medical-bills-after-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/",
+      "destination": "/resources/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/index.html",
+      "destination": "/resources/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides",
+      "destination": "/resources/",
+      "statusCode": 301
     }
   ]
 }
