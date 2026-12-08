@@ -365,6 +365,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .reviews__track .testimonial { flex: 0 0 calc((100% - 40px) / 3); scroll-snap-align: start; }
     .testimonial__text p { margin: 0 0 0.8em; }
     .testimonial__text p:last-child { margin-bottom: 0; }
+    .reviews__track { align-items: flex-start; }
+    .reviews__track .testimonial__text { flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; height: calc(1.55em * 6); }
+    .reviews__track .testimonial__text p { margin: 0; }
+    .reviews__track .testimonial.is-open .testimonial__text { display: block; -webkit-line-clamp: unset; line-clamp: none; height: auto; overflow: visible; }
+    .reviews__track .testimonial.is-open .testimonial__text p { margin: 0 0 0.8em; }
+    .reviews__track .testimonial.is-open .testimonial__text p:last-child { margin-bottom: 0; }
+    .testimonial__more { align-self: flex-start; background: none; border: 0; padding: 0; margin-top: -6px; cursor: pointer; font-family: inherit; color: var(--klein); font-size: 13px; font-weight: 500; transition: color var(--dur) var(--ease); }
+    .testimonial__more:hover { color: var(--ink); }
+    .testimonial__more.is-off { visibility: hidden; }
     .reviews__nav { display: flex; justify-content: flex-end; gap: 12px; margin-top: 20px; }
     .reviews__arrow { width: 48px; height: 48px; padding: 0; justify-content: center; }
     .reviews__arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -943,7 +952,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="reviews__track" tabindex="0" role="region" aria-label="Reseñas de clientes en Google">
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>markin and his team did an amazing job helping me on my case. he was very knowledgeable and if i had any problems understanding something he never hesitated to explain it to me to make sure i was up to speed. he was diligent, timely and honest during the whole process.<br>working with him truly changed my life and i cant in good faith recommend a better attorney. i would give 6 stars if i could.</p></div>
+<div class="testimonial__text" id="review-es-1"><p>markin and his team did an amazing job helping me on my case. he was very knowledgeable and if i had any problems understanding something he never hesitated to explain it to me to make sure i was up to speed. he was diligent, timely and honest during the whole process.<br>working with him truly changed my life and i cant in good faith recommend a better attorney. i would give 6 stars if i could.</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-1" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">GW</div>
 <div><div class="testimonial__name">Grayson W.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -951,7 +961,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>I want to sincerely thank the entire team at Carreras Law Firm for everything they did for me. From the beginning, they treated me with kindness, respect, and professionalism, and I always felt that my case was in good hands.</p><p>A very special thank you to Attorney Markin Carreras for his dedication, guidance, and for always being there throughout the process. I truly appreciate the way he handled my case and made me feel supported every step of the way.</p><p>I also want to give a special thank you to Luis from administration. He was always so helpful, attentive, and professional, and he made sure everything was taken care of. His support made a big difference.</p><p>I’m truly grateful to the whole Carreras Law Firm team for their hard work and for treating me with such care. I highly recommend them to anyone who needs a legal team they can trust. Thank you, Carreras Law Firm, for everything!</p></div>
+<div class="testimonial__text" id="review-es-2"><p>I want to sincerely thank the entire team at Carreras Law Firm for everything they did for me. From the beginning, they treated me with kindness, respect, and professionalism, and I always felt that my case was in good hands.</p><p>A very special thank you to Attorney Markin Carreras for his dedication, guidance, and for always being there throughout the process. I truly appreciate the way he handled my case and made me feel supported every step of the way.</p><p>I also want to give a special thank you to Luis from administration. He was always so helpful, attentive, and professional, and he made sure everything was taken care of. His support made a big difference.</p><p>I’m truly grateful to the whole Carreras Law Firm team for their hard work and for treating me with such care. I highly recommend them to anyone who needs a legal team they can trust. Thank you, Carreras Law Firm, for everything!</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-2" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">LC</div>
 <div><div class="testimonial__name">Laura C.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -959,7 +970,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>Markin and his team are really great, honest attorneys. He helped us with a car accident case and I have referred him to several friends for other personal injury cases. They are knowledgable and ultimately, they care about their clients and don't make you feel like you are just another case for them. Highly suggest Markin Carreras!</p></div>
+<div class="testimonial__text" id="review-es-3"><p>Markin and his team are really great, honest attorneys. He helped us with a car accident case and I have referred him to several friends for other personal injury cases. They are knowledgable and ultimately, they care about their clients and don't make you feel like you are just another case for them. Highly suggest Markin Carreras!</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-3" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">CC</div>
 <div><div class="testimonial__name">Celeste C.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -967,7 +979,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>I recently referred a matter to Markin Carreras and the Carreras Law Firm, and I couldn’t have been happier with how everything was handled. Communication was great, they were responsive throughout the process, and they did an excellent job following through from the initial intake all the way through resolution. As an attorney, it’s important to me to know that when I refer someone, they’re going to be in good hands. I would absolutely recommend Markin and his firm to anyone looking for a professional, communicative, and trustworthy firm.</p></div>
+<div class="testimonial__text" id="review-es-4"><p>I recently referred a matter to Markin Carreras and the Carreras Law Firm, and I couldn’t have been happier with how everything was handled. Communication was great, they were responsive throughout the process, and they did an excellent job following through from the initial intake all the way through resolution. As an attorney, it’s important to me to know that when I refer someone, they’re going to be in good hands. I would absolutely recommend Markin and his firm to anyone looking for a professional, communicative, and trustworthy firm.</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-4" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">ZN</div>
 <div><div class="testimonial__name">Zoe N.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -975,7 +988,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>Great attorney! I highly recommend him.</p></div>
+<div class="testimonial__text" id="review-es-5"><p>Great attorney! I highly recommend him.</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-5" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">RQ</div>
 <div><div class="testimonial__name">Rafael Q.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -983,7 +997,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>I had an absolutely wonderful experience with Carreras Law Firm ! From the very beginning, he was incredibly kind, professional, and attentive. He took the time to explain every step of the process clearly, patiently answered all of our questions, and made sure we felt comfortable and supported throughout the entire case.</p><p>I truly appreciate his hard work, dedication, and the way he handled everything. We couldn’t be happier with the service we received. I highly recommend him to anyone looking for an accident attorney. Thank you for everything and for making this experience so much easier for us!</p></div>
+<div class="testimonial__text" id="review-es-6"><p>I had an absolutely wonderful experience with Carreras Law Firm ! From the very beginning, he was incredibly kind, professional, and attentive. He took the time to explain every step of the process clearly, patiently answered all of our questions, and made sure we felt comfortable and supported throughout the entire case.</p><p>I truly appreciate his hard work, dedication, and the way he handled everything. We couldn’t be happier with the service we received. I highly recommend him to anyone looking for an accident attorney. Thank you for everything and for making this experience so much easier for us!</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-6" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">GC</div>
 <div><div class="testimonial__name">Geovanna C.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -991,7 +1006,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>Fue Genial</p></div>
+<div class="testimonial__text" id="review-es-7"><p>Fue Genial</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-7" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">JM</div>
 <div><div class="testimonial__name">Jose M.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -999,7 +1015,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </article>
 <article class="testimonial">
 <div class="testimonial__stars" role="img" aria-label="5 de 5 estrellas"><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
-<div class="testimonial__text"><p>Muy agradecido con Carreras Law Firm. Después de mi accidente no sabía ni por dónde empezar, y aquí me explicaron todo paso a paso. Siempre me contestaron cuando tuve dudas. Si buscas un abogado de accidentes en McAllen, te los recomiendo.</p></div>
+<div class="testimonial__text" id="review-es-8"><p>Muy agradecido con Carreras Law Firm. Después de mi accidente no sabía ni por dónde empezar, y aquí me explicaron todo paso a paso. Siempre me contestaron cuando tuve dudas. Si buscas un abogado de accidentes en McAllen, te los recomiendo.</p></div>
+<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="review-es-8" data-more="Leer más" data-less="Leer menos">Leer más</button>
 <div class="testimonial__author">
 <div class="testimonial__avatar" aria-hidden="true">MM</div>
 <div><div class="testimonial__name">Marco M.</div><div class="testimonial__detail">Reseña de Google</div></div>
@@ -1028,9 +1045,25 @@ document.querySelectorAll('[data-reviews]').forEach(function (box) {
   track.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); track.scrollBy({ left: step() * (e.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth' }); }
   });
+  function clamp() {
+    box.querySelectorAll('.testimonial').forEach(function (card) {
+      if (card.classList.contains('is-open')) return;
+      var text = card.querySelector('.testimonial__text');
+      card.querySelector('.testimonial__more').classList.toggle('is-off', text.scrollHeight <= text.clientHeight + 1);
+    });
+  }
+  box.querySelectorAll('.testimonial__more').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var open = btn.closest('.testimonial').classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open);
+      btn.textContent = open ? btn.dataset.less : btn.dataset.more;
+    });
+  });
   track.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
+  window.addEventListener('resize', function () { update(); clamp(); });
   update();
+  clamp();
+  if (document.fonts) document.fonts.ready.then(clamp);
 });
 </script>
 </section>

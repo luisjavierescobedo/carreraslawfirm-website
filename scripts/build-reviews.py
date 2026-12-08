@@ -25,9 +25,11 @@ PAGES = {  # page -> language
 }
 LABELS = {
     'en': {'detail': 'Google review', 'stars': '5 out of 5 stars', 'cta': 'Read all reviews on Google',
-           'prev': 'Previous review', 'next': 'Next review', 'list': 'Client reviews from Google'},
+           'prev': 'Previous review', 'next': 'Next review', 'list': 'Client reviews from Google',
+           'more': 'Read more', 'less': 'Read less'},
     'es': {'detail': 'Reseña de Google', 'stars': '5 de 5 estrellas', 'cta': 'Ver todas las reseñas en Google',
-           'prev': 'Reseña anterior', 'next': 'Reseña siguiente', 'list': 'Reseñas de clientes en Google'},
+           'prev': 'Reseña anterior', 'next': 'Reseña siguiente', 'list': 'Reseñas de clientes en Google',
+           'more': 'Leer más', 'less': 'Leer menos'},
 }
 STAR = ('<svg viewbox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 '
         '18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>')
@@ -48,12 +50,16 @@ def initials(name):
 def block(data, lang):
     L = LABELS[lang]
     cards = []
-    for r in data['reviews']:
+    for i, r in enumerate(data['reviews'], 1):
+        tid = f'review-{lang}-{i}'
         stars = STAR * int(r.get('stars', 5))
         cards.append(
             '<article class="testimonial">\n'
             f'<div class="testimonial__stars" role="img" aria-label="{L["stars"]}">{stars}</div>\n'
-            f'<div class="testimonial__text">{text_html(r["text"])}</div>\n'
+            f'<div class="testimonial__text" id="{tid}">{text_html(r["text"])}</div>\n'
+            # full text stays in the HTML; CSS clamps it to 6 lines and the page script shows this link only when it is cut
+            f'<button class="testimonial__more is-off" type="button" aria-expanded="false" aria-controls="{tid}" '
+            f'data-more="{L["more"]}" data-less="{L["less"]}">{L["more"]}</button>\n'
             '<div class="testimonial__author">\n'
             f'<div class="testimonial__avatar" aria-hidden="true">{initials(r["name"])}</div>\n'
             f'<div><div class="testimonial__name">{html.escape(r["name"])}</div>'
