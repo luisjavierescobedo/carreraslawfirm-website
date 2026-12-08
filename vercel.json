@@ -84,6 +84,156 @@
       "source": "/practice-areas/index.html",
       "destination": "/rio-grande-valley-practice-areas/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/brain-injury-lawyer.html",
+      "destination": "/rio-grande-valley-brain-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/brain-injury-lawyer",
+      "destination": "/rio-grande-valley-brain-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer.html",
+      "destination": "/rio-grande-valley-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer",
+      "destination": "/rio-grande-valley-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer.html",
+      "destination": "/rio-grande-valley-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer",
+      "destination": "/rio-grande-valley-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/construction-accident-lawyer.html",
+      "destination": "/rio-grande-valley-construction-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/construction-accident-lawyer",
+      "destination": "/rio-grande-valley-construction-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/dog-bite-lawyer.html",
+      "destination": "/rio-grande-valley-dog-bite-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/dog-bite-lawyer",
+      "destination": "/rio-grande-valley-dog-bite-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/dram-shop-lawyer.html",
+      "destination": "/rio-grande-valley-dram-shop-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/dram-shop-lawyer",
+      "destination": "/rio-grande-valley-dram-shop-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/medical-malpractice-lawyer.html",
+      "destination": "/rio-grande-valley-medical-malpractice-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/medical-malpractice-lawyer",
+      "destination": "/rio-grande-valley-medical-malpractice-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer.html",
+      "destination": "/rio-grande-valley-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer",
+      "destination": "/rio-grande-valley-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer.html",
+      "destination": "/rio-grande-valley-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer",
+      "destination": "/rio-grande-valley-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/premises-liability-lawyer.html",
+      "destination": "/rio-grande-valley-premises-liability-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/premises-liability-lawyer",
+      "destination": "/rio-grande-valley-premises-liability-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/slip-and-fall-lawyer.html",
+      "destination": "/rio-grande-valley-slip-and-fall-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/slip-and-fall-lawyer",
+      "destination": "/rio-grande-valley-slip-and-fall-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer.html",
+      "destination": "/rio-grande-valley-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer",
+      "destination": "/rio-grande-valley-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/uber-lyft-accident-lawyer.html",
+      "destination": "/rio-grande-valley-uber-lyft-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/uber-lyft-accident-lawyer",
+      "destination": "/rio-grande-valley-uber-lyft-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/workers-compensation-lawyer.html",
+      "destination": "/rio-grande-valley-workers-compensation-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/workers-compensation-lawyer",
+      "destination": "/rio-grande-valley-workers-compensation-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer.html",
+      "destination": "/rio-grande-valley-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer",
+      "destination": "/rio-grande-valley-wrongful-death-lawyer/",
+      "statusCode": 301
     }
   ]
 }
