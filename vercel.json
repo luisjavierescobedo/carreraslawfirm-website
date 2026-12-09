@@ -1119,6 +1119,106 @@
       "source": "/practice-areas/muerte-negligencia-pharr",
       "destination": "/es/abogado-de-muerte-por-negligencia-en-pharr/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-harlingen.html",
+      "destination": "/harlingen-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-harlingen",
+      "destination": "/harlingen-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-harlingen.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-harlingen",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-harlingen.html",
+      "destination": "/harlingen-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-harlingen",
+      "destination": "/harlingen-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-harlingen.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-harlingen",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-harlingen.html",
+      "destination": "/harlingen-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-harlingen",
+      "destination": "/harlingen-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-harlingen.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-harlingen",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-harlingen.html",
+      "destination": "/harlingen-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-harlingen",
+      "destination": "/harlingen-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-harlingen.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-harlingen",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-harlingen.html",
+      "destination": "/harlingen-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-harlingen",
+      "destination": "/harlingen-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-harlingen.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-harlingen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-harlingen",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-harlingen/",
+      "statusCode": 301
     }
   ]
 }
