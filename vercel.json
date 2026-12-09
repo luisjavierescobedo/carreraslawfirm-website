@@ -1359,6 +1359,86 @@
       "source": "/practice-areas/accidentes-camion-weslaco",
       "destination": "/es/abogado-de-accidentes-de-camion-en-weslaco/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-san-juan.html",
+      "destination": "/san-juan-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-san-juan",
+      "destination": "/san-juan-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-sanjuan.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-san-juan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-sanjuan",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-san-juan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-san-juan.html",
+      "destination": "/san-juan-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-san-juan",
+      "destination": "/san-juan-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-sanjuan.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-san-juan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-sanjuan",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-san-juan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-starbase.html",
+      "destination": "/starbase-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-starbase",
+      "destination": "/starbase-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-starbase.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-starbase/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-starbase",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-starbase/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-starbase.html",
+      "destination": "/starbase-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-starbase",
+      "destination": "/starbase-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-starbase.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-starbase/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-starbase",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-starbase/",
+      "statusCode": 301
     }
   ]
 }
