@@ -416,8 +416,11 @@ LIBRARIES = [
 
 
 def guide_url(f):
-    # English guides live at /resources/[topic]/ since block 6; Spanish ones are still in legal-guides/
-    return f'/resources/{f[:-5]}/' if os.path.exists(os.path.join(ROOT, 'resources', f[:-5], 'index.html')) else G + f
+    # English guides live at /resources/[tema]/ (block 6), Spanish ones at /es/recursos/[tema]/ (block 7)
+    for d in ('resources', 'es/recursos'):
+        if os.path.exists(os.path.join(ROOT, d, f[:-5], 'index.html')):
+            return f'/{d}/{f[:-5]}/'
+    return G + f
 
 
 def guide_title(f):
