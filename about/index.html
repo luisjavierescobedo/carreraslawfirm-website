@@ -262,6 +262,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* ─── SVG icon helper ─── */
     .icon-svg { display: inline-flex; align-items: center; justify-content: center; }
     .icon-svg svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    /* ─── Celular (block 15): solo pantallas angostas, compu sin cambios ─── */
+    @media (max-width: 760px) {
+      .clf-hero { grid-template-columns: 1fr; }
+      .clf-hero__panel { margin-left: 0; margin-top: 16px; padding: 32px 24px 28px; }
+      .clf-hero__actions { flex-wrap: wrap; }
+      .clf-hero__foot { grid-template-columns: 1fr; gap: 12px; }
+      .clf-section--blue { padding: 48px 24px 56px; }
+      .clf-section__head { grid-template-columns: auto 1fr; row-gap: 8px; }
+      .clf-principios__row, .clf-process li { grid-template-columns: 1fr; gap: 12px; }
+      .clf-areas { grid-template-columns: 1fr; }
+      .clf-cases { grid-template-columns: 1fr 1fr; }
+      .clf-markin { grid-template-columns: 1fr; }
+      .clf-markin__copy { padding: 32px 24px; }
+    }
   </style>
 <link rel="stylesheet" href="/assets/css/chrome.css"/>
 </head>
@@ -445,7 +459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h3>Our Texas Personal Injury Law Offices Near You</h3>
 <div class="sc-offices__grid">
 <div class="sc-office"><p class="sc-office__name">McAllen Injury Lawyers</p><p class="sc-office__addr">1200 Auburn Ave Ste. 490<br/>McAllen, TX 78504</p><a href="tel:+13466802695">(346) 680-2695</a><a class="sc-office__dir" href="https://maps.app.goo.gl/1croEisFrPySvE6G6" target="_blank" rel="noopener">Get Directions →</a></div>
-<div class="sc-office"><p class="sc-office__name">Houston Injury Lawyers</p><p class="sc-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p><a href="tel:+13466802695">(346) 680-2695</a></div>
+<div class="sc-office"><p class="sc-office__name">Houston Injury Lawyers</p><p class="sc-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p><a href="tel:+13466802695">(346) 680-2695</a><a class="sc-office__dir" href="https://www.google.com/maps/search/?api=1&amp;query=440+Louisiana+St+Suite+972+Houston+TX+77002" target="_blank" rel="noopener">Get Directions →</a></div>
 </div>
 </section>
 <div class="sc-footer__row">
