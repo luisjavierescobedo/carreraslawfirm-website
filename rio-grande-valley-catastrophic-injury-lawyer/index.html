@@ -10,6 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- NOTA LEGAL PARA REVISIÓN DE MARKIN: Regla del 51%. Sin topes de daños para lesiones. Daños futuros y life care plan. [REVISAR MARKIN] -->
 <style>
   :root{
     --klein:#002FA7; --klein-hover:#003ED1; --cream:#FEF9F6; --black:#0F0F0F;
@@ -17,18 +18,17 @@
     --ink-60:rgba(15,15,15,.60); --ink-40:rgba(15,15,15,.40); --ink-10:rgba(15,15,15,.08);
     --on-blue:#FEF9F6; --on-blue-muted:rgba(254,249,246,.55); --on-blue-line:rgba(254,249,246,.18);
     --display:"General Sans",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif;
-    --r-md:14px; --r-lg:22px; --r-xl:32px;
-    --ease:cubic-bezier(.32,.72,.24,1); --dur:240ms;
-    --gutter:clamp(20px,4vw,64px); --max-w:1240px;
-    --shadow-blue:0 12px 32px rgba(0,47,167,.18); --success:#1A7F37;
+    --r-md:14px; --r-lg:22px; --r-xl:32px; --ease:cubic-bezier(.32,.72,.24,1); --dur:240ms;
+    --gutter:clamp(20px,4vw,64px); --max-w:1240px; --shadow-blue:0 12px 32px rgba(0,47,167,.18);
+    --success:#1A7F37; --amber:#9A6B14; --amber-bg:#FBF3E4;
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);letter-spacing:-0.02em;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.05;margin:0}
-
-  /* BASE */
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  [data-en]{display:none} html[lang="en"] [data-en]{display:revert} html[lang="en"] [data-es]{display:none}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.5;letter-spacing:-0.02em;-webkit-font-smoothing:antialiased}
+  a{color:var(--klein);text-decoration:none}
+  h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.06;margin:0}
+  p{margin:0 0 1.05em}
+  /* SHARED */
 /* ─── Buttons ─── */
     .btn{font-family: var(--display); font-weight: 500; font-size: 15px; letter-spacing: -0.02em; border: none; border-radius: 999px; padding: 14px 28px; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; transition: background var(--dur) var(--ease), color var(--dur) var(--ease), transform 140ms var(--ease);}
 .btn:active{transform: translateY(1px);}
@@ -88,7 +88,6 @@
 .footer__cols a:hover{color: var(--klein);}
 .footer__bot{display: flex; justify-content: space-between; margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--ink-10); font-size: 12px; color: var(--ink-40);}
 
-/* RESPONSIVE */
 @media (max-width: 768px) {
   .header__nav{display: none;}
   .header__phone{display: none;}
@@ -101,7 +100,74 @@
 @media (max-width: 480px) {
   .footer__cols{grid-template-columns: 1fr;}
 }
+.langtog{display:flex;border:1px solid var(--cream-3);border-radius:999px;overflow:hidden;margin-left:8px}
+.langtog button{border:none;background:transparent;padding:6px 12px;cursor:pointer;color:var(--ink-40);font-weight:600;font-size:13px;font-family:var(--display)}
+.langtog button.on{background:var(--klein);color:var(--cream)}
 
+  .article{max-width:var(--max-w);margin:0 auto;padding:0 var(--gutter)}
+  .breadcrumb{padding:24px 0 0;font-size:13px;color:var(--ink-40)}
+  .breadcrumb a{color:var(--ink-40)} .breadcrumb a:hover{color:var(--klein)} .breadcrumb span.sep{margin:0 8px}
+  .hero{padding:36px 0 20px;max-width:820px}
+  .kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--klein);margin-bottom:16px}
+  .hero h1{font-size:clamp(38px,5vw,58px);line-height:1.0}
+  .hero .sub{font-size:20px;color:var(--ink-60);margin-top:20px;max-width:56ch}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{text-decoration:none}
+  .statband{background:var(--klein);color:var(--on-blue);border-radius:var(--r-xl);padding:30px 32px;margin:32px 0;max-width:820px}
+  .statband .st{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--on-blue-muted);margin-bottom:16px}
+  .statband .statgrid{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .statband .v{font-family:var(--display);font-size:clamp(44px,7vw,72px);font-weight:600;line-height:1;color:var(--cream)}
+  .statband .l{font-size:16px;color:var(--on-blue-muted);line-height:1.5;flex:1;min-width:220px}
+  .local{background:var(--cream-2);border-radius:var(--r-md);padding:20px 24px;margin:24px 0;max-width:820px;font-size:16px;color:var(--ink-60);line-height:1.55}
+  .local strong{color:var(--klein);font-family:var(--display);font-weight:600}
+  .answer{background:#fff;border:1px solid var(--cream-3);border-left:4px solid var(--klein);border-radius:var(--r-md);padding:22px 26px;margin:24px 0;box-shadow:var(--shadow-blue);max-width:820px}
+  .answer .lbl{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--klein);margin-bottom:9px}
+  .answer p{font-size:19px;line-height:1.5;margin:0;font-weight:500}
+  .answer strong{color:var(--klein)}
+  .toc{background:var(--cream-2);border-radius:var(--r-md);padding:22px 26px;margin:34px 0;max-width:820px}
+  .toc .lbl{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--klein);margin-bottom:12px}
+  .toc ol{margin:0;padding:0;list-style:none;counter-reset:t}
+  .toc li{counter-increment:t;padding:5px 0;font-size:16px;display:flex;gap:11px;align-items:baseline}
+  .toc li::before{content:counter(t,decimal-leading-zero);font-family:var(--display);font-size:12px;font-weight:600;color:var(--klein);flex:0 0 auto}
+  .toc a{color:var(--ink)} .toc a:hover{color:var(--klein)}
+  .body{max-width:760px;padding:8px 0 20px}
+  .body section{padding:28px 0;border-top:1px solid var(--ink-10)}
+  .body section:first-child{border-top:none}
+  .body h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:14px;scroll-margin-top:90px}
+  .body p{font-size:18px;color:var(--ink)}
+  .body ul{margin:0 0 1.05em;padding-left:0;list-style:none}
+  .body ul li{position:relative;padding:9px 0 9px 30px;border-bottom:1px solid var(--ink-10)}
+  .body ul li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--klein)}
+  .body ul li:last-child{border-bottom:none}
+  .body strong{color:var(--ink)}
+  .tip{background:var(--amber-bg);border-radius:var(--r-md);padding:18px 22px;margin:24px 0;font-size:16px;color:#5a4a23;max-width:760px}
+  .tip .tl{font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+  .related{border:1px solid var(--cream-3);border-radius:var(--r-md);padding:20px 24px;margin:24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;background:#fff;max-width:760px;transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
+  .related:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,47,167,.10)}
+  .related .rt{font-size:12px;font-family:var(--display);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-40);margin-bottom:5px}
+  .related .rl{font-size:18px;font-family:var(--display);font-weight:600;color:var(--ink)}
+  .related .arrow{color:var(--klein);font-size:24px;flex:0 0 auto}
+  .midcta{background:var(--cream-2);border-radius:var(--r-lg);padding:28px 30px;margin:30px 0;max-width:760px;text-align:center}
+  .midcta .mt{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.4vw,24px);margin-bottom:16px;color:var(--ink)}
+  .midcta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .cta{background:var(--klein);color:var(--on-blue);border-radius:var(--r-xl);padding:40px 34px;margin:40px 0 20px;text-align:center;max-width:var(--max-w)}
+  .cta h2{color:var(--cream);font-size:clamp(26px,4vw,40px);margin-bottom:12px}
+  .cta p{color:var(--on-blue-muted);font-size:17px;max-width:48ch;margin:0 auto 22px}
+  .cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .cta .btn--primary{background:var(--cream);color:var(--klein)} .cta .btn--primary:hover{background:#fff}
+  .cta .btn--ghost-light{background:transparent;color:var(--cream);border:1.5px solid var(--cream);padding:14px 28px}
+  .cta .btn--ghost-light:hover{background:var(--cream);color:var(--klein)}
+  .cta .fine{margin-top:18px;font-size:13px;color:var(--on-blue-muted)}
+  .offices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px auto 40px;max-width:760px}
+  @media(max-width:600px){.offices{grid-template-columns:1fr}}
+  .office{background:#fff;border:1px solid var(--cream-3);border-radius:var(--r-md);padding:18px 20px}
+  .office .ol{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--klein);margin-bottom:8px;font-family:var(--display)}
+  .office .oa{font-size:15px;color:var(--ink);line-height:1.5}
+  .office .op{font-family:var(--display);font-weight:600;font-size:15px;color:var(--ink);margin-top:8px;display:block}
+  .disclaimer{margin:36px 0 12px;padding:24px 28px;background:var(--cream-2);border-radius:var(--r-md);font-family:var(--body);font-size:15px;line-height:1.7;color:var(--ink)}
+  .disclaimer .dt{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-60);margin-bottom:12px}
+  .disclaimer p{margin:0}
+  /* indice del Valle */
   .article{max-width:var(--max-w);margin:0 auto;padding:0 var(--gutter)}
   .breadcrumb{padding:24px 0 0;font-size:13px;color:var(--ink-40)}
   .breadcrumb a{color:var(--ink-40)} .breadcrumb a:hover{color:var(--klein)}
@@ -124,6 +190,9 @@
   .cta-band .btn--primary:hover{background:#fff}
   .ghero h1.eyebrow{font-family:var(--body);font-size:13px;line-height:normal;letter-spacing:.08em;max-width:none}
   .ghero p.h1-sub{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.05;margin:0;font-size:clamp(36px,5vw,60px);max-width:18ch;color:var(--ink)}
+  .hero h1.kicker{font-family:var(--body);font-size:13px;line-height:1.5;letter-spacing:.08em}
+  .hero p.h1-sub{font-family:var(--display);font-weight:600;letter-spacing:-0.03em;line-height:1.0;margin:0;font-size:clamp(38px,5vw,58px);color:var(--ink)}
+
 </style>
 <link rel="stylesheet" href="/assets/css/chrome.css"/>
 </head>
@@ -149,8 +218,117 @@
 <span class="sep">/</span>
 <span style="color:var(--ink-60)"><span>Catastrophic injuries</span></span>
 </nav>
+<div class="hero">
+<h1 class="kicker"><span>Rio Grande Valley Catastrophic Injury Lawyer</span></h1>
+<p class="h1-sub"><span>Catastrophic injury lawyer in the Valley</span></p>
+<p class="sub"><span>A catastrophic injury changes your life and your family's forever, and its costs last a lifetime. We fight for compensation that covers not just today, but all the years ahead.</span></p>
+<div class="hero-cta">
+<a class="btn btn--primary" href="/#intake"><span>Get a free case review</span></a>
+<a class="btn btn--secondary wa-link" href="https://wa.me/19563286064?text=Hi%2C%20I%20have%20a%20severe%20injury%20from%20an%20accident%20in%20the%20Valley%20and%20I%20need%20help." rel="noopener" target="_blank"><span>Or message us on WhatsApp</span></a>
+</div>
+</div>
+<div class="statband">
+<div class="st"><span>The context in the Valley</span></div>
+<div class="statgrid">
+<div class="v">103</div>
+<div class="l"><span>road deaths across the Rio Grande Valley in 2024 (TxDOT); many others survive with catastrophic injuries that change their lives completely.</span></div>
+</div>
+</div>
+<div class="local">
+<strong><span>Local context:</span></strong>
+<span> Across the Rio Grande Valley, the highways connecting McAllen, Brownsville, and the border cities see thousands of accidents a year, many on high-traffic corridors and commercial crossings.</span>
+</div>
+<div class="answer">
+<div class="lbl"><span>The first thing you should know</span></div>
+<p><span>A catastrophic injury is one that leaves permanent consequences: spinal cord damage, amputations, severe burns, serious brain injury. In Texas you can claim for it <strong>as long as your responsibility is 50% or less</strong>, with no special damage caps.</span></p>
+</div>
+<nav class="toc">
+<div class="lbl"><span>On this page</span></div>
+<ol>
+<li><a href="#que"><span>What counts as catastrophic</span></a></li>
+<li><a href="#costos"><span>The lifetime costs</span></a></li>
+<li><a href="#valor"><span>Why the value is so high</span></a></li>
+<li><a href="#prisa"><span>Do not accept the first offer</span></a></li>
+<li><a href="#ayuda"><span>How Carreras helps</span></a></li>
+</ol>
+</nav>
+<div class="body">
+<section id="que">
+<h2><span>What counts as a catastrophic injury</span></h2>
+<p><span>A catastrophic injury is one that leaves permanent effects and changes how you will live the rest of your life:</span></p>
+<ul>
+<li><span>Spinal cord injuries and paralysis.</span></li>
+<li><span>Amputations or loss of a limb.</span></li>
+<li><span>Severe traumatic brain injury.</span></li>
+<li><span>Severe burns and disfigurement.</span></li>
+<li><span>Organ damage requiring permanent care.</span></li>
+</ul>
+</section>
+<section id="costos">
+<h2><span>The costs that last a lifetime</span></h2>
+<p><span>These injuries are not closed with a few bills. They require surgeries, prolonged rehabilitation, specialized equipment, home adaptations, and often lifetime care. On top of that comes the loss of the ability to work.</span></p>
+<p><span>That is why a catastrophic case is built differently: you must project costs over decades. We work with doctors and experts who document what the person will need for their entire life.</span></p>
+</section>
+<section id="valor">
+<h2><span>Why the real value is so high</span></h2>
+<p><span>The insurer will treat your case as if it were a common injury. It is not. The real value includes future treatment, lifetime loss of income, the adaptations you will need, and the impact on your quality of life and your family's.</span></p>
+<p><span>Documenting all of that correctly is the difference between an offer that runs out in a few years and compensation that truly covers what is coming.</span></p>
+</section>
+<section id="prisa">
+<h2><span>Why you should not accept the first offer</span></h2>
+<p><span>With a catastrophic injury, settling early is almost always a costly mistake: once you sign, you cannot claim again even if your condition worsens or new costs arise.</span></p>
+<p><span>You should never have to decide that alone, under pressure, while you recover. That is when you need someone on your side.</span></p>
+</section>
+<section id="ayuda">
+<h2><span>Why Choose Carreras Law Firm for Your Rio Grande Valley Catastrophic Injury Case?</span></h2>
+<p><span>We work with doctors and experts to document the full extent of your injury and project the costs of your entire life. We fight so the insurer does not minimize what you went through or what you will need.</span></p>
+<p><span>We handle your case in English or Spanish and charge nothing unless we win. The consultation is free and with no obligation.</span></p>
+</section>
+<div aria-label="Legal disclaimer" class="disclaimer">
+<div class="dt"><span>Legal Disclaimer</span></div>
+<p><span>This page is provided by Carreras Law Firm, PLLC for general informational and educational purposes only. It is not legal advice and is not a substitute for advice from a licensed attorney about your specific situation. Every case is different, and the law changes over time. Reading this page, or contacting our firm through this website, does not create an attorney-client relationship. Please do not send confidential information until an attorney-client relationship has been established in writing. Nothing on this page guarantees any particular result. If you have been injured in Texas, contact Carreras Law Firm, PLLC for a free consultation with an attorney. Attorney Markin Carreras is licensed to practice law in Texas. Principal office in Houston, Texas.</span></p>
+</div>
+</div>
+<div class="tip">
+<div class="tl"><span>The value is in the future</span></div>
+<span>In a catastrophic injury, most of the cost is not today's bills, but the years of care ahead. A well-done case accounts for all of them.</span>
+</div>
+<a class="related" href="/rio-grande-valley-wrongful-death-lawyer/">
+<div>
+<div class="rt"><span>Related</span></div>
+<div class="rl"><span>Wrongful death in the Valley</span></div>
+</div>
+<span class="arrow">→</span>
+</a>
+<div class="midcta">
+<div class="mt"><span>Did a serious injury change your life in the Valley? Tell us what happened.</span></div>
+<div class="btns">
+<a class="btn btn--primary" href="/#intake"><span>Get a free case review</span></a>
+<a class="btn btn--secondary wa-link" href="https://wa.me/19563286064?text=Hi%2C%20I%20have%20a%20severe%20injury%20from%20an%20accident%20in%20the%20Valley%20and%20I%20need%20help." rel="noopener" target="_blank"><span>WhatsApp</span></a>
+</div>
+</div>
+<div class="cta">
+<h2><span>Call Our Rio Grande Valley Catastrophic Injury Attorneys Today for a Free Consultation</span></h2>
+<p><span>A lawyer on our team reviews your case, in English or Spanish, and tells you honestly what options you have. Free and with no obligation.</span></p>
+<div class="btns">
+<a class="btn btn--primary" href="/#intake"><span>Get a free case review</span></a>
+<a class="btn btn--ghost-light wa-link" href="https://wa.me/19563286064?text=Hi%2C%20I%20have%20a%20severe%20injury%20from%20an%20accident%20in%20the%20Valley%20and%20I%20need%20help." rel="noopener" target="_blank"><span>Or message us on WhatsApp</span></a>
+</div>
+<div class="fine"><span>Free consultation · No fee unless we win</span></div>
+</div>
+<div class="offices">
+<div class="office">
+<div class="ol"><span>McAllen Office</span></div>
+<div class="oa">1200 Auburn Ave, Ste. 490<br/>McAllen, TX 78504</div>
+<span class="op">(346) 680-2695</span>
+</div>
+<div class="office">
+<div class="ol"><span>Houston Office</span></div>
+<div class="oa">440 Louisiana St., Suite 972<br/>Houston, TX 77002</div>
+<span class="op">(346) 680-2695</span>
+</div>
+</div>
 <section class="ghero">
-<h1 class="eyebrow">Rio Grande Valley Catastrophic Injury Lawyer</h1>
 <p class="h1-sub">Catastrophic injuries</p>
 <p>Spinal cord damage, amputations, severe burns, serious brain injury. Cases where life changes forever, and the numbers that compensate for that change are the largest seen in court. Choose your city.</p>
 </section>
@@ -158,11 +336,6 @@
 <a class="pa-card" href="/mcallen-catastrophic-injury-lawyer/">
 <h3>Catastrophic · McAllen</h3>
 <p>Catastrophic cases in McAllen: the biggest you'll see.</p>
-<span class="more"><span>Read more</span> →</span>
-</a>
-<a class="pa-card" href="/practice-areas/catastrophic-injury-lawyer-valley.html">
-<h3>Catastrophic · The Valley</h3>
-<p>Regional coverage for life-changing cases.</p>
 <span class="more"><span>Read more</span> →</span>
 </a>
 </section>
