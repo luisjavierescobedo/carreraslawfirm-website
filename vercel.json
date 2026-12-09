@@ -489,6 +489,96 @@
       "source": "/resources/legal-guides",
       "destination": "/resources/",
       "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas.html",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas.html",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/reclamo-de-lesiones-sin-papeles-texas.html",
+      "destination": "/es/recursos/reclamo-de-lesiones-sin-papeles-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/reclamo-de-lesiones-sin-papeles-texas",
+      "destination": "/es/recursos/reclamo-de-lesiones-sin-papeles-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/regla-51-texas.html",
+      "destination": "/es/recursos/regla-51-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/regla-51-texas",
+      "destination": "/es/recursos/regla-51-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-pasa-si-el-otro-conductor-no-tiene-seguro-texas.html",
+      "destination": "/es/recursos/que-pasa-si-el-otro-conductor-no-tiene-seguro-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-pasa-si-el-otro-conductor-no-tiene-seguro-texas",
+      "destination": "/es/recursos/que-pasa-si-el-otro-conductor-no-tiene-seguro-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/declaracion-grabada-al-seguro-texas.html",
+      "destination": "/es/recursos/declaracion-grabada-al-seguro-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/declaracion-grabada-al-seguro-texas",
+      "destination": "/es/recursos/declaracion-grabada-al-seguro-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-hacer-despues-de-un-choque-en-texas.html",
+      "destination": "/es/recursos/que-hacer-despues-de-un-choque-en-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-hacer-despues-de-un-choque-en-texas",
+      "destination": "/es/recursos/que-hacer-despues-de-un-choque-en-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/primeros-pasos-accidente-camion-texas.html",
+      "destination": "/es/recursos/primeros-pasos-accidente-camion-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/primeros-pasos-accidente-camion-texas",
+      "destination": "/es/recursos/primeros-pasos-accidente-camion-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/quien-paga-mis-cuentas-medicas-accidente-texas.html",
+      "destination": "/es/recursos/quien-paga-mis-cuentas-medicas-accidente-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/quien-paga-mis-cuentas-medicas-accidente-texas",
+      "destination": "/es/recursos/quien-paga-mis-cuentas-medicas-accidente-texas/",
+      "statusCode": 301
     }
   ]
 }
