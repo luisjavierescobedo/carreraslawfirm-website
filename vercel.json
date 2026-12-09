@@ -679,6 +679,106 @@
       "source": "/practice-areas/workers-compensation-lawyer-mcallen",
       "destination": "/mcallen-workers-compensation-lawyer/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-mcallen.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-mcallen",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-mcallen.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-mcallen",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-mcallen.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-mcallen",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-mcallen.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-mcallen",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesion-cerebral-mcallen.html",
+      "destination": "/es/abogado-de-lesion-cerebral-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesion-cerebral-mcallen",
+      "destination": "/es/abogado-de-lesion-cerebral-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas-mcallen.html",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas-mcallen",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-mcallen.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-mcallen",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/responsabilidad-predios-mcallen.html",
+      "destination": "/es/abogado-de-responsabilidad-de-predios-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/responsabilidad-predios-mcallen",
+      "destination": "/es/abogado-de-responsabilidad-de-predios-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/resbalon-caida-mcallen.html",
+      "destination": "/es/abogado-de-resbalon-y-caida-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/resbalon-caida-mcallen",
+      "destination": "/es/abogado-de-resbalon-y-caida-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/compensacion-laboral-mcallen.html",
+      "destination": "/es/abogado-de-compensacion-laboral-en-mcallen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/compensacion-laboral-mcallen",
+      "destination": "/es/abogado-de-compensacion-laboral-en-mcallen/",
+      "statusCode": 301
     }
   ]
 }
