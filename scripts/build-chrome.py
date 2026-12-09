@@ -46,12 +46,12 @@ MENU = {
     'es': [
         ('Sobre Nosotros', [('Sobre nuestro despacho en McAllen', '/es/sobre-nosotros/'), ('Testimonios', '/es/testimonios/')]),
         ('Áreas de Práctica', [
-            ('Lesiones Cerebrales', '/practice-areas/lesion-cerebral-mcallen.html'),
-            ('Accidentes de Auto', '/practice-areas/accidentes-auto-mcallen.html'),
-            ('Accidentes de Motocicleta', '/practice-areas/accidentes-moto-mcallen.html'),
-            ('Accidentes de Camión', '/practice-areas/accidentes-camion-mcallen.html'),
-            ('Resbalones y Caídas', '/practice-areas/resbalon-caida-mcallen.html'),
-            ('Muerte por Negligencia', '/practice-areas/muerte-negligencia-mcallen.html'),
+            ('Lesiones Cerebrales', '/es/abogado-de-lesion-cerebral-en-mcallen/'),
+            ('Accidentes de Auto', '/es/abogado-de-accidentes-de-auto-en-mcallen/'),
+            ('Accidentes de Motocicleta', '/es/abogado-de-accidentes-de-motocicleta-en-mcallen/'),
+            ('Accidentes de Camión', '/es/abogado-de-accidentes-de-camion-en-mcallen/'),
+            ('Resbalones y Caídas', '/es/abogado-de-resbalon-y-caida-en-mcallen/'),
+            ('Muerte por Negligencia', '/es/abogado-de-muerte-por-negligencia-en-mcallen/'),
             ('Ver Más +', '/es/areas-de-practica-en-mcallen/'),
         ]),
         ('Ubicaciones', [('McAllen', '/es/'), ('Ver Más +', '/es/ubicaciones/')]),
