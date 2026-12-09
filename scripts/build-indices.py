@@ -234,21 +234,21 @@ def vtext(key, lang):
 PA = '/practice-areas/'
 MCALLEN = [  # (EN label, ES label, EN href, ES href) — map v8 order; None = no McAllen page yet
     ('Personal Injury', 'Lesiones personales', '/', '/es/'),
-    ('Brain Injury', 'Lesión cerebral', PA + 'brain-injury-lawyer-mcallen.html', PA + 'lesion-cerebral-mcallen.html'),
-    ('Car Accident', 'Accidentes de auto', PA + 'car-accident-lawyer-mcallen.html', PA + 'accidentes-auto-mcallen.html'),
-    ('Catastrophic Injury', 'Lesiones catastróficas', PA + 'catastrophic-injury-lawyer-mcallen.html', PA + 'lesiones-catastroficas-mcallen.html'),
+    ('Brain Injury', 'Lesión cerebral', '/mcallen-brain-injury-lawyer/', PA + 'lesion-cerebral-mcallen.html'),
+    ('Car Accident', 'Accidentes de auto', '/mcallen-car-accident-lawyer/', PA + 'accidentes-auto-mcallen.html'),
+    ('Catastrophic Injury', 'Lesiones catastróficas', '/mcallen-catastrophic-injury-lawyer/', PA + 'lesiones-catastroficas-mcallen.html'),
     ('Construction Accident', 'Accidentes de construcción', None, None),
     ('Dog Bite', 'Mordida de perro', None, None),
     ('Dram Shop', 'Ley de bares (dram shop)', None, None),
     ('Medical Malpractice', 'Negligencia médica', None, None),
-    ('Motorcycle Accident', 'Accidentes de motocicleta', PA + 'motorcycle-accident-lawyer-mcallen.html', PA + 'accidentes-moto-mcallen.html'),
-    ('Pedestrian Accident', 'Accidentes de peatón', PA + 'pedestrian-accident-lawyer-mcallen.html', PA + 'accidentes-peaton-mcallen.html'),
-    ('Premises Liability', 'Responsabilidad de predios', PA + 'premises-liability-lawyer-mcallen.html', PA + 'responsabilidad-predios-mcallen.html'),
-    ('Slip and Fall', 'Resbalón y caída', PA + 'slip-and-fall-lawyer-mcallen.html', PA + 'resbalon-caida-mcallen.html'),
-    ('Truck Accident', 'Accidentes de camión', PA + 'truck-accident-lawyer-mcallen.html', PA + 'accidentes-camion-mcallen.html'),
+    ('Motorcycle Accident', 'Accidentes de motocicleta', '/mcallen-motorcycle-accident-lawyer/', PA + 'accidentes-moto-mcallen.html'),
+    ('Pedestrian Accident', 'Accidentes de peatón', '/mcallen-pedestrian-accident-lawyer/', PA + 'accidentes-peaton-mcallen.html'),
+    ('Premises Liability', 'Responsabilidad de predios', '/mcallen-premises-liability-lawyer/', PA + 'responsabilidad-predios-mcallen.html'),
+    ('Slip and Fall', 'Resbalón y caída', '/mcallen-slip-and-fall-lawyer/', PA + 'resbalon-caida-mcallen.html'),
+    ('Truck Accident', 'Accidentes de camión', '/mcallen-truck-accident-lawyer/', PA + 'accidentes-camion-mcallen.html'),
     ('Uber and Lyft Accident', 'Accidentes de Uber y Lyft', None, None),
-    ("Workers' Compensation", 'Compensación laboral', PA + 'workers-compensation-lawyer-mcallen.html', PA + 'compensacion-laboral-mcallen.html'),
-    ('Wrongful Death', 'Muerte por negligencia', PA + 'wrongful-death-lawyer-mcallen.html', PA + 'muerte-negligencia-mcallen.html'),
+    ("Workers' Compensation", 'Compensación laboral', '/mcallen-workers-compensation-lawyer/', PA + 'compensacion-laboral-mcallen.html'),
+    ('Wrongful Death', 'Muerte por negligencia', '/mcallen-wrongful-death-lawyer/', PA + 'muerte-negligencia-mcallen.html'),
 ]
 M = {r[0]: r for r in MCALLEN}
 # the 8 featured cards of the map; texts from the old Valley index (home hero for Personal Injury)
