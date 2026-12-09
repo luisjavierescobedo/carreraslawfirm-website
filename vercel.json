@@ -1219,6 +1219,146 @@
       "source": "/practice-areas/muerte-negligencia-harlingen",
       "destination": "/es/abogado-de-muerte-por-negligencia-en-harlingen/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-mission.html",
+      "destination": "/mission-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-mission",
+      "destination": "/mission-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-mission.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-mission",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-mission.html",
+      "destination": "/mission-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-mission",
+      "destination": "/mission-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-mission.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-mission",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-mission.html",
+      "destination": "/mission-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-mission",
+      "destination": "/mission-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-mission.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-mission",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-mission.html",
+      "destination": "/mission-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-mission",
+      "destination": "/mission-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-mission.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-mission",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-mission/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-weslaco.html",
+      "destination": "/weslaco-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-weslaco",
+      "destination": "/weslaco-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-weslaco.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-weslaco/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-weslaco",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-weslaco/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-weslaco.html",
+      "destination": "/weslaco-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-weslaco",
+      "destination": "/weslaco-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-weslaco.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-weslaco/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-weslaco",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-weslaco/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-weslaco.html",
+      "destination": "/weslaco-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-weslaco",
+      "destination": "/weslaco-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-weslaco.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-weslaco/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-weslaco",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-weslaco/",
+      "statusCode": 301
     }
   ]
 }
