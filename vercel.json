@@ -1439,6 +1439,46 @@
       "source": "/practice-areas/accidentes-camion-starbase",
       "destination": "/es/abogado-de-accidentes-de-camion-en-starbase/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer-valley.html",
+      "destination": "/rio-grande-valley-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer-valley",
+      "destination": "/rio-grande-valley-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas-valle.html",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/lesiones-catastroficas-valle",
+      "destination": "/es/abogado-de-lesiones-catastroficas-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-valley.html",
+      "destination": "/rio-grande-valley-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-valley",
+      "destination": "/rio-grande-valley-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-valle.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-valle",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
+      "statusCode": 301
     }
   ]
 }
