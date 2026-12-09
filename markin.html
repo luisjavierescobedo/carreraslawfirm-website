@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -155,6 +155,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* ─── Footer ─── */
     .mk-footer { padding: 48px var(--clf-gutter) 28px; margin-top: 96px; border-top: 1px solid var(--clf-ink-10); }
     .mk-footer .row { display: flex; justify-content: space-between; font-size: 12px; color: var(--clf-ink-40); }
+    /* ─── Celular (block 15): solo pantallas angostas, compu sin cambios ─── */
+    @media (max-width: 760px) {
+      .mk-hero { grid-template-columns: 1fr; }
+      .mk-hero__copy { padding: 28px 0 0; }
+      .mk-hero__actions { flex-wrap: wrap; }
+      .mk-reel > header, .mk-tarjeta > header { grid-template-columns: auto 1fr; row-gap: 8px; }
+      .mk-reel__grid { grid-template-columns: 1fr 1fr; }
+      .mk-script__body { grid-template-columns: 1fr; }
+      .mk-tarjeta__row { grid-template-columns: 1fr; }
+    }
   </style>
 <link rel="stylesheet" href="/assets/css/chrome.css"/>
 </head>
@@ -387,7 +397,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h3>Nuestras oficinas de lesiones personales en Texas</h3>
 <div class="sc-offices__grid">
 <div class="sc-office"><p class="sc-office__name">Abogados de lesiones personales en McAllen</p><p class="sc-office__addr">1200 Auburn Ave Ste. 490<br/>McAllen, TX 78504</p><a href="tel:+13466802695">(346) 680-2695</a><a class="sc-office__dir" href="https://maps.app.goo.gl/1croEisFrPySvE6G6" target="_blank" rel="noopener">Cómo llegar →</a></div>
-<div class="sc-office"><p class="sc-office__name">Abogados de lesiones personales en Houston</p><p class="sc-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p><a href="tel:+13466802695">(346) 680-2695</a></div>
+<div class="sc-office"><p class="sc-office__name">Abogados de lesiones personales en Houston</p><p class="sc-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p><a href="tel:+13466802695">(346) 680-2695</a><a class="sc-office__dir" href="https://www.google.com/maps/search/?api=1&amp;query=440+Louisiana+St+Suite+972+Houston+TX+77002" target="_blank" rel="noopener">Cómo llegar →</a></div>
 </div>
 </section>
 <div class="sc-footer__row">

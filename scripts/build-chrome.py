@@ -23,6 +23,7 @@ PHONE_TEL = 'tel:+13466802695'
 PHONE = '(346) 680-2695'
 WA = 'https://wa.me/19563286064'
 MAPS_MCALLEN = 'https://maps.app.goo.gl/1croEisFrPySvE6G6'
+MAPS_HOUSTON = 'https://www.google.com/maps/search/?api=1&query=440+Louisiana+St+Suite+972+Houston+TX+77002'
 # Pages whose old footer sat closer to the content than the usual 96px; kept so the content does not move.
 FOOTER_MARGIN = {'questions/index.html': 80, 'es/preguntas/index.html': 80, 'privacy-policy/index.html': 80,
                  'es/politica-de-privacidad/index.html': 80, 'terms/index.html': 0}
@@ -161,7 +162,8 @@ def footer(lang, margin=None):
         f'<a class="sc-office__dir" href="{MAPS_MCALLEN}" target="_blank" rel="noopener">{esc(t["dir"])}</a></div>\n'
         f'<div class="sc-office"><p class="sc-office__name">{esc(t["hou"])}</p>'
         '<p class="sc-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p>'
-        f'<a href="{PHONE_TEL}">{PHONE}</a></div>\n'
+        f'<a href="{PHONE_TEL}">{PHONE}</a>'
+        f'<a class="sc-office__dir" href="{esc(MAPS_HOUSTON)}" target="_blank" rel="noopener">{esc(t["dir"])}</a></div>\n'
         '</div>\n'
         '</section>\n'
         '<div class="sc-footer__row">\n'

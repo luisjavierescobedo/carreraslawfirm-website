@@ -171,7 +171,10 @@ const CONSENT_ENDPOINT = '';
       if (go.newTab) window.open(go.href, '_blank', 'noopener');
       else window.location.href = go.href;
     }
-    if (cb) cb();
+    if (cb) {
+      storeConsent(); // home intake form: same mark as the phone/text/WhatsApp notice
+      cb();
+    }
   }
 
   document.addEventListener('click', function (e) {
