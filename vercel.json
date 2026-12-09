@@ -919,6 +919,206 @@
       "source": "/practice-areas/muerte-negligencia-brownsville",
       "destination": "/es/abogado-de-muerte-por-negligencia-en-brownsville/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-edinburg.html",
+      "destination": "/edinburg-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-edinburg",
+      "destination": "/edinburg-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-edinburg.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-edinburg",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-edinburg.html",
+      "destination": "/edinburg-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-edinburg",
+      "destination": "/edinburg-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-edinburg.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-edinburg",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-edinburg.html",
+      "destination": "/edinburg-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-edinburg",
+      "destination": "/edinburg-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-edinburg.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-edinburg",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-edinburg.html",
+      "destination": "/edinburg-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-edinburg",
+      "destination": "/edinburg-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-edinburg.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-edinburg",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-edinburg.html",
+      "destination": "/edinburg-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-edinburg",
+      "destination": "/edinburg-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-edinburg.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-edinburg",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-edinburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-pharr.html",
+      "destination": "/pharr-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-pharr",
+      "destination": "/pharr-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-pharr.html",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-auto-pharr",
+      "destination": "/es/abogado-de-accidentes-de-auto-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-pharr.html",
+      "destination": "/pharr-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-pharr",
+      "destination": "/pharr-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-pharr.html",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-moto-pharr",
+      "destination": "/es/abogado-de-accidentes-de-motocicleta-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-pharr.html",
+      "destination": "/pharr-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-pharr",
+      "destination": "/pharr-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-pharr.html",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-peaton-pharr",
+      "destination": "/es/abogado-de-accidentes-de-peaton-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-pharr.html",
+      "destination": "/pharr-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-pharr",
+      "destination": "/pharr-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-pharr.html",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/accidentes-camion-pharr",
+      "destination": "/es/abogado-de-accidentes-de-camion-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-pharr.html",
+      "destination": "/pharr-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-pharr",
+      "destination": "/pharr-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-pharr.html",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-pharr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/muerte-negligencia-pharr",
+      "destination": "/es/abogado-de-muerte-por-negligencia-en-pharr/",
+      "statusCode": 301
     }
   ]
 }
