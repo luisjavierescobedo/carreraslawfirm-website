@@ -579,6 +579,106 @@
       "source": "/resources/legal-guides/quien-paga-mis-cuentas-medicas-accidente-texas",
       "destination": "/es/recursos/quien-paga-mis-cuentas-medicas-accidente-texas/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-mcallen.html",
+      "destination": "/mcallen-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/car-accident-lawyer-mcallen",
+      "destination": "/mcallen-car-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-mcallen.html",
+      "destination": "/mcallen-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/truck-accident-lawyer-mcallen",
+      "destination": "/mcallen-truck-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-mcallen.html",
+      "destination": "/mcallen-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/motorcycle-accident-lawyer-mcallen",
+      "destination": "/mcallen-motorcycle-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-mcallen.html",
+      "destination": "/mcallen-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/pedestrian-accident-lawyer-mcallen",
+      "destination": "/mcallen-pedestrian-accident-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/brain-injury-lawyer-mcallen.html",
+      "destination": "/mcallen-brain-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/brain-injury-lawyer-mcallen",
+      "destination": "/mcallen-brain-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer-mcallen.html",
+      "destination": "/mcallen-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/catastrophic-injury-lawyer-mcallen",
+      "destination": "/mcallen-catastrophic-injury-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-mcallen.html",
+      "destination": "/mcallen-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/wrongful-death-lawyer-mcallen",
+      "destination": "/mcallen-wrongful-death-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/premises-liability-lawyer-mcallen.html",
+      "destination": "/mcallen-premises-liability-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/premises-liability-lawyer-mcallen",
+      "destination": "/mcallen-premises-liability-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/slip-and-fall-lawyer-mcallen.html",
+      "destination": "/mcallen-slip-and-fall-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/slip-and-fall-lawyer-mcallen",
+      "destination": "/mcallen-slip-and-fall-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/workers-compensation-lawyer-mcallen.html",
+      "destination": "/mcallen-workers-compensation-lawyer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/workers-compensation-lawyer-mcallen",
+      "destination": "/mcallen-workers-compensation-lawyer/",
+      "statusCode": 301
     }
   ]
 }

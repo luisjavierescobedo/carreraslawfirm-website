@@ -31,12 +31,12 @@ MENU = {
     'en': [
         ('About Us', [('About Our McAllen Law Firm', '/about/'), ('Client Reviews', '/testimonials/')]),
         ('Practice Areas', [
-            ('Brain Injuries', '/practice-areas/brain-injury-lawyer-mcallen.html'),
-            ('Car Accidents', '/practice-areas/car-accident-lawyer-mcallen.html'),
-            ('Motorcycle Accidents', '/practice-areas/motorcycle-accident-lawyer-mcallen.html'),
-            ('Truck Accidents', '/practice-areas/truck-accident-lawyer-mcallen.html'),
-            ('Slip and Fall', '/practice-areas/slip-and-fall-lawyer-mcallen.html'),
-            ('Wrongful Death', '/practice-areas/wrongful-death-lawyer-mcallen.html'),
+            ('Brain Injuries', '/mcallen-brain-injury-lawyer/'),
+            ('Car Accidents', '/mcallen-car-accident-lawyer/'),
+            ('Motorcycle Accidents', '/mcallen-motorcycle-accident-lawyer/'),
+            ('Truck Accidents', '/mcallen-truck-accident-lawyer/'),
+            ('Slip and Fall', '/mcallen-slip-and-fall-lawyer/'),
+            ('Wrongful Death', '/mcallen-wrongful-death-lawyer/'),
             ('View All +', '/mcallen-practice-areas/'),
         ]),
         ('Areas We Serve', [('McAllen', '/'), ('View All +', '/areas-we-serve/')]),
