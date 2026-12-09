@@ -519,7 +519,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .stat-grid, .office { grid-template-columns: 1fr; }
       .office__map iframe { height: 280px; }
     }
-</style>
+    /* Block 15b: on narrow phones the hero column can be narrower than its content's min width (no change at 390px or desktop) */
+    @media (max-width: 480px) { .hero { grid-template-columns: minmax(0, 1fr); } }
+  </style>
 <link rel="stylesheet" href="/assets/css/chrome.css"/>
 </head>
 <body>

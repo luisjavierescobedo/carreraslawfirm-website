@@ -134,6 +134,8 @@
       .sticky-cta__text span:last-child { display: none; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } html { scroll-behavior: auto; } }
+    /* Block 15b: on narrow phones the table's longest word set a min width a few px wider than the screen (no change at 390px or desktop) */
+    @media (max-width: 380px) { .policy-body th, .policy-body td { padding-left: 6px; padding-right: 6px; } }
   </style>
 <link rel="stylesheet" href="/assets/css/chrome.css"/>
 </head>
