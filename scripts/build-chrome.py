@@ -30,7 +30,7 @@ FOOTER_MARGIN = {'questions/index.html': 80, 'es/preguntas/index.html': 80, 'pri
 
 MENU = {
     'en': [
-        ('About Us', [('About Our McAllen Law Firm', '/about/'), ('Client Reviews', '/testimonials/')]),
+        ('About Us', [('About Our McAllen Law Firm', '/about/'), ('Markin Carreras', '/about/markin-carreras/'), ('Client Reviews', '/testimonials/')]),
         ('Practice Areas', [
             ('Brain Injuries', '/mcallen-brain-injury-lawyer/'),
             ('Car Accidents', '/mcallen-car-accident-lawyer/'),
@@ -45,7 +45,7 @@ MENU = {
         ('Contact Us', '/contact-us/'),
     ],
     'es': [
-        ('Sobre Nosotros', [('Sobre nuestro despacho en McAllen', '/es/sobre-nosotros/'), ('Testimonios', '/es/testimonios/')]),
+        ('Sobre Nosotros', [('Sobre nuestro despacho en McAllen', '/es/sobre-nosotros/'), ('Markin Carreras', '/es/sobre-nosotros/markin-carreras/'), ('Testimonios', '/es/testimonios/')]),
         ('Áreas de Práctica', [
             ('Lesiones Cerebrales', '/es/abogado-de-lesion-cerebral-en-mcallen/'),
             ('Accidentes de Auto', '/es/abogado-de-accidentes-de-auto-en-mcallen/'),
@@ -70,7 +70,7 @@ TXT = {
         'offices': 'Our Texas Personal Injury Law Offices Near You',
         'mca': 'McAllen Injury Lawyers', 'hou': 'Houston Injury Lawyers', 'dir': 'Get Directions →',
         'firm': 'The Firm', 'contact': 'Contact', 'connect': 'Connect',
-        'firm_links': [('Practice Areas', '/mcallen-practice-areas/'), ('About Markin', '/#markin'), ('Case Values', '/#results'),
+        'firm_links': [('Practice Areas', '/mcallen-practice-areas/'), ('About Markin', '/about/markin-carreras/'), ('Case Values', '/#results'),
                        ('How We Work', '/#process'), ('Questions', '/questions/'), ('Hey AI, learn about us', '/llms.txt')],
         'text_us': 'Text us', 'video': 'Book Video Consultation', 'save': 'Save Our Number',
         'terms': 'Terms of Service', 'privacy': ('Privacy Policy', '/privacy-policy/'), 'rights': '© 2026. All rights reserved.',
@@ -83,7 +83,7 @@ TXT = {
         'offices': 'Nuestras oficinas de lesiones personales en Texas',
         'mca': 'Abogados de lesiones personales en McAllen', 'hou': 'Abogados de lesiones personales en Houston', 'dir': 'Cómo llegar →',
         'firm': 'La Firma', 'contact': 'Contacto', 'connect': 'Síguenos',
-        'firm_links': [('Áreas de Práctica', '/es/areas-de-practica-en-mcallen/'), ('Sobre Markin', '/es/#markin'), ('Valores de Caso', '/es/#results'),
+        'firm_links': [('Áreas de Práctica', '/es/areas-de-practica-en-mcallen/'), ('Sobre Markin', '/es/sobre-nosotros/markin-carreras/'), ('Valores de Caso', '/es/#results'),
                        ('Cómo Trabajamos', '/es/#process'), ('Preguntas', '/es/preguntas/'), ('Hola IA, conócenos', '/llms.txt')],
         'text_us': 'Enviar texto', 'video': 'Agendar Videollamada', 'save': 'Guarda Nuestro Número',
         'terms': 'Términos de Servicio', 'privacy': ('Política de Privacidad', '/es/politica-de-privacidad/'),

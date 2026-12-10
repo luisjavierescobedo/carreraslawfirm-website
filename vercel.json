@@ -1479,6 +1479,16 @@
       "source": "/practice-areas/muerte-negligencia-valle",
       "destination": "/es/abogado-de-muerte-por-negligencia-en-el-valle/",
       "statusCode": 301
+    },
+    {
+      "source": "/markin.html",
+      "destination": "/es/sobre-nosotros/markin-carreras/",
+      "statusCode": 301
+    },
+    {
+      "source": "/markin",
+      "destination": "/es/sobre-nosotros/markin-carreras/",
+      "statusCode": 301
     }
   ]
 }

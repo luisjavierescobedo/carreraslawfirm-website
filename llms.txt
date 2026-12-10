@@ -19,7 +19,7 @@ This file indexes the firm's key pages, attorney profile, practice areas, and of
 - [Questions](https://www.carreraslawfirm.com/questions/): Answers to common personal injury questions.
 
 ## Attorneys
-- [Markin Carreras](https://www.carreraslawfirm.com/markin.html): Founder and lead attorney; personal injury trial attorney.
+- [Markin Carreras](https://www.carreraslawfirm.com/about/markin-carreras/): Founder and lead attorney; bilingual Texas personal injury attorney, born in McAllen. Spanish page: https://www.carreraslawfirm.com/es/sobre-nosotros/markin-carreras/
 
 ## Practice Areas (McAllen Pages)
 - [McAllen Personal Injury Lawyer](https://www.carreraslawfirm.com/): McAllen personal injury overview (homepage).
@@ -86,7 +86,7 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
   - [Car crash in Texas: what's in your best interest?](https://www.carreraslawfirm.com/resources/what-to-do-after-a-car-accident-texas/)
   - [What to do after a truck accident in Texas](https://www.carreraslawfirm.com/resources/what-to-do-after-truck-accident-texas/)
   - [Who pays my medical bills after a car accident in Texas?](https://www.carreraslawfirm.com/resources/who-pays-medical-bills-after-car-accident-texas/)
-- [Videos by Markin Carreras](https://www.carreraslawfirm.com/markin.html): Short videos on how insurance companies handle injury claims in Texas.
+- [Videos by Markin Carreras](https://www.carreraslawfirm.com/es/sobre-nosotros/markin-carreras/): Short videos on how insurance companies handle injury claims in Texas.
 
 ## Spanish-Language Resources (Recursos en español)
 - [Inicio](https://www.carreraslawfirm.com/es/): Spanish-language homepage.
@@ -173,7 +173,7 @@ RIO GRANDE VALLEY SERVICE AREA (no separate office address):
 
 **Markin Carreras**
 *Founder and Lead Attorney*
-- [Attorney Profile](https://www.carreraslawfirm.com/markin.html)
+- [Attorney Profile](https://www.carreraslawfirm.com/about/markin-carreras/)
 
 **Areas of Practice:** Personal injury litigation and trial work.
 

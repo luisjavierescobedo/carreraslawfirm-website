@@ -424,13 +424,6 @@
 
 
   <url>
-    <loc>https://www.carreraslawfirm.com/markin.html</loc>
-    <lastmod>2026-07-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://www.carreraslawfirm.com/about/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/about/"/>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/sobre-nosotros/"/>
@@ -448,6 +441,26 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.carreraslawfirm.com/about/markin-carreras/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/about/markin-carreras/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/sobre-nosotros/markin-carreras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/about/markin-carreras/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.carreraslawfirm.com/es/sobre-nosotros/markin-carreras/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.carreraslawfirm.com/about/markin-carreras/"/>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://www.carreraslawfirm.com/es/sobre-nosotros/markin-carreras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.carreraslawfirm.com/about/markin-carreras/"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <url>
