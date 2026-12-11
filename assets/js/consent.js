@@ -3,6 +3,7 @@
  * Shows before any call (tel:), text (sms:) or WhatsApp (wa.me) link, once per browser:
  * accepting stores clf_sms_consent in localStorage and later clicks go straight to the channel.
  * Closing without accepting stores nothing and the channel does not open.
+ * On a lead form, closing without accepting still sends the lead, with sms_consent = no and no notice text.
  *
  * Every form of the site and every consent go to ONE Formspree form, FORMSPREE_ENDPOINT below
  * (task K). Each submission arrives by email at info@carreraslawfirm.com and stays in Formspree.
@@ -76,14 +77,14 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejenby';
     overlay.id = 'consentOverlay';
     overlay.innerHTML = HTML;
     document.body.appendChild(overlay);
-    overlay.querySelector('.cc-close').addEventListener('click', closeConsent);
+    overlay.querySelector('.cc-close').addEventListener('click', dismissConsent);
     $('consentSubmit').addEventListener('click', submitConsent);
-    overlay.addEventListener('click', function (e) { if (e.target === overlay) closeConsent(); });
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) dismissConsent(); });
     overlay.querySelectorAll('.cc-field').forEach(function (f) {
       f.addEventListener('focus', function () { f.style.borderColor = ''; });
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && overlay.classList.contains('open')) closeConsent();
+      if (e.key === 'Escape' && overlay.classList.contains('open')) dismissConsent();
     });
   }
 
@@ -145,7 +146,7 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejenby';
     return 'whatsapp';
   }
 
-  // opts: { hasName, hasPhone, callback } (home intake form) or { channel, href, newTab } (links)
+  // opts: { hasName, hasPhone, callback } (lead forms; callback gets the consent fields, yes or no) or { channel, href, newTab } (links)
   function openConsent(opts) {
     build();
     opts = opts || {};
@@ -170,6 +171,16 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejenby';
 
   function closeConsent() {
     if (overlay) overlay.classList.remove('open');
+  }
+
+  // The visitor closed the notice without accepting (X, click outside, Escape).
+  // Links: the channel does not open, as before. Lead forms: the lead IS sent, with sms_consent = no and no notice text.
+  function dismissConsent() {
+    var cb = callback;
+    callback = null;
+    pending = null;
+    closeConsent();
+    if (cb) cb({ sms_consent: 'no', _gotcha: '' });
   }
 
   function submitConsent() {
@@ -229,7 +240,7 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejenby';
   });
 
   window.openConsent = openConsent;
-  window.closeConsent = closeConsent;
+  window.closeConsent = dismissConsent;
   window.submitConsent = submitConsent;
   window.saveConsent = saveConsent;
   window.CLF_sendLead = sendLead;
