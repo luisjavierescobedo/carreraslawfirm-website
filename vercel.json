@@ -1489,6 +1489,166 @@
       "source": "/markin",
       "destination": "/es/sobre-nosotros/markin-carreras/",
       "statusCode": 301
+    },
+    {
+      "source": "/practice-areas/practice-areas/",
+      "destination": "/rio-grande-valley-practice-areas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practice-areas",
+      "destination": "/rio-grande-valley-practice-areas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/personal-injury",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lesiones-personales",
+      "destination": "/es/",
+      "statusCode": 301
+    },
+    {
+      "source": "/preguntas",
+      "destination": "/es/preguntas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacidad",
+      "destination": "/es/politica-de-privacidad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/carreras-law-firm",
+      "destination": "/es/sobre-nosotros/",
+      "statusCode": 301
+    },
+    {
+      "source": "/clf-pagina-regla-51.html",
+      "destination": "/es/recursos/regla-51-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/clf-pagina-regla-51",
+      "destination": "/es/recursos/regla-51-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas_2.html",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas_2",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas_3.html",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-tiempo-tengo-para-reclamar-choque-texas_3",
+      "destination": "/es/recursos/cuanto-tiempo-tengo-para-reclamar-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas_2.html",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas_2",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas_3.html",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/cuanto-vale-mi-caso-de-choque-texas_3",
+      "destination": "/es/recursos/cuanto-vale-mi-caso-de-choque-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas_2.html",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas_2",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas_3.html",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-long-to-file-car-accident-claim-texas_3",
+      "destination": "/resources/how-long-to-file-car-accident-claim-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas_2.html",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas_2",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas_3.html",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/how-much-is-my-car-accident-case-worth-texas_3",
+      "destination": "/resources/how-much-is-my-car-accident-case-worth-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-hacer-despues-de-un-choque-en-texas_3.html",
+      "destination": "/es/recursos/que-hacer-despues-de-un-choque-en-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/que-hacer-despues-de-un-choque-en-texas_3",
+      "destination": "/es/recursos/que-hacer-despues-de-un-choque-en-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas_2.html",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas_2",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas_3.html",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/resources/legal-guides/what-to-do-after-a-car-accident-texas_3",
+      "destination": "/resources/what-to-do-after-a-car-accident-texas/",
+      "statusCode": 301
     }
   ]
 }
