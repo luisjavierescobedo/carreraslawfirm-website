@@ -521,6 +521,8 @@ def page_contact(lang):
     script = between(src, '<script>\n    // ─── Language toggle ───', '</script>')
     # the sticky bar of the home page is not on this page
     script = re.sub(r"\n    // ─── Sticky CTA on scroll ───.*?\}\);\n", '\n', script, count=1, flags=re.S)
+    # task K: the leads of this page arrive in Formspree marked as the contact form
+    script = script.replace("form: 'home'", "form: 'contact'")
     dirs = 'Get Directions →' if en else 'Cómo llegar →'
     offices = (
         '<div class="c-offices">'

@@ -18,8 +18,11 @@ UA = {'User-Agent': 'carreraslawfirm-indexnow/1.0'}
 
 
 def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return r.status, r.read().decode('utf-8', 'replace')
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+            return r.status, r.read().decode('utf-8', 'replace')
+    except urllib.error.HTTPError as e:
+        return e.code, ''
 
 
 def main():

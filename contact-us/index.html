@@ -660,7 +660,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           const label = btn.innerHTML;
           btn.disabled = true;
           btn.innerHTML = '<span>Sending…</span>';
-          window.CLF_sendLead({ form: 'home', name: name, phone: phone, email: email, language: currentLang }, consent).then((ok) => {
+          window.CLF_sendLead({ form: 'contact', name: name, phone: phone, email: email, language: currentLang }, consent).then((ok) => {
             btn.disabled = false;
             btn.innerHTML = label;
             if (!ok) {
