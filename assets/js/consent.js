@@ -4,10 +4,12 @@
  * accepting stores clf_sms_consent in localStorage and later clicks go straight to the channel.
  * Closing without accepting stores nothing and the channel does not open.
  *
- * To start saving the consents, put the Formspree address in CONSENT_ENDPOINT.
- * While it is empty nothing is sent. Sending never blocks the call, text or WhatsApp.
+ * Every form of the site and every consent go to ONE Formspree form, FORMSPREE_ENDPOINT below
+ * (task K). Each submission arrives by email at info@carreraslawfirm.com and stays in Formspree.
+ * Form leads carry the SMS consent in the same submission (window.CLF_sendLead).
+ * Consents given from a call, text or WhatsApp link are sent on their own; sending never blocks the channel.
  */
-const CONSENT_ENDPOINT = '';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyejenby';
 
 (function () {
   var STORAGE_KEY = 'clf_sms_consent';
@@ -56,7 +58,7 @@ const CONSENT_ENDPOINT = '';
         '<label class="cc-lbl"><span>' + T.name + '</span><input autocomplete="name" class="cc-field" id="consentName" placeholder="Maria de la Garza"></label>' +
         '<label class="cc-lbl"><span>' + T.phone + '</span><input autocomplete="tel" class="cc-field" id="consentPhone" placeholder="(956) 555-0123"></label>' +
       '</div>' +
-      '<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;"><input autocomplete="off" id="consentWebsite" name="website" tabindex="-1" type="text"></div>' +
+      '<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;"><input autocomplete="off" id="consentWebsite" name="_gotcha" tabindex="-1" type="text"></div>' +
       '<p class="cc-legal" id="consentLegal">' + T.legal + '</p>' +
       '<button class="cc-submit" id="consentSubmit" type="button"><span>' + T.cont + '</span></button>' +
     '</div>';
@@ -92,19 +94,49 @@ const CONSENT_ENDPOINT = '';
     try { localStorage.setItem(STORAGE_KEY, new Date().toISOString()); } catch (e) { /* private mode: ask again next time */ }
   }
 
-  // Where the consent will be saved (Formspree). Today CONSENT_ENDPOINT is empty, so it sends nothing.
-  function saveConsent(data) {
-    if (!CONSENT_ENDPOINT) return Promise.resolve(false);
+  function pageUrl() { return location.origin + location.pathname; }
+
+  function post(data, keepalive) {
+    if (!FORMSPREE_ENDPOINT) return Promise.resolve(false);
     try {
-      return fetch(CONSENT_ENDPOINT, {
+      return fetch(FORMSPREE_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(data),
-        keepalive: true
+        keepalive: !!keepalive
       }).then(function (r) { return r.ok; }).catch(function () { return false; });
     } catch (e) {
       return Promise.resolve(false);
     }
+  }
+
+  // Consent given from a call / text / WhatsApp link (no lead form): its own submission.
+  function saveConsent(data) {
+    data._subject = 'Consentimiento SMS · ' + location.pathname + ' · ' + (data.name || '');
+    data.form = 'sms_consent_' + data.channel;
+    return post(data, true);
+  }
+
+  // Lead from a form. fields: form, name, phone and whatever that form asks; consent: from openConsent's callback.
+  // Resolves true only when Formspree answered OK.
+  function sendLead(fields, consent) {
+    var data = {
+      _subject: 'Nuevo lead web · ' + location.pathname + ' · ' + (fields.name || ''),
+      source_page: pageUrl(),
+      language: fields.language || lang
+    };
+    var k;
+    for (k in fields) if (fields[k] !== undefined && fields[k] !== '') data[k] = fields[k];
+    consent = consent || {};
+    for (k in consent) data[k] = consent[k];
+    return post(data, false);
+  }
+
+  // Message shown when a lead could not be sent: phone and WhatsApp, never a false "thank you".
+  function leadError(l) {
+    return (l || lang) === 'es'
+      ? 'No pudimos enviar tus datos. Llámanos al <a href="tel:+13466802695">(346) 680-2695</a> o escríbenos por WhatsApp al <a class="wa-link" href="https://wa.me/19563286064" rel="noreferrer" target="_blank">(956) 328-6064</a>.'
+      : 'We could not send your information. Please call us at <a href="tel:+13466802695">(346) 680-2695</a> or message us on WhatsApp at <a class="wa-link" href="https://wa.me/19563286064" rel="noreferrer" target="_blank">(956) 328-6064</a>.';
   }
 
   function channelOf(href) {
@@ -161,10 +193,12 @@ const CONSENT_ENDPOINT = '';
         name: n,
         phone: p,
         channel: go.channel,
-        page: location.pathname,
-        lang: lang,
-        timestamp: new Date().toISOString(),
-        consent_text: $('consentLegal').textContent.trim()
+        source_page: pageUrl(),
+        language: lang,
+        sms_consent: 'yes',
+        sms_consent_text: $('consentLegal').textContent.trim(),
+        sms_consent_at: new Date().toISOString(),
+        _gotcha: ''
       });
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: 'sms_consent', channel: go.channel, page: location.pathname });
@@ -172,8 +206,14 @@ const CONSENT_ENDPOINT = '';
       else window.location.href = go.href;
     }
     if (cb) {
-      storeConsent(); // home intake form: same mark as the phone/text/WhatsApp notice
-      cb();
+      storeConsent(); // lead forms: same mark as the phone/text/WhatsApp notice
+      // The consent travels in the same submission as the lead.
+      cb({
+        sms_consent: 'yes',
+        sms_consent_text: $('consentLegal').textContent.trim(),
+        sms_consent_at: new Date().toISOString(),
+        _gotcha: ''
+      });
     }
   }
 
@@ -192,4 +232,6 @@ const CONSENT_ENDPOINT = '';
   window.closeConsent = closeConsent;
   window.submitConsent = submitConsent;
   window.saveConsent = saveConsent;
+  window.CLF_sendLead = sendLead;
+  window.CLF_leadError = leadError;
 })();
