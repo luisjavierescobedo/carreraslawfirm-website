@@ -172,6 +172,8 @@ CITY_CSS = '''<style>
     .cp-form textarea { min-height: 84px; resize: vertical; }
     .cp-form button { width: 100%; justify-content: center; }
     .cp-contact { display: grid; gap: 12px; } .cp-contact .btn { width: 100%; justify-content: center; box-sizing: border-box; }
+    .cp-form-card { position: relative; } .cp-form__error { font-size: 14px; line-height: 1.45; color: #7A1F0F; margin: 0 0 10px; } .cp-form__error a { color: inherit; }
+    .cp-form__or { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: rgba(15,15,15,.6); text-align: center; margin: 18px 0 10px; font-weight: 600; }
     .cp-form__fine { font-size: 12px; color: rgba(15,15,15,.6); margin: 10px 0 0; text-align: center; }
     .cp-form__thanks { text-align: center; padding: 18px 0; } .cp-form__thanks strong { display: block; font-size: 20px; margin: 0 0 6px; }
     .cp-toc { background: var(--cream-2, #F4EFEB); border-radius: 16px; padding: 22px 26px; margin: 0 0 48px; }
@@ -228,9 +230,10 @@ def faq_schema(qas):
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in qas]}
 
 
-# Task I: no form of the site sends leads anywhere yet, so the city pages show a contact block instead.
-# Set to True (one line) once the leads have a destination; city-intake.js then needs that endpoint.
-CITY_FORM_ENABLED = False
+# Task I put a contact block in place of the form while no form sent leads anywhere.
+# Task K: the form sends to Formspree (FORMSPREE_ENDPOINT in /assets/js/consent.js) and the call / WhatsApp
+# buttons stay under it. False brings back the contact block alone.
+CITY_FORM_ENABLED = True
 
 
 def contact_card(lang):
@@ -261,9 +264,16 @@ def intake_card(lang):
             f'<label for="cpPhone">{"Phone" if en else "Teléfono"}</label><input id="cpPhone" name="phone" type="tel" autocomplete="tel" required>'
             f'<label for="cpWhat">{"What happened? (optional)" if en else "¿Qué pasó? (opcional)"}</label><textarea id="cpWhat" name="what"></textarea>'
             f'<button class="btn btn--primary" type="submit">{"Get My Free Consultation" if en else "Solicitar consulta gratis"}</button>'
+            '<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;"><input name="_gotcha" tabindex="-1" autocomplete="off"></div>'
+            '<p class="cp-form__error" role="alert" hidden></p>'
             f'<p class="cp-form__fine">{"Free and confidential. No fee unless we win." if en else "Gratis y confidencial. No cobramos si no ganamos."}</p>'
             '</form>'
-            f'<div class="cp-form__thanks" hidden><strong></strong>{"We received your information. If it is urgent, call (346) 680-2695." if en else "Recibimos tus datos. Si es urgente, llama al (346) 680-2695."}</div>'
+            f'<div class="cp-form__thanks" hidden><strong></strong>{"We received your information. Our team will call you back as soon as possible. If it is urgent, call (346) 680-2695." if en else "Recibimos tus datos. Nuestro equipo te llama lo antes posible. Si es urgente, llama al (346) 680-2695."}</div>'
+            f'<p class="cp-form__or">{"Or talk to us now · 24/7" if en else "O habla con nosotros ahora · 24/7"}</p>'
+            '<div class="cp-contact">'
+            f'<a class="btn btn--secondary" href="{TEL}">{"Call" if en else "Llama al"} {PHONE}</a>'
+            f'<a class="btn btn--secondary wa-link" href="{WA}?text={sb.quote(sb.MSG[lang], safe="")}" rel="noreferrer" target="_blank">WhatsApp (956) 328-6064</a>'
+            '</div>'
             '</div>')
 
 
