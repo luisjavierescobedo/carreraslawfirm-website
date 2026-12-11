@@ -42,12 +42,11 @@ def shared(lang, c, g):
         return {
             'why': [
                 f'<p>Carreras Law Firm is a bilingual personal injury firm based in McAllen, with a second office in Houston. Our founder, attorney '
-                f'<a href="/about/markin-carreras/">Markin Carreras</a>, was born in McAllen and has spent his entire career on the side of injured '
-                f'people. When you call about a crash or an injury in {n}, you talk directly with our team, not a call center, in English or Spanish.</p>',
+                f'<a href="/about/markin-carreras/">Markin Carreras</a>, was born in McAllen. When you call about a crash or an injury in {n}, '
+                f'we take your call 24/7, in English or Spanish.</p>',
                 '<ul class="cp-list"><li><strong>Free consultation.</strong> You tell us what happened and we tell you honestly whether you have a case.</li>'
                 '<li><strong>No fee unless we win.</strong> You pay nothing up front.</li>'
                 '<li><strong>English or Spanish, without an interpreter.</strong> You understand every step of your case in your own language.</li>'
-                '<li><strong>Direct access to your attorney.</strong> Questions get answered by the people working on your case.</li>'
                 f'<li><strong>Your immigration status does not decide your injury claim.</strong> <a href="{g["papers"]}">Read how injury claims work without papers in Texas</a>.</li></ul>',
             ],
             'after_steps': [
@@ -73,7 +72,7 @@ def shared(lang, c, g):
             'cost': [
                 '<p>Nothing up front. We work on contingency: <strong>no fee unless we win</strong>. If there is no recovery, you owe us no attorney fee. '
                 'The first consultation is free and has no obligation.</p>',
-                '<p>Before you sign anything, we explain the agreement in writing and in your language, so you know exactly how the fee works and what happens with the case costs.</p>',
+                '<p>In Texas, a contingency fee agreement must be in writing and signed. Read it before you sign, and ask us any question about how the fee works and what happens with the case costs.</p>',
             ],
             'time': [
                 '<p>In Texas you generally have <strong>two years</strong> from the date of the injury to file a personal injury lawsuit, and two years from the date of death in a wrongful death case. '
@@ -92,7 +91,7 @@ def shared(lang, c, g):
                 (f'Do I need a lawyer after a crash in {n}?',
                  'Not every case needs one, but the other driver\'s insurer has adjusters and lawyers working to pay as little as possible. A free consultation tells you what your case is worth and what to avoid, with no obligation.'),
                 ('Do you handle cases in Spanish?',
-                 'Yes. Our team works in English and Spanish, and attorney Markin Carreras handles meetings and hearings in Spanish without an interpreter.'),
+                 'Yes. Our team works in English and Spanish.'),
                 ('Can I make an injury claim without papers?',
                  f'In Texas, your immigration status does not decide whether you can claim for an injury someone else caused. <a href="{g["papers"]}">Read our guide</a>.'),
                 ('What if the other driver has no insurance?',
@@ -105,12 +104,11 @@ def shared(lang, c, g):
     return {
         'why': [
             '<p>Carreras Law Firm es un despacho bilingüe de lesiones personales con sede en McAllen y una segunda oficina en Houston. Nuestro fundador, el abogado '
-            '<a href="/es/sobre-nosotros/markin-carreras/">Markin Carreras</a>, nació en McAllen y ha pasado toda su carrera del lado de las personas lesionadas. '
-            f'Cuando nos llamas por un choque o una lesión en {n}, hablas directo con nuestro equipo, no con un call center, en español o en inglés.</p>',
+            '<a href="/es/sobre-nosotros/markin-carreras/">Markin Carreras</a>, nació en McAllen. '
+            f'Cuando nos llamas por un choque o una lesión en {n}, te atendemos 24/7, en español o en inglés.</p>',
             '<ul class="cp-list"><li><strong>Consulta gratis.</strong> Nos cuentas qué pasó y te decimos con honestidad si tienes un caso.</li>'
             '<li><strong>No cobramos si no ganamos.</strong> No pagas nada por adelantado.</li>'
             '<li><strong>En español, sin intérprete.</strong> Entiendes cada paso de tu caso en tu idioma.</li>'
-            '<li><strong>Acceso directo a tu abogado.</strong> Tus preguntas las contesta la gente que lleva tu caso.</li>'
             f'<li><strong>Tu estatus migratorio no decide tu reclamo.</strong> <a href="{g["papers"]}">Lee cómo funciona un reclamo por lesiones sin papeles en Texas</a>.</li></ul>',
         ],
         'after_steps': [
@@ -136,7 +134,7 @@ def shared(lang, c, g):
         'cost': [
             '<p>Nada por adelantado. Trabajamos por contingencia: <strong>no cobramos si no ganamos</strong>. Si no se recupera dinero, no nos debes honorarios. '
             'La primera consulta es gratis y sin compromiso.</p>',
-            '<p>Antes de que firmes algo, te explicamos el acuerdo por escrito y en tu idioma, para que sepas exactamente cómo funcionan los honorarios y qué pasa con los gastos del caso.</p>',
+            '<p>En Texas, un acuerdo de honorarios por contingencia debe ser por escrito y firmado. Léelo antes de firmar y pregúntanos lo que quieras sobre cómo funcionan los honorarios y qué pasa con los gastos del caso.</p>',
         ],
         'time': [
             '<p>En Texas tienes, por lo general, <strong>dos años</strong> desde el día de la lesión para presentar una demanda por lesiones personales, y dos años desde la muerte en un caso de muerte por negligencia. '
@@ -155,7 +153,7 @@ def shared(lang, c, g):
             (f'¿Necesito un abogado después de un choque en {n}?',
              'No todos los casos lo necesitan, pero el seguro del otro conductor tiene ajustadores y abogados trabajando para pagar lo menos posible. Una consulta gratis te dice cuánto vale tu caso y qué evitar, sin compromiso.'),
             ('¿Atienden casos en español?',
-             'Sí. Nuestro equipo trabaja en español y en inglés, y el abogado Markin Carreras atiende juntas y audiencias en español sin intérprete.'),
+             'Sí. Nuestro equipo trabaja en español y en inglés.'),
             ('¿Puedo reclamar por una lesión si no tengo papeles?',
              f'En Texas, tu estatus migratorio no decide si puedes reclamar por una lesión que alguien más te causó. <a href="{g["papers"]}">Lee nuestra guía</a>.'),
             ('¿Y si el otro conductor no tiene seguro?',
@@ -172,17 +170,17 @@ CITIES = {
     'houston': {
         'name': 'Houston', 'es_name': 'Houston', 'county': 'Harris County', 'county_es': 'el condado de Harris', 'office': 'houston',
         'en': {
-            'intro': 'Hurt in a crash or an accident in Houston? Carreras Law Firm has an office downtown, at 440 Louisiana St., Suite 972, and our founder has spent his career litigating injury cases in Harris County courts. We take your call in English or Spanish, the consultation is free, and you pay no fee unless we win.',
-            'why_local': 'Before founding the firm, attorney Markin Carreras litigated personal injury cases in Harris and Montgomery County courts and represented injured children in more than 30 minor-settlement hearings in Harris County district courts. Houston is not new ground for us.',
+            'intro': 'Hurt in a crash or an accident in Houston? Our Houston office at 440 Louisiana St., Suite 972, serves injured people across the Houston area. We take your call in English or Spanish, the consultation is free, and you pay no fee unless we win.',
+            'why_local': 'Our Houston office is downtown, at 440 Louisiana St., Suite 972. You can meet us there, or talk to us by phone, WhatsApp or video call, in English or Spanish.',
             'after_local': 'Houston is one of the largest cities in the country, and most of its crashes happen on the freeways that cross it: I-45, I-10, I-69 (US-59), the I-610 Loop and the Sam Houston Tollway (Beltway 8). Depending on where the crash happened, the report may come from the Houston Police Department, the Harris County Sheriff\'s Office, a constable\'s office or the Texas Department of Public Safety. Write down which agency responded; you will need it to request the report.',
-            'pa_intro': 'From our Houston office we handle the same personal injury cases we handle in the Rio Grande Valley:',
+            'pa_intro': 'These are the types of personal injury cases we handle from our Houston office:',
             'faq': [('Do you have an office in Houston?', 'Yes. Our Houston office is at 440 Louisiana St., Suite 972, Houston, TX 77002, downtown. Call (346) 680-2695 to talk to us; we can also meet by phone, WhatsApp or video call.')],
         },
         'es': {
-            'intro': '¿Te lastimaste en un choque o en un accidente en Houston? Carreras Law Firm tiene oficina en el centro, en 440 Louisiana St., Suite 972, y nuestro fundador ha litigado casos de lesiones toda su carrera en las cortes del condado de Harris. Te atendemos en español o en inglés, la consulta es gratis y no cobramos si no ganamos.',
-            'why_local': 'Antes de fundar el despacho, el abogado Markin Carreras litigó casos de lesiones personales en las cortes de los condados de Harris y Montgomery, y representó a menores lesionados en más de 30 audiencias de aprobación de acuerdos en las cortes de distrito del condado de Harris. Houston no es terreno nuevo para nosotros.',
+            'intro': '¿Te lastimaste en un choque o en un accidente en Houston? Nuestra oficina de Houston, en 440 Louisiana St., Suite 972, atiende a personas lesionadas en toda el área de Houston. Te atendemos en español o en inglés, la consulta es gratis y no cobramos si no ganamos.',
+            'why_local': 'Nuestra oficina de Houston está en el centro, en 440 Louisiana St., Suite 972. Puedes vernos ahí o hablar con nosotros por teléfono, WhatsApp o videollamada, en español o en inglés.',
             'after_local': 'Houston es una de las ciudades más grandes del país, y la mayoría de sus choques pasan en las autopistas que la cruzan: la I-45, la I-10, la I-69 (US-59), el Loop 610 y el Sam Houston Tollway (Beltway 8). Según dónde haya sido el choque, el reporte lo hace el Departamento de Policía de Houston, la Oficina del Sheriff del condado de Harris, una oficina de constable o el Departamento de Seguridad Pública de Texas. Anota qué corporación llegó; la vas a necesitar para pedir el reporte.',
-            'pa_intro': 'Desde nuestra oficina de Houston llevamos los mismos casos de lesiones personales que en el Valle del Río Grande:',
+            'pa_intro': 'Estos son los tipos de casos de lesiones personales que llevamos desde nuestra oficina de Houston:',
             'faq': [('¿Tienen oficina en Houston?', 'Sí. Nuestra oficina de Houston está en 440 Louisiana St., Suite 972, Houston, TX 77002, en el centro. Llámanos al (346) 680-2695; también podemos atenderte por teléfono, WhatsApp o videollamada.')],
         },
     },
@@ -190,13 +188,13 @@ CITIES = {
         'name': 'Brownsville', 'es_name': 'Brownsville', 'county': 'Cameron County', 'county_es': 'el condado de Cameron', 'office': 'mcallen',
         'en': {
             'intro': 'Injured in a crash or an accident in Brownsville? Carreras Law Firm represents people hurt across Brownsville and Cameron County, from our main office in McAllen. We take your call in English or Spanish, we review your case for free, and you pay no fee unless we win.',
-            'why_local': 'Brownsville sits at the southern tip of Texas, where the expressway, the port and three international bridges bring traffic from both sides of the border into the same streets. We know how these cases work in the Valley because this is where our founder grew up.',
+            'why_local': 'Brownsville sits at the southern tip of Texas, where the expressway, the port and three international bridges bring traffic from both sides of the border into the same streets. Our main office is in McAllen, and you can also talk to us by phone, WhatsApp or video call.',
             'after_local': 'In Brownsville, most serious crashes happen on the roads that carry the heaviest traffic: I-69E and US-77/83 through the city, SH-48 toward the Port of Brownsville, SH-4 (Boca Chica Boulevard) and the streets that lead to the Gateway, B&M and Veterans (Los Tomates) international bridges. A crash inside the city is usually reported by the Brownsville Police Department; outside city limits, by the Cameron County Sheriff\'s Office or the Texas Department of Public Safety.',
             'faq': [('What if I was hit near an international bridge?', 'The same Texas rules apply: what matters is who caused the crash and what insurance covers it. If the other driver has Mexican insurance or no valid U.S. coverage, your own uninsured motorist coverage may be the way to get paid. Tell us the details and we review it with you.')],
         },
         'es': {
             'intro': '¿Te lastimaste en un choque o en un accidente en Brownsville? Carreras Law Firm representa a personas lesionadas en Brownsville y todo el condado de Cameron, desde nuestra oficina principal en McAllen. Te atendemos en español o en inglés, revisamos tu caso gratis y no cobramos si no ganamos.',
-            'why_local': 'Brownsville está en la punta sur de Texas, donde la autopista, el puerto y tres puentes internacionales juntan en las mismas calles el tráfico de los dos lados de la frontera. Conocemos cómo funcionan estos casos en el Valle porque aquí creció nuestro fundador.',
+            'why_local': 'Brownsville está en la punta sur de Texas, donde la autopista, el puerto y tres puentes internacionales juntan en las mismas calles el tráfico de los dos lados de la frontera. Nuestra oficina principal está en McAllen, y también puedes hablar con nosotros por teléfono, WhatsApp o videollamada.',
             'after_local': 'En Brownsville, los choques más graves pasan en las vías con más tráfico: la I-69E y la US-77/83 a lo largo de la ciudad, la SH-48 rumbo al Puerto de Brownsville, la SH-4 (Boca Chica Boulevard) y las calles que llegan a los puentes internacionales Gateway, B&M y Veteranos (Los Tomates). Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Brownsville; fuera de la ciudad, la Oficina del Sheriff del condado de Cameron o el Departamento de Seguridad Pública de Texas.',
             'faq': [('¿Y si me chocaron cerca de un puente internacional?', 'Aplican las mismas reglas de Texas: lo que importa es quién causó el choque y qué seguro lo cubre. Si el otro conductor trae seguro mexicano o no tiene una póliza válida en Estados Unidos, tu propia cobertura contra conductores sin seguro puede ser la forma de cobrar. Cuéntanos los detalles y lo revisamos contigo.')],
         },
@@ -217,64 +215,64 @@ def _city(name, county, county_es, en_intro_extra, es_intro_extra, why_en, why_e
     }
 
 
-_NEAR_EN = 'from our main office in McAllen, a short drive away.'
-_NEAR_ES = 'desde nuestra oficina principal en McAllen, a unos minutos de distancia.'
+_NEAR_EN = 'from our main office in McAllen.'
+_NEAR_ES = 'desde nuestra oficina principal en McAllen.'
 _FAR_EN = 'from our main office in McAllen.'
 _FAR_ES = 'desde nuestra oficina principal en McAllen.'
 
 CITIES.update({
     'edinburg': _city(
         'Edinburg', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
-        'Edinburg is the Hidalgo County seat, so many injury lawsuits from across the county are filed and heard at the courthouse here. Our office in McAllen is minutes away, and our founder grew up in this county.',
-        'Edinburg es la sede del condado de Hidalgo, así que muchas demandas por lesiones de todo el condado se presentan y se ven en el juzgado de aquí. Nuestra oficina en McAllen está a unos minutos, y nuestro fundador creció en este condado.',
+        'Edinburg is the Hidalgo County seat, so many injury lawsuits from across the county are filed and heard at the courthouse here.',
+        'Edinburg es la sede del condado de Hidalgo, así que muchas demandas por lesiones de todo el condado se presentan y se ven en el juzgado de aquí.',
         'In Edinburg, much of the traffic moves along I-69C (US-281), University Drive (SH-107), Closner Boulevard (Business 281), Trenton Road and Monte Cristo Road, and around the University of Texas Rio Grande Valley campus, where students, cyclists and pedestrians share the streets. A crash inside the city is usually reported by the Edinburg Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En Edinburg, buena parte del tráfico pasa por la I-69C (US-281), University Drive (SH-107), Closner Boulevard (Business 281), Trenton Road y Monte Cristo Road, y alrededor del campus de la Universidad de Texas Rio Grande Valley, donde estudiantes, ciclistas y peatones comparten la calle. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Edinburg; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
         ('Where would my Edinburg case be filed?', 'It depends on where the crash happened and who is involved, but many injury cases from Hidalgo County are filed in the county or district courts in Edinburg. We explain where your case belongs and handle the filing for you.'),
         ('¿Dónde se presentaría mi caso de Edinburg?', 'Depende de dónde fue el choque y de quiénes están involucrados, pero muchos casos de lesiones del condado de Hidalgo se presentan en las cortes del condado o de distrito en Edinburg. Te explicamos dónde va tu caso y nosotros nos encargamos de presentarlo.')),
     'harlingen': _city(
         'Harlingen', 'Cameron County', 'el condado de Cameron', _FAR_EN, _FAR_ES,
-        'Harlingen sits where the two main highways of the Valley meet, and it is home to Valley International Airport. Traffic from Brownsville, McAllen and the coast passes through here every day, and we know how these cases work in the Valley.',
-        'Harlingen está donde se cruzan las dos autopistas principales del Valle, y aquí está el aeropuerto Valley International. Todos los días pasa por aquí el tráfico de Brownsville, McAllen y la costa, y conocemos cómo funcionan estos casos en el Valle.',
+        'Harlingen sits where the two main highways of the Valley meet, and it is home to Valley International Airport. Traffic from Brownsville, McAllen and the coast passes through here every day.',
+        'Harlingen está donde se cruzan las dos autopistas principales del Valle, y aquí está el aeropuerto Valley International. Todos los días pasa por aquí el tráfico de Brownsville, McAllen y la costa.',
         'In Harlingen, the busiest roads are I-69E (US-77), which runs north and south through the city, I-2 (US-83), which runs west toward McAllen, the interchange where they meet, and city streets like Tyler Avenue, Ed Carey Drive and FM 509. A crash inside the city is usually reported by the Harlingen Police Department; outside city limits, by the Cameron County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En Harlingen, las vías con más tráfico son la I-69E (US-77), que cruza la ciudad de norte a sur, la I-2 (US-83), que va al oeste rumbo a McAllen, el entronque donde se juntan, y calles como Tyler Avenue, Ed Carey Drive y la FM 509. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Harlingen; fuera de la ciudad, la Oficina del Sheriff del condado de Cameron o el Departamento de Seguridad Pública de Texas.',
-        ('I live in Harlingen. Do I have to go to McAllen?', 'No. We can talk by phone, WhatsApp or video call, and many steps of a case are handled without you traveling. If we need to meet in person, we coordinate it with you.'),
-        ('Vivo en Harlingen. ¿Tengo que ir a McAllen?', 'No. Podemos hablar por teléfono, WhatsApp o videollamada, y muchos pasos del caso se hacen sin que tengas que viajar. Si hace falta vernos en persona, lo coordinamos contigo.')),
+        ('I live in Harlingen. Do I have to go to McAllen?', 'No. You can talk to us by phone, WhatsApp or video call. If you prefer to meet in person, our main office is at 1200 Auburn Ave in McAllen.'),
+        ('Vivo en Harlingen. ¿Tengo que ir a McAllen?', 'No. Puedes hablar con nosotros por teléfono, WhatsApp o videollamada. Si prefieres vernos en persona, nuestra oficina principal está en 1200 Auburn Ave en McAllen.')),
     'pharr': _city(
         'Pharr', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
-        'Pharr is home to the Pharr-Reynosa International Bridge, one of the main commercial crossings on the Texas border, so 18-wheelers are part of everyday traffic here. Truck cases involve more parties and more insurance, and we know how to identify them.',
-        'En Pharr está el Puente Internacional Pharr-Reynosa, uno de los principales cruces comerciales de la frontera de Texas, así que los tráileres son parte del tráfico de todos los días. Los casos con camiones involucran a más partes y más seguros, y sabemos identificarlos.',
+        'Pharr is home to the Pharr-Reynosa International Bridge, one of the main commercial crossings on the Texas border, so 18-wheelers are part of everyday traffic here. Truck cases often involve more parties and more insurance than a crash between two cars.',
+        'En Pharr está el Puente Internacional Pharr-Reynosa, uno de los principales cruces comerciales de la frontera de Texas, así que los tráileres son parte del tráfico de todos los días. Los casos con camiones suelen involucrar a más partes y más seguros que un choque entre dos carros.',
         'In Pharr, many crashes happen on I-2 (US-83), at the interchange with I-69C (US-281), on Cage Boulevard and on the roads that carry commercial trucks to and from the Pharr-Reynosa International Bridge. A crash inside the city is usually reported by the Pharr Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En Pharr, muchos choques pasan en la I-2 (US-83), en el entronque con la I-69C (US-281), en Cage Boulevard y en las vías por donde los camiones de carga van y vienen del Puente Internacional Pharr-Reynosa. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Pharr; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
-        ('What if I was hit by an 18-wheeler near the bridge?', 'A truck crash can involve the driver, the trucking company, the owner of the trailer and the cargo company, each with its own insurance. Federal safety rules for commercial trucks also apply. Call us before you talk to any insurer, so the truck\'s records are preserved.'),
-        ('¿Y si me chocó un tráiler cerca del puente?', 'Un choque con tráiler puede involucrar al chofer, a la compañía de transporte, al dueño de la caja y a la empresa de la carga, cada uno con su propio seguro. También aplican reglas federales de seguridad para camiones comerciales. Llámanos antes de hablar con cualquier aseguradora, para que se conserven los registros del camión.')),
+        ('What if I was hit by an 18-wheeler near the bridge?', 'A truck crash can involve the driver, the trucking company, the owner of the trailer and the cargo company, each with its own insurance. Federal safety rules for commercial trucks also apply. Ask for the truck\'s records to be preserved before they are lost, and talk to a lawyer before you give a statement to any insurer.'),
+        ('¿Y si me chocó un tráiler cerca del puente?', 'Un choque con tráiler puede involucrar al chofer, a la compañía de transporte, al dueño de la caja y a la empresa de la carga, cada uno con su propio seguro. También aplican reglas federales de seguridad para camiones comerciales. Conviene pedir que se conserven los registros del camión antes de que se pierdan, y hablar con un abogado antes de darle una declaración a cualquier aseguradora.')),
     'mission': _city(
         'Mission', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
-        'Mission is McAllen\'s neighbor to the west, minutes from our office. Between the expressway, the Anzalduas International Bridge and the winter visitors who come every year, its streets carry local and border traffic at the same time.',
-        'Mission es la ciudad vecina de McAllen al oeste, a unos minutos de nuestra oficina. Entre la autopista, el Puente Internacional Anzalduas y los visitantes de invierno que llegan cada año, sus calles llevan tráfico local y de la frontera al mismo tiempo.',
+        'Mission is McAllen\'s neighbor to the west. Between the expressway, the Anzalduas International Bridge and the winter visitors who come every year, its streets carry local and border traffic at the same time.',
+        'Mission es la ciudad vecina de McAllen al oeste. Entre la autopista, el Puente Internacional Anzalduas y los visitantes de invierno que llegan cada año, sus calles llevan tráfico local y de la frontera al mismo tiempo.',
         'In Mission, the busiest roads are I-2 (US-83), Shary Road, Conway Avenue, Bentsen Road and the roads that lead south to the Anzalduas International Bridge. A crash inside the city is usually reported by the Mission Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En Mission, las vías con más tráfico son la I-2 (US-83), Shary Road, Conway Avenue, Bentsen Road y las calles que bajan al Puente Internacional Anzalduas. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Mission; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
         ('What if the driver who hit me lives in Mexico?', 'You can still make a claim in Texas when the crash happened here. What matters is the insurance: if the driver has no valid U.S. policy, your own uninsured motorist coverage may pay. We review your options with you.'),
         ('¿Y si el conductor que me chocó vive en México?', 'Aun así puedes reclamar en Texas si el choque pasó aquí. Lo que importa es el seguro: si el conductor no tiene una póliza válida en Estados Unidos, tu propia cobertura contra conductores sin seguro puede pagar. Revisamos tus opciones contigo.')),
     'weslaco': _city(
         'Weslaco', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
-        'Weslaco sits in the middle of the Valley, along the expressway between McAllen and Harlingen, and close to the Progreso International Bridge. Farm trucks, commuters and border traffic share the same roads, and we know how these cases work here.',
-        'Weslaco está en medio del Valle, sobre la autopista entre McAllen y Harlingen, y cerca del Puente Internacional de Progreso. Camiones agrícolas, gente que va al trabajo y tráfico de la frontera comparten las mismas vías, y conocemos cómo funcionan estos casos aquí.',
+        'Weslaco sits in the middle of the Valley, along the expressway between McAllen and Harlingen, and close to the Progreso International Bridge. Farm trucks, commuters and border traffic share the same roads.',
+        'Weslaco está en medio del Valle, sobre la autopista entre McAllen y Harlingen, y cerca del Puente Internacional de Progreso. Camiones agrícolas, gente que va al trabajo y tráfico de la frontera comparten las mismas vías.',
         'In Weslaco, most traffic moves along I-2 (US-83), Texas Boulevard, International Boulevard (FM 1015), which leads south toward the Progreso International Bridge, and the farm-to-market roads that cross the fields around the city. A crash inside the city is usually reported by the Weslaco Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En Weslaco, la mayoría del tráfico pasa por la I-2 (US-83), Texas Boulevard, International Boulevard (FM 1015), que baja al Puente Internacional de Progreso, y los caminos rurales (farm-to-market) que cruzan los campos alrededor de la ciudad. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Weslaco; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
         ('What if I was hurt by a farm truck or equipment on a rural road?', 'The same Texas rules apply: who caused the crash and what insurance covers it. A farm vehicle may be covered by a business policy, not a personal one. Tell us what happened and we look for every policy that may apply.'),
         ('¿Y si me lastimó un camión o una máquina agrícola en un camino rural?', 'Aplican las mismas reglas de Texas: quién causó el choque y qué seguro lo cubre. Un vehículo agrícola puede estar cubierto por una póliza comercial, no personal. Cuéntanos qué pasó y buscamos todas las pólizas que puedan aplicar.')),
     'san-juan': _city(
         'San Juan', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
-        'San Juan sits between Pharr and Alamo, minutes from our office in McAllen. It is home to the Basilica of Our Lady of San Juan del Valle, which brings visitors from across the Valley and from Mexico, so its streets often carry people who do not live here.',
-        'San Juan está entre Pharr y Alamo, a unos minutos de nuestra oficina en McAllen. Aquí está la Basílica de Nuestra Señora de San Juan del Valle, que recibe visitantes de todo el Valle y de México, así que por sus calles pasa mucha gente que no vive aquí.',
+        'San Juan sits between Pharr and Alamo, east of McAllen. It is home to the Basilica of Our Lady of San Juan del Valle, which brings visitors from across the Valley and from Mexico, so its streets often carry people who do not live here.',
+        'San Juan está entre Pharr y Alamo, al este de McAllen. Aquí está la Basílica de Nuestra Señora de San Juan del Valle, que recibe visitantes de todo el Valle y de México, así que por sus calles pasa mucha gente que no vive aquí.',
         'In San Juan, most traffic moves along I-2 (US-83), Business 83, Nebraska Avenue, Raul Longoria Road and the streets around the Basilica. A crash inside the city is usually reported by the San Juan Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
         'En San Juan, la mayoría del tráfico pasa por la I-2 (US-83), la Business 83, Nebraska Avenue, Raul Longoria Road y las calles alrededor de la Basílica. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de San Juan; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
-        ('I was visiting San Juan when I was hurt. Can I still claim?', 'Yes. If the accident happened in Texas, Texas law applies, even if you live somewhere else. We can handle much of the case by phone, WhatsApp or video call.'),
-        ('Estaba de visita en San Juan cuando me lastimé. ¿Puedo reclamar?', 'Sí. Si el accidente pasó en Texas, aplica la ley de Texas, aunque vivas en otro lugar. Podemos llevar buena parte del caso por teléfono, WhatsApp o videollamada.')),
+        ('I was visiting San Juan when I was hurt. Can I still claim?', 'Yes. If the accident happened in Texas, Texas law applies, even if you live somewhere else. You can talk to us by phone, WhatsApp or video call.'),
+        ('Estaba de visita en San Juan cuando me lastimé. ¿Puedo reclamar?', 'Sí. Si el accidente pasó en Texas, aplica la ley de Texas, aunque vivas en otro lugar. Puedes hablar con nosotros por teléfono, WhatsApp o videollamada.')),
     'starbase': _city(
         'Starbase', 'Cameron County', 'el condado de Cameron', _FAR_EN, _FAR_ES,
-        'Starbase sits at Boca Chica, on the Gulf coast east of Brownsville. Many people who work there drive in every day from Brownsville and the rest of the Valley, and we know how these cases work in Cameron County.',
-        'Starbase está en Boca Chica, en la costa del Golfo al este de Brownsville. Mucha gente que trabaja ahí maneja todos los días desde Brownsville y el resto del Valle, y conocemos cómo funcionan estos casos en el condado de Cameron.',
+        'Starbase sits at Boca Chica, on the Gulf coast east of Brownsville. The city is reached from Brownsville by SH-4.',
+        'Starbase está en Boca Chica, en la costa del Golfo al este de Brownsville. A la ciudad se llega desde Brownsville por la SH-4.',
         'The main road to Starbase is SH-4 (Boca Chica Highway), which runs east from Brownsville through open land to the coast. On a long road with few exits, a crash can leave people waiting for help, so call 911 right away. Crashes on SH-4 outside Brownsville are usually reported by the Texas Department of Public Safety or the Cameron County Sheriff\'s Office.',
         'La vía principal a Starbase es la SH-4 (Boca Chica Highway), que sale de Brownsville hacia el este por terreno abierto hasta la costa. En un camino largo y con pocas salidas, un choque puede dejar a la gente esperando ayuda, así que llama al 911 de inmediato. Los choques en la SH-4 fuera de Brownsville normalmente los reporta el Departamento de Seguridad Pública de Texas o la Oficina del Sheriff del condado de Cameron.',
         ('I was hurt on the way to or from work in Starbase. Is that a workers\' comp case?', 'Usually not: a crash while commuting is generally a car accident claim against the driver who caused it. Some cases are different, for example if you were driving a company vehicle or on a work errand. Tell us the details and we tell you which claim applies.'),

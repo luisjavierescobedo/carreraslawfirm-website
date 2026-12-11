@@ -171,6 +171,7 @@ CITY_CSS = '''<style>
     .cp-form input[aria-invalid="true"] { border-color: #7A1F0F; }
     .cp-form textarea { min-height: 84px; resize: vertical; }
     .cp-form button { width: 100%; justify-content: center; }
+    .cp-contact { display: grid; gap: 12px; } .cp-contact .btn { width: 100%; justify-content: center; box-sizing: border-box; }
     .cp-form__fine { font-size: 12px; color: rgba(15,15,15,.6); margin: 10px 0 0; text-align: center; }
     .cp-form__thanks { text-align: center; padding: 18px 0; } .cp-form__thanks strong { display: block; font-size: 20px; margin: 0 0 6px; }
     .cp-toc { background: var(--cream-2, #F4EFEB); border-radius: 16px; padding: 22px 26px; margin: 0 0 48px; }
@@ -225,6 +226,29 @@ def faq_schema(qas):
     strip = lambda s: re.sub(r'<[^>]+>', '', s)
     return {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in qas]}
+
+
+# Task I: no form of the site sends leads anywhere yet, so the city pages show a contact block instead.
+# Set to True (one line) once the leads have a destination; city-intake.js then needs that endpoint.
+CITY_FORM_ENABLED = False
+
+
+def contact_card(lang):
+    en = lang == 'en'
+    msg = sb.quote(sb.MSG[lang], safe='')
+    return ('<div class="cp-form-card">'
+            f'<p class="cp-form-card__title">{"Talk to us now" if en else "Habla con nosotros ahora"}</p>'
+            f'<p class="cp-form-card__sub">{"24/7 · Free consultation" if en else "24/7 · Consulta gratis"}</p>'
+            '<div class="cp-contact">'
+            f'<a class="btn btn--primary" href="{TEL}">{"Call" if en else "Llama al"} {PHONE}</a>'
+            f'<a class="btn btn--secondary wa-link" href="{WA}?text={msg}" rel="noreferrer" target="_blank">WhatsApp (956) 328-6064</a>'
+            '</div>'
+            f'<p class="cp-form__fine">{"English or Spanish. No fee unless we win." if en else "En español o en inglés. No cobramos si no ganamos."}</p>'
+            '</div>')
+
+
+def lead_card(lang):
+    return intake_card(lang) if CITY_FORM_ENABLED else contact_card(lang)
 
 
 def intake_card(lang):
@@ -311,10 +335,10 @@ def page_city(slug, lang):
             '<div class="cp-trust">' + GBADGE.format(label=('Google rating: 5.0 out of 5 stars, 8 reviews' if en else 'Calificación en Google: 5.0 de 5 estrellas, 8 reseñas'),
                                                      text=('5.0 · 8 reviews' if en else '5.0 · 8 reseñas'))
             + f'<span>{"Free consultation · English or Spanish · No fee unless we win" if en else "Consulta gratis · Español o inglés · No cobramos si no ganamos"}</span></div>'
-            '</div>' + intake_card(lang) + '</section>')
+            '</div>' + lead_card(lang) + '</section>')
     body = ('<div class="article">' + crumbs(lang, [trail[0], (h1, None)]) + hero + toc
             + ''.join(f'<section class="cp-sec" id="{i}"><h2>{e(t)}</h2>{secs[i]}</section>' for i, t in zip(ids, h2))
-            + twin + '</div>\n<script src="/assets/js/city-intake.js" defer></script>\n')
+            + twin + '</div>\n' + ('<script src="/assets/js/city-intake.js" defer></script>\n' if CITY_FORM_ENABLED else ''))
     if en:
         title = f'{n} Personal Injury Lawyer | Carreras Law Firm'
         desc = d.get('desc') or fit([
