@@ -16,6 +16,7 @@ This file indexes the firm's key pages, attorney profile, practice areas, and of
 - [McAllen Practice Areas](https://www.carreraslawfirm.com/mcallen-practice-areas/): Hub for every personal injury practice area the firm handles in McAllen.
 - [Rio Grande Valley Practice Areas](https://www.carreraslawfirm.com/rio-grande-valley-practice-areas/): Hub for the firm's Rio Grande Valley practice-area pages.
 - [Areas We Serve](https://www.carreraslawfirm.com/areas-we-serve/): Offices in McAllen and Houston and the Rio Grande Valley communities the firm serves.
+- [Houston Personal Injury Lawyer](https://www.carreraslawfirm.com/houston-personal-injury-lawyer/): Houston office at 440 Louisiana St., Suite 972; injury cases in Houston and Harris County, in English or Spanish. Spanish page: https://www.carreraslawfirm.com/es/abogado-de-lesiones-personales-en-houston/
 - [Questions](https://www.carreraslawfirm.com/questions/): Answers to common personal injury questions.
 
 ## Attorneys
