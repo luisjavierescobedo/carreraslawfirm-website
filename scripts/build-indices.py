@@ -111,6 +111,7 @@ EXTRA_CSS = '''<style>
   .loc-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;padding:44px 0 0}
   @media(max-width:860px){.loc-grid{grid-template-columns:1fr}}
   .loc-card{background:#fff;border:1px solid var(--cream-3);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+  .loc-card__name a,.tx-office__city a{color:inherit;text-decoration:none}.loc-card__name a:hover,.tx-office__city a:hover{text-decoration:underline}
   .loc-card__name{font-family:var(--display);font-weight:600;font-size:23px;letter-spacing:-0.03em;color:var(--klein);margin:0}
   .loc-card__addr{font-size:16px;color:var(--ink);line-height:1.45;margin:0}
   .loc-card__tel{font-family:var(--display);font-weight:600;font-size:18px;color:var(--ink)}
@@ -329,17 +330,21 @@ CITIES = ['Brownsville', 'Edinburg', 'Harlingen', 'Mission', 'Pharr', 'Weslaco',
 def page_areas(lang):
     en = lang == 'en'
     t = (('Areas We Serve in Texas - Carreras Law Firm',
-          'Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston. (346) 680-2695.')
+          'Carreras Law Firm represents injury victims across Texas from offices in McAllen and Houston, including the whole Rio Grande Valley. Call (346) 680-2695.')
          if en else
          ('Ubicaciones en Texas - Carreras Law Firm',
-          'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston. (346) 680-2695.'))
+          'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston y en todo el Valle. Llama al (346) 680-2695.'))
     intro = ('Carreras Law Firm represents injury victims across Texas, with offices in McAllen and Houston.'
              if en else
              'Carreras Law Firm representa a víctimas de accidentes en todo Texas, con oficinas en McAllen y Houston.')
     dirs = 'Get Directions' if en else 'Cómo llegar'
     mca = 'McAllen Injury Lawyers' if en else 'Abogados de lesiones personales en McAllen'
     hou = 'Houston Injury Lawyers' if en else 'Abogados de lesiones personales en Houston'
-    cities = [('McAllen', '/' if en else '/es/')] + [(c, None) for c in CITIES]
+    def city_href(c):  # a city links to its page once it is published (block E)
+        slug = c.lower().replace(' ', '-')
+        u = f'/{slug}-personal-injury-lawyer/' if en else f'/es/abogado-de-lesiones-personales-en-{slug}/'
+        return u if os.path.exists(os.path.join(ROOT, u.strip('/'), 'index.html')) else None
+    cities = [('McAllen', '/' if en else '/es/')] + [(c, city_href(c)) for c in CITIES]
     li = ''.join(f'<li><a href="{h}">{c}</a></li>' if h else f'<li>{c}</li>' for c, h in cities)
     body = (
         '<div class="article">'
@@ -353,7 +358,7 @@ def page_areas(lang):
           '<p class="loc-card__addr">1200 Auburn Ave Ste. 490<br/>McAllen, TX 78504</p>'
           f'<a class="loc-card__tel" href="{TEL}">{PHONE}</a>'
           f'<a class="btn btn--primary" href="{MAPS_MCALLEN}" rel="noopener" target="_blank">{dirs}</a></div>'
-        + f'<div class="loc-card"><p class="loc-card__name">{hou}</p>'
+        + f'<div class="loc-card"><p class="loc-card__name"><a href="{"/houston-personal-injury-lawyer/" if en else "/es/abogado-de-lesiones-personales-en-houston/"}">{hou}</a></p>'
           f'<iframe class="loc-card__map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAP_EMBED_HOUSTON}&amp;hl={lang}" '
           f'title="{"Map of the Carreras Law Firm office in Houston, Texas" if en else "Mapa de la oficina de Carreras Law Firm en Houston, Texas"}"></iframe>'
           '<p class="loc-card__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p>'
@@ -365,7 +370,8 @@ def page_areas(lang):
         + f'<ul class="city-grid">{li}</ul>'
         + '<p class="city-lbl">' + ('We Serve All of Texas' if en else 'Atendemos todo Texas') + '</p>'
         + '<div class="tx-office"><div><p class="tx-office__eyebrow">' + ('Houston Office' if en else 'Oficina en Houston') + '</p>'
-          '<p class="tx-office__city">Houston, Texas</p>'
+          f'<p class="tx-office__city"><a href="{"/houston-personal-injury-lawyer/" if en else "/es/abogado-de-lesiones-personales-en-houston/"}">'
+          + ('Houston Personal Injury Lawyer' if en else 'Abogado de lesiones personales en Houston') + '</a></p>'
           '<p class="tx-office__addr">440 Louisiana St., Suite 972<br/>Houston, TX 77002</p></div>'
           f'<div class="tx-office__act"><a class="tx-office__tel" href="{TEL}">{PHONE}</a>'
           f'<a class="btn btn--primary" href="{MAPS_HOUSTON}" rel="noopener" target="_blank">{dirs}</a></div></div>'

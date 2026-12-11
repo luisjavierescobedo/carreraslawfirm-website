@@ -28,6 +28,9 @@ MAPS_HOUSTON = 'https://www.google.com/maps/search/?api=1&query=440+Louisiana+St
 FOOTER_MARGIN = {'questions/index.html': 80, 'es/preguntas/index.html': 80, 'privacy-policy/index.html': 80,
                  'es/politica-de-privacidad/index.html': 80, 'terms/index.html': 0}
 
+# Valley cities in the Areas We Serve menu (block D: none yet; block E adds them as their pages are published)
+AREA_CITIES = {'en': [], 'es': []}
+
 MENU = {
     'en': [
         ('About Us', [('About Our McAllen Law Firm', '/about/'), ('Markin Carreras', '/about/markin-carreras/'), ('Client Reviews', '/testimonials/')]),
@@ -40,7 +43,7 @@ MENU = {
             ('Wrongful Death', '/mcallen-wrongful-death-lawyer/'),
             ('View All +', '/mcallen-practice-areas/'),
         ]),
-        ('Areas We Serve', [('McAllen', '/'), ('View All +', '/areas-we-serve/')]),
+        ('Areas We Serve', [('Houston', '/houston-personal-injury-lawyer/'), ('McAllen', '/')] + AREA_CITIES['en'] + [('All Areas We Serve', '/areas-we-serve/')]),
         ('Resources', [('Personal Injury Resources', '/resources/')]),
         ('Contact Us', '/contact-us/'),
     ],
@@ -55,7 +58,7 @@ MENU = {
             ('Muerte por Negligencia', '/es/abogado-de-muerte-por-negligencia-en-mcallen/'),
             ('Ver Más +', '/es/areas-de-practica-en-mcallen/'),
         ]),
-        ('Ubicaciones', [('McAllen', '/es/'), ('Ver Más +', '/es/ubicaciones/')]),
+        ('Ubicaciones', [('Houston', '/es/abogado-de-lesiones-personales-en-houston/'), ('McAllen', '/es/')] + AREA_CITIES['es'] + [('Todas las ubicaciones', '/es/ubicaciones/')]),
         ('Recursos', [('Recursos de lesiones personales', '/es/recursos/')]),
         ('Contacto', '/es/contacto/'),
     ],

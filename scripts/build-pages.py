@@ -147,9 +147,277 @@ def page_markin_en():
     return head('en', title, desc, MARKIN_EN_URL, MARKIN_ES_URL, schema) + body + bi.FOOT
 
 
+# ── Blocks D and E · City pages ("[City] Personal Injury Lawyer") and city indexes ─────────────────────
+sys.path.insert(0, os.path.join(ROOT, 'scripts', 'data'))
+import city_content as CC  # noqa: E402
+
+_sspec = importlib.util.spec_from_file_location('build_sidebar', os.path.join(ROOT, 'scripts', 'build-sidebar.py'))
+sb = importlib.util.module_from_spec(_sspec)
+_sspec.loader.exec_module(sb)
+
+CITY_CSS = '''<style>
+    .cp-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 40px; align-items: start; margin: 8px 0 40px; }
+    .cp-hero .idx-h1 { margin: 0 0 16px; }
+    .cp-lead { font-size: 18px; line-height: 1.6; color: var(--ink-60, rgba(15,15,15,.6)); margin: 0 0 24px; }
+    .cp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 18px; }
+    .cp-trust { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 13px; color: var(--ink-60, rgba(15,15,15,.6)); }
+    .g-badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid rgba(15,15,15,.08); border-radius: 999px; background: #FEF9F6; font-size: 13px; font-weight: 600; color: #0F0F0F; white-space: nowrap; text-decoration: none; }
+    .g-badge__g { width: 16px; height: 16px; } .g-badge__stars { color: #F5A623; letter-spacing: 1px; }
+    .cp-form-card { background: #fff; border: 1px solid rgba(15,15,15,.08); border-radius: 20px; padding: 26px; box-shadow: 0 12px 32px rgba(15,15,15,.06); }
+    .cp-form-card__title { font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -0.02em; margin: 0 0 4px; }
+    .cp-form-card__sub { font-size: 14px; color: rgba(15,15,15,.6); margin: 0 0 18px; }
+    .cp-form label { display: block; font-size: 13px; font-weight: 600; margin: 0 0 6px; }
+    .cp-form input, .cp-form textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 12px 14px; border: 1px solid rgba(15,15,15,.16); border-radius: 12px; background: #FEF9F6; margin: 0 0 14px; }
+    .cp-form input[aria-invalid="true"] { border-color: #7A1F0F; }
+    .cp-form textarea { min-height: 84px; resize: vertical; }
+    .cp-form button { width: 100%; justify-content: center; }
+    .cp-contact { display: grid; gap: 12px; } .cp-contact .btn { width: 100%; justify-content: center; box-sizing: border-box; }
+    .cp-form__fine { font-size: 12px; color: rgba(15,15,15,.6); margin: 10px 0 0; text-align: center; }
+    .cp-form__thanks { text-align: center; padding: 18px 0; } .cp-form__thanks strong { display: block; font-size: 20px; margin: 0 0 6px; }
+    .cp-toc { background: var(--cream-2, #F4EFEB); border-radius: 16px; padding: 22px 26px; margin: 0 0 48px; }
+    .cp-toc__lbl { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--klein, #002FA7); margin: 0 0 10px; font-weight: 600; }
+    .cp-toc ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; } .cp-toc a { color: inherit; text-decoration: none; } .cp-toc a:hover { color: var(--klein, #002FA7); }
+    .cp-sec { max-width: 760px; margin: 0 0 44px; scroll-margin-top: 96px; }
+    .cp-sec h2 { margin: 0 0 14px; } .cp-sec h3 { font-size: 19px; margin: 22px 0 8px; }
+    .cp-sec p, .cp-sec li { font-size: 17px; line-height: 1.65; } .cp-sec p { margin: 0 0 14px; }
+    .cp-sec a:not(.btn) { color: var(--klein, #002FA7); }
+    .cp-list, .cp-steps { margin: 0 0 16px; padding-left: 22px; display: grid; gap: 8px; }
+    .cp-links { columns: 2; column-gap: 32px; list-style: none; padding: 0; margin: 0 0 16px; } .cp-links li { break-inside: avoid; padding: 6px 0; border-bottom: 1px solid rgba(15,15,15,.08); }
+    .cp-map { width: 100%; height: 320px; border: 0; border-radius: 16px; margin: 8px 0 16px; }
+    .cp-twin { font-size: 14px; margin: 0 0 40px; }
+    @media (max-width: 900px) { .cp-hero { grid-template-columns: 1fr; } .cp-links { columns: 1; } }
+</style>'''
+
+GBADGE = ('<a aria-label="{label}" class="g-badge" href="https://share.google/4TuXz5RA0FwBC743K" rel="noreferrer" target="_blank">'
+          '<svg aria-hidden="true" class="g-badge__g" viewBox="0 0 48 48"><path d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z" fill="#FFC107"></path><path d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" fill="#FF3D00"></path><path d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z" fill="#4CAF50"></path><path d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z" fill="#1976D2"></path></svg>'
+          '<span aria-hidden="true" class="g-badge__stars">★★★★★</span><span aria-hidden="true">{text}</span></a>')
+
+OFFICES = {
+    'mcallen': {'name': 'Carreras Law Firm PLLC · McAllen', 'street': '1200 Auburn Ave Ste. 490', 'city': 'McAllen', 'zip': '78504',
+                'embed': bi.MAP_EMBED_MCALLEN, 'dir': bi.MAPS_MCALLEN},
+    'houston': {'name': 'Carreras Law Firm PLLC · Houston', 'street': '440 Louisiana St., Suite 972', 'city': 'Houston', 'zip': '77002',
+                'embed': bi.MAP_EMBED_HOUSTON, 'dir': bi.MAPS_HOUSTON},
+}
+HOUSTON_TYPES = {'en': ['Car accidents', 'Truck and 18-wheeler accidents', 'Motorcycle accidents', 'Pedestrian and hit-and-run accidents',
+                        'Slip and fall and unsafe property', 'Brain and catastrophic injuries', 'Wrongful death'],
+                 'es': ['Choques de auto', 'Accidentes de camión y tráiler', 'Accidentes de motocicleta', 'Atropellos y choques con fuga',
+                        'Resbalones, caídas y propiedades inseguras', 'Lesiones cerebrales y catastróficas', 'Muerte por negligencia']}
+
+
+def city_urls(slug):
+    if slug == 'houston':
+        return ('/houston-personal-injury-lawyer/', '/es/abogado-de-lesiones-personales-en-houston/'), None
+    return sb.city_urls(slug)
+
+
+def legal_services(area):
+    out = []
+    for k in ('mcallen', 'houston'):
+        o = OFFICES[k]
+        out.append({'@context': 'https://schema.org', '@type': 'LegalService', '@id': f'{SITE}/#office-{k}', 'name': o['name'],
+                    'url': SITE + '/', 'telephone': '+1-346-680-2695',
+                    'address': {'@type': 'PostalAddress', 'streetAddress': o['street'], 'addressLocality': o['city'],
+                                'addressRegion': 'TX', 'postalCode': o['zip'], 'addressCountry': 'US'},
+                    'areaServed': {'@type': 'City', 'name': area + ', Texas'}})
+    return out
+
+
+def faq_schema(qas):
+    strip = lambda s: re.sub(r'<[^>]+>', '', s)
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in qas]}
+
+
+# Task I: no form of the site sends leads anywhere yet, so the city pages show a contact block instead.
+# Set to True (one line) once the leads have a destination; city-intake.js then needs that endpoint.
+CITY_FORM_ENABLED = False
+
+
+def contact_card(lang):
+    en = lang == 'en'
+    msg = sb.quote(sb.MSG[lang], safe='')
+    return ('<div class="cp-form-card">'
+            f'<p class="cp-form-card__title">{"Talk to us now" if en else "Habla con nosotros ahora"}</p>'
+            f'<p class="cp-form-card__sub">{"24/7 · Free consultation" if en else "24/7 · Consulta gratis"}</p>'
+            '<div class="cp-contact">'
+            f'<a class="btn btn--primary" href="{TEL}">{"Call" if en else "Llama al"} {PHONE}</a>'
+            f'<a class="btn btn--secondary wa-link" href="{WA}?text={msg}" rel="noreferrer" target="_blank">WhatsApp (956) 328-6064</a>'
+            '</div>'
+            f'<p class="cp-form__fine">{"English or Spanish. No fee unless we win." if en else "En español o en inglés. No cobramos si no ganamos."}</p>'
+            '</div>')
+
+
+def lead_card(lang):
+    return intake_card(lang) if CITY_FORM_ENABLED else contact_card(lang)
+
+
+def intake_card(lang):
+    en = lang == 'en'
+    return ('<div class="cp-form-card">'
+            f'<p class="cp-form-card__title">{"Get your free case review" if en else "Pide tu revisión gratis"}</p>'
+            f'<p class="cp-form-card__sub">{"Tell us how to reach you. A member of our team calls you back." if en else "Déjanos tus datos y alguien de nuestro equipo te llama."}</p>'
+            '<form class="cp-form" novalidate>'
+            f'<label for="cpName">{"Full name" if en else "Nombre completo"}</label><input id="cpName" name="name" autocomplete="name" required>'
+            f'<label for="cpPhone">{"Phone" if en else "Teléfono"}</label><input id="cpPhone" name="phone" type="tel" autocomplete="tel" required>'
+            f'<label for="cpWhat">{"What happened? (optional)" if en else "¿Qué pasó? (opcional)"}</label><textarea id="cpWhat" name="what"></textarea>'
+            f'<button class="btn btn--primary" type="submit">{"Get My Free Consultation" if en else "Solicitar consulta gratis"}</button>'
+            f'<p class="cp-form__fine">{"Free and confidential. No fee unless we win." if en else "Gratis y confidencial. No cobramos si no ganamos."}</p>'
+            '</form>'
+            f'<div class="cp-form__thanks" hidden><strong></strong>{"We received your information. If it is urgent, call (346) 680-2695." if en else "Recibimos tus datos. Si es urgente, llama al (346) 680-2695."}</div>'
+            '</div>')
+
+
+def fit(variants):
+    """First meta description that is 140 to 155 characters long."""
+    for v in variants:
+        if 140 <= len(v) <= 155:
+            return v
+    raise SystemExit('no description fits: ' + variants[0])
+
+
+def page_city(slug, lang):
+    en = lang == 'en'
+    c = CC.CITIES[slug]
+    d = c[lang]
+    n = c['name'] if en else c['es_name']
+    g = CC.GUIDES[lang]
+    sh = CC.shared(lang, c, g)
+    (url_en, url_es), idx = city_urls(slug)
+    me = url_en if en else url_es
+    h1 = f'{n} Personal Injury Lawyer' if en else f'Abogado de lesiones personales en {n}'
+    h2 = [t.format(c=n) for t in CC.H2[lang]]
+    ids = ['why', 'after', 'areas', 'worth', 'cost', 'time', 'fault', 'faq', 'contact']
+    msg = sb.quote(sb.MSG[lang], safe='')
+    # practice areas of the city
+    if slug == 'houston':
+        pa = (f'<p>{e(d["pa_intro"])}</p><ul class="cp-list">' + ''.join(f'<li>{e(t)}</li>' for t in HOUSTON_TYPES[lang]) + '</ul>'
+              + (f'<p>Each type of case is explained on our <a href="/mcallen-practice-areas/">practice areas</a> pages.</p>' if en else
+                 f'<p>Cada tipo de caso lo explicamos en nuestras <a href="/es/areas-de-practica-en-mcallen/">áreas de práctica</a>.</p>'))
+    else:
+        label = {s: (a, b) for s, a, b in sb.SERVICES}
+        items = []
+        for svc, u_en, u_es in sb.services_of(slug):
+            href = u_en if en else u_es
+            if href:
+                t = f'{n} {label[svc][0]} Lawyer' if en else f'Abogado de {label[svc][1]} en {n}'
+                items.append(f'<li><a href="{href}">{e(t)}</a></li>')
+        pa = ((f'<p>These are the personal injury cases we handle in {n}. Each page explains how Texas law applies and what to do next.</p>' if en else
+               f'<p>Estos son los casos de lesiones personales que llevamos en {n}. Cada página explica cómo aplica la ley de Texas y qué hacer después.</p>')
+              + '<ul class="cp-links">' + ''.join(items) + '</ul>'
+              + f'<p><a href="{idx[0] if en else idx[1]}">{"All " + n + " practice areas" if en else "Todas las áreas de práctica en " + n} →</a></p>')
+    faq = d['faq'] + sh['faq']
+    office = OFFICES[c['office']]
+    o_lbl = (f'Our {office["city"]} office' if en else f'Nuestra oficina de {office["city"]}')
+    secs = {
+        'why': ''.join(sh['why']) + f'<p>{e(d["why_local"])}</p>',
+        'after': f'<p>{e(d["after_local"])}</p>' + ''.join(sh['after_steps']),
+        'areas': pa,
+        'worth': ''.join(sh['worth']), 'cost': ''.join(sh['cost']), 'time': ''.join(sh['time']), 'fault': ''.join(sh['fault']),
+        'faq': ''.join(f'<h3>{e(q)}</h3><p>{a}</p>' for q, a in faq),
+        'contact': ''.join(sh['cta'])
+            + f'<div class="cp-actions"><a class="btn btn--primary" href="{TEL}">{"Call" if en else "Llama al"} {PHONE}</a>'
+              f'<a class="btn btn--secondary wa-link" href="{WA}?text={msg}" rel="noreferrer" target="_blank">{"Or message us on WhatsApp" if en else "O escríbenos por WhatsApp"}</a></div>'
+            + f'<p><strong>{e(o_lbl)}:</strong> {e(office["street"])}, {e(office["city"])}, TX {office["zip"]} · '
+              f'<a href="{office["dir"]}" rel="noopener" target="_blank">{"Get Directions" if en else "Cómo llegar"} →</a></p>'
+            + f'<iframe class="cp-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{office["embed"]}&amp;hl={lang}" '
+              f'title="{e(("Map of the Carreras Law Firm office in " if en else "Mapa de la oficina de Carreras Law Firm en ") + office["city"] + ", Texas")}"></iframe>',
+    }
+    toc = ('<nav class="cp-toc" aria-label="' + ('On this page' if en else 'En esta página') + '"><p class="cp-toc__lbl">'
+           + ('On this page' if en else 'En esta página') + '</p><ol>'
+           + ''.join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in zip(ids, h2)) + '</ol></nav>')
+    twin = (f'<p class="cp-twin"><a href="{url_es}" hreflang="es">Lee esta página en español →</a></p>' if en else
+            f'<p class="cp-twin"><a href="{url_en}" hreflang="en">Read this page in English →</a></p>')
+    trail = [('Areas We Serve' if en else 'Ubicaciones', '/areas-we-serve/' if en else '/es/ubicaciones/'), (h1, me)]
+    hero = ('<section class="cp-hero"><div>'
+            f'<h1 class="idx-h1">{e(h1)}</h1><p class="cp-lead">{e(d["intro"])}</p>'
+            f'<div class="cp-actions"><a class="btn btn--primary" href="{TEL}">{"Call" if en else "Llama al"} {PHONE}</a>'
+            f'<a class="btn btn--secondary wa-link" href="{WA}?text={msg}" rel="noreferrer" target="_blank">WhatsApp (956) 328-6064</a></div>'
+            '<div class="cp-trust">' + GBADGE.format(label=('Google rating: 5.0 out of 5 stars, 8 reviews' if en else 'Calificación en Google: 5.0 de 5 estrellas, 8 reseñas'),
+                                                     text=('5.0 · 8 reviews' if en else '5.0 · 8 reseñas'))
+            + f'<span>{"Free consultation · English or Spanish · No fee unless we win" if en else "Consulta gratis · Español o inglés · No cobramos si no ganamos"}</span></div>'
+            '</div>' + lead_card(lang) + '</section>')
+    body = ('<div class="article">' + crumbs(lang, [trail[0], (h1, None)]) + hero + toc
+            + ''.join(f'<section class="cp-sec" id="{i}"><h2>{e(t)}</h2>{secs[i]}</section>' for i, t in zip(ids, h2))
+            + twin + '</div>\n' + ('<script src="/assets/js/city-intake.js" defer></script>\n' if CITY_FORM_ENABLED else ''))
+    if en:
+        title = f'{n} Personal Injury Lawyer | Carreras Law Firm'
+        desc = d.get('desc') or fit([
+            f'Hurt in {n}, TX? Carreras Law Firm helps injury victims in English or Spanish. Free consultation, no fee unless we win. Call (346) 680-2695.',
+            f'Hurt in {n}, Texas? Carreras Law Firm helps injury victims in English or Spanish. Free consultation, no fee unless we win. Call (346) 680-2695.',
+            f'Hurt in {n}, TX? Our bilingual injury lawyers help in English or Spanish. Free consultation, no fee unless we win. Call (346) 680-2695.',
+            f'Injured in {n}? Carreras Law Firm helps in English or Spanish. Free consultation and no fee unless we win. Call (346) 680-2695.'])
+    else:
+        title = f'Abogado de lesiones personales en {n} | Carreras'
+        desc = d.get('desc') or fit([
+            f'¿Te lastimaste en {n}, TX? Carreras Law Firm te ayuda en español. Consulta gratis y no cobramos si no ganamos. Llama al (346) 680-2695.',
+            f'¿Te lastimaste en {n}, Texas? Carreras Law Firm te ayuda en español. Consulta gratis y no cobramos si no ganamos. Llama al (346) 680-2695.',
+            f'¿Te lastimaste en {n}? Carreras Law Firm te ayuda en español. Consulta gratis y no cobramos si no ganamos. Llama al (346) 680-2695.'])
+    schema = legal_services(n) + [breadcrumb_schema(lang, trail), faq_schema(faq)]
+    h = head(lang, title, desc, url_en, url_es, schema).replace('</head>', CITY_CSS + '\n</head>', 1)
+    return h + body + bi.FOOT
+
+
+def page_city_index(slug, lang):
+    """'[City] Practice Areas': the city's published services, one line of text each (texts of the Valley index)."""
+    en = lang == 'en'
+    c = CC.CITIES[slug]
+    n = c['name'] if en else c['es_name']
+    (pi_en, pi_es), (idx_en, idx_es) = city_urls(slug)
+    me = idx_en if en else idx_es
+    h1 = f'{n} Practice Areas' if en else f'Áreas de práctica en {n}'
+    label = {s: (a, b) for s, a, b in sb.SERVICES}
+    cards, items = [], []
+    for svc, u_en, u_es in sb.services_of(slug):
+        href = u_en if en else u_es
+        if not href:
+            continue
+        t = f'{n} {label[svc][0]} Lawyer' if en else f'Abogado de {label[svc][1]} en {n}'
+        text = bi.vtext(svc + '-lawyer.html', lang)
+        cards.append(bi.card(t, text, href, more='Read more' if en else 'Ver más'))
+        items.append((t, href))
+    pi_t = f'{n} Personal Injury Lawyer' if en else f'Abogado de lesiones personales en {n}'
+    intro = (f'Personal injury cases we handle in {n}, Texas. Each page explains how Texas law applies and what to do next. '
+             'Free consultation in English or Spanish.' if en else
+             f'Los casos de lesiones personales que llevamos en {n}, Texas. Cada página explica cómo aplica la ley de Texas y qué hacer después. '
+             'Consulta gratis en español o inglés.')
+    trail = [('Areas We Serve' if en else 'Ubicaciones', '/areas-we-serve/' if en else '/es/ubicaciones/'), (pi_t, pi_en if en else pi_es), (h1, me)]
+    body = ('<div class="article">' + crumbs(lang, [(trail[0][0], trail[0][1]), (pi_t, trail[1][1]), (h1, None)])
+            + bi.hero(h1, ('The cases we handle in ' + n) if en else ('Los casos que llevamos en ' + n), '')
+            + '<section class="idx-sec"><h2>' + (f'We Handle Personal Injury Cases in {n}, Texas' if en else
+                                                  f'Llevamos casos de lesiones personales en {n}, Texas') + '</h2>'
+            + f'<p>{e(intro)}</p><div class="pa-grid">' + ''.join(cards) + '</div></section>'
+            + '<section class="idx-sec"><h2>' + ('All Practice Areas' if en else 'Todas las áreas de práctica') + '</h2>'
+            + bi.idx_list([(pi_t, pi_en if en else pi_es)] + items) + '</section>'
+            + bi.cta(lang) + '</div>\n')
+    if en:
+        title = f'{n} Practice Areas | Carreras Law Firm'
+        desc = (f'Personal injury cases Carreras Law Firm handles in {n}, TX: car, truck and motorcycle crashes and more. '
+                f'Free consultation. (346) 680-2695.')
+    else:
+        title = f'Áreas de práctica en {n} | Carreras Law Firm'
+        desc = (f'Casos de lesiones personales que lleva Carreras Law Firm en {n}, TX: choques de auto, camión, moto y más. '
+                f'Consulta gratis en español. (346) 680-2695.')
+    return head(lang, title, desc, idx_en, idx_es, [breadcrumb_schema(lang, trail)]) + body + bi.FOOT
+
+
+def city_pages(slugs, with_index=True):
+    out = []
+    for slug in slugs:
+        (u_en, u_es), idx = city_urls(slug)
+        out.append((u_en.strip('/') + '/index.html', lambda s=slug: page_city(s, 'en')))
+        out.append((u_es.strip('/') + '/index.html', lambda s=slug: page_city(s, 'es')))
+        if with_index and idx:
+            out.append((idx[0].strip('/') + '/index.html', lambda s=slug: page_city_index(s, 'en')))
+            out.append((idx[1].strip('/') + '/index.html', lambda s=slug: page_city_index(s, 'es')))
+    return out
+
+
+# Valley city pages of block E (Brownsville is the pilot)
+E_CITIES = []
+
 PAGES = [
     ('about/markin-carreras/index.html', page_markin_en),
-]
+] + city_pages(['houston'], with_index=False) + city_pages(E_CITIES)
 
 
 def main():
