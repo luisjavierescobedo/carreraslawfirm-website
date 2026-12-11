@@ -485,7 +485,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <!-- Step 1 -->
         <div class="step active" id="step1">
           <h3>What is your name?</h3>
-          <p>One call, no commitment. We will get back to you today.</p>
+          <p>One call, no commitment. Our team will call you back as soon as possible.</p>
           <label class="lbl">FULL NAME
             <input class="field" id="intakeName" placeholder="Maria de la Garza">
           </label>
@@ -507,12 +507,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button class="chip" type="button" onclick="this.classList.toggle('selected')">Insurer denied my claim</button>
             <button class="chip" type="button" onclick="this.classList.toggle('selected')">Something else</button>
           </div>
+          <p id="intakeError" role="alert" hidden style="font-size:14px;line-height:1.45;color:#7A1F0F;margin:0;"></p>
         </div>
 
         <!-- Step 3 -->
         <div class="step" id="step3">
           <h3 id="step3Title">Done.</h3>
-          <p id="step3Body">We will call you within the next 4 hours. If you prefer, call us: <b>(346) 680&nbsp;2695</b>.</p>
+          <p id="step3Body">Our team will call you back as soon as possible. Available 24/7. If you prefer, call us: <b>(346) 680&nbsp;2695</b>.</p>
           <div class="confirm">
             <span class="icon-svg"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
             <span>Consultation sent</span>
@@ -538,9 +539,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       document.getElementById('intakeModal').classList.remove('open');
     }
     function nextStep() {
+      const nameEl = document.getElementById('intakeName'), phoneEl = document.getElementById('intakePhone');
+      if (currentStep === 1) {
+        // Name and phone are needed to call back
+        let ok = true;
+        [nameEl, phoneEl].forEach(f => { if (!f.value.trim()) { f.style.borderColor = '#7A1F0F'; ok = false; } });
+        if (!ok) return;
+      }
+      if (currentStep === 2) { sendIntake(); return; }
       if (currentStep < 3) { currentStep++; updateModal(); }
       else { closeIntake(); }
     }
+    // Task K: the lead goes to Formspree (/assets/js/consent.js) after the SMS notice; step 3 only if Formspree answered OK.
+    function sendIntake() {
+      const name = document.getElementById('intakeName').value.trim();
+      const phone = document.getElementById('intakePhone').value.trim();
+      const err = document.getElementById('intakeError');
+      err.hidden = true;
+      openConsent({
+        hasName: name,
+        hasPhone: phone,
+        callback: (consent) => {
+          const btn = document.querySelector('#modalFooter .btn--primary');
+          if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+          const types = Array.from(document.querySelectorAll('#step2 .chip.selected')).map(c => c.textContent.trim()).join(', ');
+          window.CLF_sendLead({ form: 'about', name: name, phone: phone,
+            what_happened: document.getElementById('intakeWhat').value.trim(), case_type: types }, consent).then((ok) => {
+            if (!ok) {
+              updateModal();
+              err.innerHTML = window.CLF_leadError();
+              err.hidden = false;
+              return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: 'about_form_submit', source_page: location.origin + location.pathname });
+            currentStep = 3; updateModal();
+          });
+        }
+      });
+    }
+    document.querySelectorAll('#intakeName, #intakePhone').forEach(f => f.addEventListener('focus', () => { f.style.borderColor = ''; }));
     function prevStep() {
       if (currentStep > 1) { currentStep--; updateModal(); }
     }
@@ -553,7 +591,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       const phone = document.getElementById('intakePhone').value || 'your number';
       if (currentStep === 3) {
         document.getElementById('step3Title').textContent = 'Done, ' + name + '.';
-        document.getElementById('step3Body').innerHTML = 'We will call you at <b>' + phone + '</b> within the next 4 hours. If you prefer, call us: <b>(346) 680&nbsp;2695</b>.';
+        document.getElementById('step3Body').innerHTML = 'Our team will call you at <b>' + phone + '</b> as soon as possible. Available 24/7. If you prefer, call us: <b>(346) 680&nbsp;2695</b>.';
       }
 
       let footerHTML = '';
