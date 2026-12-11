@@ -414,6 +414,57 @@ def page_city_index(slug, lang):
     return head(lang, title, desc, idx_en, idx_es, [breadcrumb_schema(lang, trail)]) + body + bi.FOOT
 
 
+# ── Block G · Meet the Team (not in the menu or the sitemap until the bios are approved) ─────────────
+TEAM_CSS = '''<style>
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin: 8px 0 56px; }
+    .team-card { background: #fff; border: 1px solid rgba(15,15,15,.08); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+    .team-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+    .team-card__body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; }
+    .team-card__name { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -0.02em; margin: 0; }
+    .team-card__name a { color: inherit; text-decoration: none; }
+    .team-card__role { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--klein, #002FA7); margin: 0; }
+    .team-card__bio { font-size: 15px; line-height: 1.6; margin: 0; color: rgba(15,15,15,.75); }
+    .team-card__more { font-weight: 600; color: var(--klein, #002FA7); font-size: 15px; margin-top: 6px; }
+</style>'''
+TEAM_BIO = {
+    'en': 'Markin Carreras is a bilingual Texas personal injury attorney, born in McAllen, and the founder of Carreras Law Firm, with offices in McAllen and Houston. '
+          'Licensed since 2020, he represents people hurt in car and truck crashes, unsafe-property incidents, and wrongful death cases across the Rio Grande Valley. '
+          'Best Lawyers: Ones to Watch® 2027.',
+    'es': 'Markin Carreras es abogado de lesiones personales en Texas, bilingüe, nacido en McAllen y fundador de Carreras Law Firm, con oficinas en McAllen y Houston. '
+          'Con licencia desde 2020, representa a personas lesionadas en choques de auto y tráiler, accidentes en propiedades inseguras y casos de muerte por negligencia en todo el Valle. '
+          'Best Lawyers: Ones to Watch® 2027.',
+}
+
+
+def page_team(lang):
+    en = lang == 'en'
+    url_en, url_es = '/about/meet-the-team/', '/es/sobre-nosotros/equipo/'
+    h1 = 'Meet the Team' if en else 'Conoce al equipo'
+    trail = [('About Us' if en else 'Sobre Nosotros', '/about/' if en else '/es/sobre-nosotros/'), (h1, url_en if en else url_es)]
+    mk = MARKIN_EN_URL if en else MARKIN_ES_URL
+    more = 'Read Markin’s bio' if en else 'Lee la bio de Markin'
+    card = ('<div class="team-grid"><article class="team-card">'
+            f'<a href="{mk}"><img src="/assets/photography/markin-portrait-01.jpg" alt="Markin Carreras" loading="lazy"></a>'
+            '<div class="team-card__body">'
+            f'<h2 class="team-card__name"><a href="{mk}">Markin Carreras</a></h2>'
+            f'<p class="team-card__role">{"Founder and Attorney" if en else "Fundador y abogado"}</p>'
+            f'<p class="team-card__bio">{e(TEAM_BIO[lang])}</p>'
+            f'<a class="team-card__more" href="{mk}">{more} →</a>'
+            '</div></article></div>')
+    intro = ('The people who answer your call and work on your case, in English or Spanish.' if en else
+             'Las personas que contestan tu llamada y trabajan en tu caso, en español o en inglés.')
+    body = ('<div class="article">' + crumbs(lang, [trail[0], (h1, None)])
+            + bi.hero(h1, intro, '') + card + bi.cta(lang) + '</div>\n')
+    if en:
+        title, desc = ('Meet the Team | Carreras Law Firm',
+                       'Meet the team at Carreras Law Firm, a bilingual personal injury firm in McAllen and Houston led by attorney Markin Carreras. Free consultation.')
+    else:
+        title, desc = ('Conoce al equipo | Carreras Law Firm',
+                       'Conoce al equipo de Carreras Law Firm, despacho bilingüe de lesiones personales en McAllen y Houston, con el abogado Markin Carreras. Consulta gratis.')
+    h = head(lang, title, desc, url_en, url_es, [breadcrumb_schema(lang, trail)]).replace('</head>', TEAM_CSS + '\n</head>', 1)
+    return h + body + bi.FOOT
+
+
 def city_pages(slugs, with_index=True):
     out = []
     for slug in slugs:
@@ -431,6 +482,8 @@ E_CITIES = ['brownsville', 'edinburg', 'harlingen', 'pharr', 'mission', 'weslaco
 
 PAGES = [
     ('about/markin-carreras/index.html', page_markin_en),
+    ('about/meet-the-team/index.html', lambda: page_team('en')),
+    ('es/sobre-nosotros/equipo/index.html', lambda: page_team('es')),
 ] + city_pages(['houston'], with_index=False) + city_pages(E_CITIES)
 
 
