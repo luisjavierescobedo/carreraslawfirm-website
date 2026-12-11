@@ -391,12 +391,16 @@ def page_city_index(slug, lang):
             + bi.cta(lang) + '</div>\n')
     if en:
         title = f'{n} Practice Areas | Carreras Law Firm'
-        desc = (f'Personal injury cases Carreras Law Firm handles in {n}, TX: car, truck and motorcycle crashes and more. '
-                f'Free consultation. (346) 680-2695.')
+        desc = fit([
+            f'Personal injury cases Carreras Law Firm handles in {n}, TX: car, truck and motorcycle crashes and more. Free consultation. (346) 680-2695.',
+            f'Personal injury cases Carreras Law Firm handles in {n}, Texas: car, truck and motorcycle crashes and more. Free consultation. (346) 680-2695.',
+            f'Injury cases Carreras Law Firm handles in {n}, TX: car, truck and motorcycle crashes and more. Free consultation in English or Spanish. (346) 680-2695.'])
     else:
         title = f'Áreas de práctica en {n} | Carreras Law Firm'
-        desc = (f'Casos de lesiones personales que lleva Carreras Law Firm en {n}, TX: choques de auto, camión, moto y más. '
-                f'Consulta gratis en español. (346) 680-2695.')
+        desc = fit([
+            f'Casos de lesiones personales que lleva Carreras Law Firm en {n}, TX: choques de auto, camión, moto y más. Consulta gratis en español. (346) 680-2695.',
+            f'Casos de lesiones que lleva Carreras Law Firm en {n}, TX: choques de auto, camión, moto y más. Consulta gratis en español. Llama al (346) 680-2695.',
+            f'Casos de lesiones que lleva Carreras Law Firm en {n}, TX: choques de auto, camión, moto y más. Consulta gratis en español. (346) 680-2695.'])
     return head(lang, title, desc, idx_en, idx_es, [breadcrumb_schema(lang, trail)]) + body + bi.FOOT
 
 
@@ -413,7 +417,7 @@ def city_pages(slugs, with_index=True):
 
 
 # Valley city pages of block E (Brownsville is the pilot)
-E_CITIES = []
+E_CITIES = ['brownsville', 'edinburg', 'harlingen', 'pharr', 'mission', 'weslaco', 'san-juan', 'starbase']
 
 PAGES = [
     ('about/markin-carreras/index.html', page_markin_en),
