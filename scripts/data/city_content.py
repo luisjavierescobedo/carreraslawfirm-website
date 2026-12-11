@@ -202,3 +202,81 @@ CITIES = {
         },
     },
 }
+
+
+def _city(name, county, county_es, en_intro_extra, es_intro_extra, why_en, why_es, after_en, after_es, faq_en, faq_es):
+    """The intro sentence is the same for every Valley city; the local paragraphs are written for each one."""
+    return {
+        'name': name, 'es_name': name, 'county': county, 'county_es': county_es, 'office': 'mcallen',
+        'en': {'intro': f'Injured in a crash or an accident in {name}? Carreras Law Firm represents people hurt across {name} and {county}, '
+                        f'{en_intro_extra} We take your call in English or Spanish, we review your case for free, and you pay no fee unless we win.',
+               'why_local': why_en, 'after_local': after_en, 'faq': [faq_en]},
+        'es': {'intro': f'¿Te lastimaste en un choque o en un accidente en {name}? Carreras Law Firm representa a personas lesionadas en {name} y todo {county_es}, '
+                        f'{es_intro_extra} Te atendemos en español o en inglés, revisamos tu caso gratis y no cobramos si no ganamos.',
+               'why_local': why_es, 'after_local': after_es, 'faq': [faq_es]},
+    }
+
+
+_NEAR_EN = 'from our main office in McAllen, a short drive away.'
+_NEAR_ES = 'desde nuestra oficina principal en McAllen, a unos minutos de distancia.'
+_FAR_EN = 'from our main office in McAllen.'
+_FAR_ES = 'desde nuestra oficina principal en McAllen.'
+
+CITIES.update({
+    'edinburg': _city(
+        'Edinburg', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
+        'Edinburg is the Hidalgo County seat, so many injury lawsuits from across the county are filed and heard at the courthouse here. Our office in McAllen is minutes away, and our founder grew up in this county.',
+        'Edinburg es la sede del condado de Hidalgo, así que muchas demandas por lesiones de todo el condado se presentan y se ven en el juzgado de aquí. Nuestra oficina en McAllen está a unos minutos, y nuestro fundador creció en este condado.',
+        'In Edinburg, much of the traffic moves along I-69C (US-281), University Drive (SH-107), Closner Boulevard (Business 281), Trenton Road and Monte Cristo Road, and around the University of Texas Rio Grande Valley campus, where students, cyclists and pedestrians share the streets. A crash inside the city is usually reported by the Edinburg Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En Edinburg, buena parte del tráfico pasa por la I-69C (US-281), University Drive (SH-107), Closner Boulevard (Business 281), Trenton Road y Monte Cristo Road, y alrededor del campus de la Universidad de Texas Rio Grande Valley, donde estudiantes, ciclistas y peatones comparten la calle. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Edinburg; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
+        ('Where would my Edinburg case be filed?', 'It depends on where the crash happened and who is involved, but many injury cases from Hidalgo County are filed in the county or district courts in Edinburg. We explain where your case belongs and handle the filing for you.'),
+        ('¿Dónde se presentaría mi caso de Edinburg?', 'Depende de dónde fue el choque y de quiénes están involucrados, pero muchos casos de lesiones del condado de Hidalgo se presentan en las cortes del condado o de distrito en Edinburg. Te explicamos dónde va tu caso y nosotros nos encargamos de presentarlo.')),
+    'harlingen': _city(
+        'Harlingen', 'Cameron County', 'el condado de Cameron', _FAR_EN, _FAR_ES,
+        'Harlingen sits where the two main highways of the Valley meet, and it is home to Valley International Airport. Traffic from Brownsville, McAllen and the coast passes through here every day, and we know how these cases work in the Valley.',
+        'Harlingen está donde se cruzan las dos autopistas principales del Valle, y aquí está el aeropuerto Valley International. Todos los días pasa por aquí el tráfico de Brownsville, McAllen y la costa, y conocemos cómo funcionan estos casos en el Valle.',
+        'In Harlingen, the busiest roads are I-69E (US-77), which runs north and south through the city, I-2 (US-83), which runs west toward McAllen, the interchange where they meet, and city streets like Tyler Avenue, Ed Carey Drive and FM 509. A crash inside the city is usually reported by the Harlingen Police Department; outside city limits, by the Cameron County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En Harlingen, las vías con más tráfico son la I-69E (US-77), que cruza la ciudad de norte a sur, la I-2 (US-83), que va al oeste rumbo a McAllen, el entronque donde se juntan, y calles como Tyler Avenue, Ed Carey Drive y la FM 509. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Harlingen; fuera de la ciudad, la Oficina del Sheriff del condado de Cameron o el Departamento de Seguridad Pública de Texas.',
+        ('I live in Harlingen. Do I have to go to McAllen?', 'No. We can talk by phone, WhatsApp or video call, and many steps of a case are handled without you traveling. If we need to meet in person, we coordinate it with you.'),
+        ('Vivo en Harlingen. ¿Tengo que ir a McAllen?', 'No. Podemos hablar por teléfono, WhatsApp o videollamada, y muchos pasos del caso se hacen sin que tengas que viajar. Si hace falta vernos en persona, lo coordinamos contigo.')),
+    'pharr': _city(
+        'Pharr', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
+        'Pharr is home to the Pharr-Reynosa International Bridge, one of the main commercial crossings on the Texas border, so 18-wheelers are part of everyday traffic here. Truck cases involve more parties and more insurance, and we know how to identify them.',
+        'En Pharr está el Puente Internacional Pharr-Reynosa, uno de los principales cruces comerciales de la frontera de Texas, así que los tráileres son parte del tráfico de todos los días. Los casos con camiones involucran a más partes y más seguros, y sabemos identificarlos.',
+        'In Pharr, many crashes happen on I-2 (US-83), at the interchange with I-69C (US-281), on Cage Boulevard and on the roads that carry commercial trucks to and from the Pharr-Reynosa International Bridge. A crash inside the city is usually reported by the Pharr Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En Pharr, muchos choques pasan en la I-2 (US-83), en el entronque con la I-69C (US-281), en Cage Boulevard y en las vías por donde los camiones de carga van y vienen del Puente Internacional Pharr-Reynosa. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Pharr; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
+        ('What if I was hit by an 18-wheeler near the bridge?', 'A truck crash can involve the driver, the trucking company, the owner of the trailer and the cargo company, each with its own insurance. Federal safety rules for commercial trucks also apply. Call us before you talk to any insurer, so the truck\'s records are preserved.'),
+        ('¿Y si me chocó un tráiler cerca del puente?', 'Un choque con tráiler puede involucrar al chofer, a la compañía de transporte, al dueño de la caja y a la empresa de la carga, cada uno con su propio seguro. También aplican reglas federales de seguridad para camiones comerciales. Llámanos antes de hablar con cualquier aseguradora, para que se conserven los registros del camión.')),
+    'mission': _city(
+        'Mission', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
+        'Mission is McAllen\'s neighbor to the west, minutes from our office. Between the expressway, the Anzalduas International Bridge and the winter visitors who come every year, its streets carry local and border traffic at the same time.',
+        'Mission es la ciudad vecina de McAllen al oeste, a unos minutos de nuestra oficina. Entre la autopista, el Puente Internacional Anzalduas y los visitantes de invierno que llegan cada año, sus calles llevan tráfico local y de la frontera al mismo tiempo.',
+        'In Mission, the busiest roads are I-2 (US-83), Shary Road, Conway Avenue, Bentsen Road and the roads that lead south to the Anzalduas International Bridge. A crash inside the city is usually reported by the Mission Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En Mission, las vías con más tráfico son la I-2 (US-83), Shary Road, Conway Avenue, Bentsen Road y las calles que bajan al Puente Internacional Anzalduas. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Mission; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
+        ('What if the driver who hit me lives in Mexico?', 'You can still make a claim in Texas when the crash happened here. What matters is the insurance: if the driver has no valid U.S. policy, your own uninsured motorist coverage may pay. We review your options with you.'),
+        ('¿Y si el conductor que me chocó vive en México?', 'Aun así puedes reclamar en Texas si el choque pasó aquí. Lo que importa es el seguro: si el conductor no tiene una póliza válida en Estados Unidos, tu propia cobertura contra conductores sin seguro puede pagar. Revisamos tus opciones contigo.')),
+    'weslaco': _city(
+        'Weslaco', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
+        'Weslaco sits in the middle of the Valley, along the expressway between McAllen and Harlingen, and close to the Progreso International Bridge. Farm trucks, commuters and border traffic share the same roads, and we know how these cases work here.',
+        'Weslaco está en medio del Valle, sobre la autopista entre McAllen y Harlingen, y cerca del Puente Internacional de Progreso. Camiones agrícolas, gente que va al trabajo y tráfico de la frontera comparten las mismas vías, y conocemos cómo funcionan estos casos aquí.',
+        'In Weslaco, most traffic moves along I-2 (US-83), Texas Boulevard, International Boulevard (FM 1015), which leads south toward the Progreso International Bridge, and the farm-to-market roads that cross the fields around the city. A crash inside the city is usually reported by the Weslaco Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En Weslaco, la mayoría del tráfico pasa por la I-2 (US-83), Texas Boulevard, International Boulevard (FM 1015), que baja al Puente Internacional de Progreso, y los caminos rurales (farm-to-market) que cruzan los campos alrededor de la ciudad. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de Weslaco; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
+        ('What if I was hurt by a farm truck or equipment on a rural road?', 'The same Texas rules apply: who caused the crash and what insurance covers it. A farm vehicle may be covered by a business policy, not a personal one. Tell us what happened and we look for every policy that may apply.'),
+        ('¿Y si me lastimó un camión o una máquina agrícola en un camino rural?', 'Aplican las mismas reglas de Texas: quién causó el choque y qué seguro lo cubre. Un vehículo agrícola puede estar cubierto por una póliza comercial, no personal. Cuéntanos qué pasó y buscamos todas las pólizas que puedan aplicar.')),
+    'san-juan': _city(
+        'San Juan', 'Hidalgo County', 'el condado de Hidalgo', _NEAR_EN, _NEAR_ES,
+        'San Juan sits between Pharr and Alamo, minutes from our office in McAllen. It is home to the Basilica of Our Lady of San Juan del Valle, which brings visitors from across the Valley and from Mexico, so its streets often carry people who do not live here.',
+        'San Juan está entre Pharr y Alamo, a unos minutos de nuestra oficina en McAllen. Aquí está la Basílica de Nuestra Señora de San Juan del Valle, que recibe visitantes de todo el Valle y de México, así que por sus calles pasa mucha gente que no vive aquí.',
+        'In San Juan, most traffic moves along I-2 (US-83), Business 83, Nebraska Avenue, Raul Longoria Road and the streets around the Basilica. A crash inside the city is usually reported by the San Juan Police Department; outside city limits, by the Hidalgo County Sheriff\'s Office or the Texas Department of Public Safety.',
+        'En San Juan, la mayoría del tráfico pasa por la I-2 (US-83), la Business 83, Nebraska Avenue, Raul Longoria Road y las calles alrededor de la Basílica. Un choque dentro de la ciudad normalmente lo reporta el Departamento de Policía de San Juan; fuera de la ciudad, la Oficina del Sheriff del condado de Hidalgo o el Departamento de Seguridad Pública de Texas.',
+        ('I was visiting San Juan when I was hurt. Can I still claim?', 'Yes. If the accident happened in Texas, Texas law applies, even if you live somewhere else. We can handle much of the case by phone, WhatsApp or video call.'),
+        ('Estaba de visita en San Juan cuando me lastimé. ¿Puedo reclamar?', 'Sí. Si el accidente pasó en Texas, aplica la ley de Texas, aunque vivas en otro lugar. Podemos llevar buena parte del caso por teléfono, WhatsApp o videollamada.')),
+    'starbase': _city(
+        'Starbase', 'Cameron County', 'el condado de Cameron', _FAR_EN, _FAR_ES,
+        'Starbase sits at Boca Chica, on the Gulf coast east of Brownsville. Many people who work there drive in every day from Brownsville and the rest of the Valley, and we know how these cases work in Cameron County.',
+        'Starbase está en Boca Chica, en la costa del Golfo al este de Brownsville. Mucha gente que trabaja ahí maneja todos los días desde Brownsville y el resto del Valle, y conocemos cómo funcionan estos casos en el condado de Cameron.',
+        'The main road to Starbase is SH-4 (Boca Chica Highway), which runs east from Brownsville through open land to the coast. On a long road with few exits, a crash can leave people waiting for help, so call 911 right away. Crashes on SH-4 outside Brownsville are usually reported by the Texas Department of Public Safety or the Cameron County Sheriff\'s Office.',
+        'La vía principal a Starbase es la SH-4 (Boca Chica Highway), que sale de Brownsville hacia el este por terreno abierto hasta la costa. En un camino largo y con pocas salidas, un choque puede dejar a la gente esperando ayuda, así que llama al 911 de inmediato. Los choques en la SH-4 fuera de Brownsville normalmente los reporta el Departamento de Seguridad Pública de Texas o la Oficina del Sheriff del condado de Cameron.',
+        ('I was hurt on the way to or from work in Starbase. Is that a workers\' comp case?', 'Usually not: a crash while commuting is generally a car accident claim against the driver who caused it. Some cases are different, for example if you were driving a company vehicle or on a work errand. Tell us the details and we tell you which claim applies.'),
+        ('Me lastimé de camino al trabajo en Starbase. ¿Es un caso de compensación laboral?', 'Por lo general no: un choque de camino al trabajo normalmente es un reclamo de accidente de auto contra el conductor que lo causó. Hay casos distintos, por ejemplo si manejabas un vehículo de la empresa o hacías un encargo del trabajo. Cuéntanos los detalles y te decimos qué reclamo aplica.')),
+})

@@ -28,8 +28,11 @@ MAPS_HOUSTON = 'https://www.google.com/maps/search/?api=1&query=440+Louisiana+St
 FOOTER_MARGIN = {'questions/index.html': 80, 'es/preguntas/index.html': 80, 'privacy-policy/index.html': 80,
                  'es/politica-de-privacidad/index.html': 80, 'terms/index.html': 0}
 
-# Valley cities in the Areas We Serve menu (block D: none yet; block E adds them as their pages are published)
-AREA_CITIES = {'en': [], 'es': []}
+# Valley cities in the Areas We Serve menu (block E)
+AREA_CITIES = {
+    'en': [(c, f'/{c.lower()}-personal-injury-lawyer/') for c in ('Brownsville', 'Edinburg', 'Harlingen', 'Pharr', 'Mission')],
+    'es': [(c, f'/es/abogado-de-lesiones-personales-en-{c.lower()}/') for c in ('Brownsville', 'Edinburg', 'Harlingen', 'Pharr', 'Mission')],
+}
 
 MENU = {
     'en': [
