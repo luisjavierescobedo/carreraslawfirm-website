@@ -42,12 +42,11 @@ def shared(lang, c, g):
         return {
             'why': [
                 f'<p>Carreras Law Firm is a bilingual personal injury firm based in McAllen, with a second office in Houston. Our founder, attorney '
-                f'<a href="/about/markin-carreras/">Markin Carreras</a>, was born in McAllen and has spent his entire career on the side of injured '
-                f'people. When you call about a crash or an injury in {n}, you talk directly with our team, not a call center, in English or Spanish.</p>',
+                f'<a href="/about/markin-carreras/">Markin Carreras</a>, was born in McAllen. When you call about a crash or an injury in {n}, '
+                f'we take your call 24/7, in English or Spanish.</p>',
                 '<ul class="cp-list"><li><strong>Free consultation.</strong> You tell us what happened and we tell you honestly whether you have a case.</li>'
                 '<li><strong>No fee unless we win.</strong> You pay nothing up front.</li>'
                 '<li><strong>English or Spanish, without an interpreter.</strong> You understand every step of your case in your own language.</li>'
-                '<li><strong>Direct access to your attorney.</strong> Questions get answered by the people working on your case.</li>'
                 f'<li><strong>Your immigration status does not decide your injury claim.</strong> <a href="{g["papers"]}">Read how injury claims work without papers in Texas</a>.</li></ul>',
             ],
             'after_steps': [
@@ -73,7 +72,7 @@ def shared(lang, c, g):
             'cost': [
                 '<p>Nothing up front. We work on contingency: <strong>no fee unless we win</strong>. If there is no recovery, you owe us no attorney fee. '
                 'The first consultation is free and has no obligation.</p>',
-                '<p>Before you sign anything, we explain the agreement in writing and in your language, so you know exactly how the fee works and what happens with the case costs.</p>',
+                '<p>In Texas, a contingency fee agreement must be in writing and signed. Read it before you sign, and ask us any question about how the fee works and what happens with the case costs.</p>',
             ],
             'time': [
                 '<p>In Texas you generally have <strong>two years</strong> from the date of the injury to file a personal injury lawsuit, and two years from the date of death in a wrongful death case. '
@@ -92,7 +91,7 @@ def shared(lang, c, g):
                 (f'Do I need a lawyer after a crash in {n}?',
                  'Not every case needs one, but the other driver\'s insurer has adjusters and lawyers working to pay as little as possible. A free consultation tells you what your case is worth and what to avoid, with no obligation.'),
                 ('Do you handle cases in Spanish?',
-                 'Yes. Our team works in English and Spanish, and attorney Markin Carreras handles meetings and hearings in Spanish without an interpreter.'),
+                 'Yes. Our team works in English and Spanish.'),
                 ('Can I make an injury claim without papers?',
                  f'In Texas, your immigration status does not decide whether you can claim for an injury someone else caused. <a href="{g["papers"]}">Read our guide</a>.'),
                 ('What if the other driver has no insurance?',
@@ -105,12 +104,11 @@ def shared(lang, c, g):
     return {
         'why': [
             '<p>Carreras Law Firm es un despacho bilingüe de lesiones personales con sede en McAllen y una segunda oficina en Houston. Nuestro fundador, el abogado '
-            '<a href="/es/sobre-nosotros/markin-carreras/">Markin Carreras</a>, nació en McAllen y ha pasado toda su carrera del lado de las personas lesionadas. '
-            f'Cuando nos llamas por un choque o una lesión en {n}, hablas directo con nuestro equipo, no con un call center, en español o en inglés.</p>',
+            '<a href="/es/sobre-nosotros/markin-carreras/">Markin Carreras</a>, nació en McAllen. '
+            f'Cuando nos llamas por un choque o una lesión en {n}, te atendemos 24/7, en español o en inglés.</p>',
             '<ul class="cp-list"><li><strong>Consulta gratis.</strong> Nos cuentas qué pasó y te decimos con honestidad si tienes un caso.</li>'
             '<li><strong>No cobramos si no ganamos.</strong> No pagas nada por adelantado.</li>'
             '<li><strong>En español, sin intérprete.</strong> Entiendes cada paso de tu caso en tu idioma.</li>'
-            '<li><strong>Acceso directo a tu abogado.</strong> Tus preguntas las contesta la gente que lleva tu caso.</li>'
             f'<li><strong>Tu estatus migratorio no decide tu reclamo.</strong> <a href="{g["papers"]}">Lee cómo funciona un reclamo por lesiones sin papeles en Texas</a>.</li></ul>',
         ],
         'after_steps': [
@@ -136,7 +134,7 @@ def shared(lang, c, g):
         'cost': [
             '<p>Nada por adelantado. Trabajamos por contingencia: <strong>no cobramos si no ganamos</strong>. Si no se recupera dinero, no nos debes honorarios. '
             'La primera consulta es gratis y sin compromiso.</p>',
-            '<p>Antes de que firmes algo, te explicamos el acuerdo por escrito y en tu idioma, para que sepas exactamente cómo funcionan los honorarios y qué pasa con los gastos del caso.</p>',
+            '<p>En Texas, un acuerdo de honorarios por contingencia debe ser por escrito y firmado. Léelo antes de firmar y pregúntanos lo que quieras sobre cómo funcionan los honorarios y qué pasa con los gastos del caso.</p>',
         ],
         'time': [
             '<p>En Texas tienes, por lo general, <strong>dos años</strong> desde el día de la lesión para presentar una demanda por lesiones personales, y dos años desde la muerte en un caso de muerte por negligencia. '
@@ -155,7 +153,7 @@ def shared(lang, c, g):
             (f'¿Necesito un abogado después de un choque en {n}?',
              'No todos los casos lo necesitan, pero el seguro del otro conductor tiene ajustadores y abogados trabajando para pagar lo menos posible. Una consulta gratis te dice cuánto vale tu caso y qué evitar, sin compromiso.'),
             ('¿Atienden casos en español?',
-             'Sí. Nuestro equipo trabaja en español y en inglés, y el abogado Markin Carreras atiende juntas y audiencias en español sin intérprete.'),
+             'Sí. Nuestro equipo trabaja en español y en inglés.'),
             ('¿Puedo reclamar por una lesión si no tengo papeles?',
              f'En Texas, tu estatus migratorio no decide si puedes reclamar por una lesión que alguien más te causó. <a href="{g["papers"]}">Lee nuestra guía</a>.'),
             ('¿Y si el otro conductor no tiene seguro?',
@@ -172,17 +170,17 @@ CITIES = {
     'houston': {
         'name': 'Houston', 'es_name': 'Houston', 'county': 'Harris County', 'county_es': 'el condado de Harris', 'office': 'houston',
         'en': {
-            'intro': 'Hurt in a crash or an accident in Houston? Carreras Law Firm has an office downtown, at 440 Louisiana St., Suite 972, and our founder has spent his career litigating injury cases in Harris County courts. We take your call in English or Spanish, the consultation is free, and you pay no fee unless we win.',
-            'why_local': 'Before founding the firm, attorney Markin Carreras litigated personal injury cases in Harris and Montgomery County courts and represented injured children in more than 30 minor-settlement hearings in Harris County district courts. Houston is not new ground for us.',
+            'intro': 'Hurt in a crash or an accident in Houston? Our Houston office at 440 Louisiana St., Suite 972, serves injured people across the Houston area. We take your call in English or Spanish, the consultation is free, and you pay no fee unless we win.',
+            'why_local': 'Our Houston office is downtown, at 440 Louisiana St., Suite 972. You can meet us there, or talk to us by phone, WhatsApp or video call, in English or Spanish.',
             'after_local': 'Houston is one of the largest cities in the country, and most of its crashes happen on the freeways that cross it: I-45, I-10, I-69 (US-59), the I-610 Loop and the Sam Houston Tollway (Beltway 8). Depending on where the crash happened, the report may come from the Houston Police Department, the Harris County Sheriff\'s Office, a constable\'s office or the Texas Department of Public Safety. Write down which agency responded; you will need it to request the report.',
-            'pa_intro': 'From our Houston office we handle the same personal injury cases we handle in the Rio Grande Valley:',
+            'pa_intro': 'These are the types of personal injury cases we handle from our Houston office:',
             'faq': [('Do you have an office in Houston?', 'Yes. Our Houston office is at 440 Louisiana St., Suite 972, Houston, TX 77002, downtown. Call (346) 680-2695 to talk to us; we can also meet by phone, WhatsApp or video call.')],
         },
         'es': {
-            'intro': '¿Te lastimaste en un choque o en un accidente en Houston? Carreras Law Firm tiene oficina en el centro, en 440 Louisiana St., Suite 972, y nuestro fundador ha litigado casos de lesiones toda su carrera en las cortes del condado de Harris. Te atendemos en español o en inglés, la consulta es gratis y no cobramos si no ganamos.',
-            'why_local': 'Antes de fundar el despacho, el abogado Markin Carreras litigó casos de lesiones personales en las cortes de los condados de Harris y Montgomery, y representó a menores lesionados en más de 30 audiencias de aprobación de acuerdos en las cortes de distrito del condado de Harris. Houston no es terreno nuevo para nosotros.',
+            'intro': '¿Te lastimaste en un choque o en un accidente en Houston? Nuestra oficina de Houston, en 440 Louisiana St., Suite 972, atiende a personas lesionadas en toda el área de Houston. Te atendemos en español o en inglés, la consulta es gratis y no cobramos si no ganamos.',
+            'why_local': 'Nuestra oficina de Houston está en el centro, en 440 Louisiana St., Suite 972. Puedes vernos ahí o hablar con nosotros por teléfono, WhatsApp o videollamada, en español o en inglés.',
             'after_local': 'Houston es una de las ciudades más grandes del país, y la mayoría de sus choques pasan en las autopistas que la cruzan: la I-45, la I-10, la I-69 (US-59), el Loop 610 y el Sam Houston Tollway (Beltway 8). Según dónde haya sido el choque, el reporte lo hace el Departamento de Policía de Houston, la Oficina del Sheriff del condado de Harris, una oficina de constable o el Departamento de Seguridad Pública de Texas. Anota qué corporación llegó; la vas a necesitar para pedir el reporte.',
-            'pa_intro': 'Desde nuestra oficina de Houston llevamos los mismos casos de lesiones personales que en el Valle del Río Grande:',
+            'pa_intro': 'Estos son los tipos de casos de lesiones personales que llevamos desde nuestra oficina de Houston:',
             'faq': [('¿Tienen oficina en Houston?', 'Sí. Nuestra oficina de Houston está en 440 Louisiana St., Suite 972, Houston, TX 77002, en el centro. Llámanos al (346) 680-2695; también podemos atenderte por teléfono, WhatsApp o videollamada.')],
         },
     },
